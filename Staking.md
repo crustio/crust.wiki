@@ -8,6 +8,19 @@ The staking mechanism in Crust is based on [NPOS](http://research.web3.foundatio
 
 Detailed GPOS process document is *coming soon*.
 
+## Staking limit calculation
+> NOTES: this following formula only used for our Alphanet, Mainnet may change in a better way
+
+The staking limit is calculated by following formula, while:
+- `v_stake_limit`: the validator's stake limit;
+- `v_workloads`: the validator's workloads(aka. storage space);
+- `total_CRUs`: the current issued CRUs;
+- `total_workloads`: the current whole network's workloads;
+
+```
+v_stake_limit = v_workloads * (total_CRUs * 50%) / total_workloads
+```
+
 ## Staking rewards distribution
 To explain how rewards are paid to validators and guarantors, we need to consider validator pools, where a validator pool consists of an elected validator together with the guarantors backing it. (Note: if a guarantor n with stake s backs several elected validators, say k, the NPoS election mechanism will split its stakes into pieces s_1, s_2, …, s_k, so that it backs validator i with stake s_i. In that case, guarantor n will be rewarded the same as if there were k guarantors in different pools, each backing a single validator i with stake s_i). For each validator pool, we keep a list of guarantors with the associated stakes.
 
