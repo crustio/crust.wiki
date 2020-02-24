@@ -7,19 +7,6 @@ The hand book for candidate onboarding is *coming soon*
 ## Storage proof
 Crust keep tracking storage status on every storage provider. To get consideration of both efficiency and justification, we designed tracking mechanism based on [PoSt](https://golden.com/wiki/Proof-of-spacetime_(PoSt)) algorithm and [TEE](https://en.wikipedia.org/wiki/Trusted_execution_environment) hardware local detector module. The detailed document of how Crust combined them is *coming soon*.
 
-## Staking limit calculation
-> NOTES: this following formula only used for our Alphanet, Mainnet may change in a better way
-
-The staking limit is calculated by following formula, while:
-- `v_stake_limit`: the validator's stake limit;
-- `v_workloads`: the validator's workloads(aka. storage space);
-- `total_CRUs`: the current issued CRUs;
-- `total_workloads`: the current whole network's workloads;
-
-```
-v_stake_limit = v_workloads * (total_CRUs * 50%) / total_workloads
-```
-
 ## Storage Market
 Storage Market subsystem is the data entry point into the network. 
 
