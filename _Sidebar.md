@@ -2,12 +2,11 @@
 
 #### Basics
 
-- [About Crust](https://github.com/crustio/crust/wiki/)
-- [Currency](https://github.com/crustio/crust/wiki/)
-- [Roles](https://github.com/crustio/crust/wiki/)
-- [Staking](https://github.com/crustio/crust/wiki/)
-- [Storage](https://github.com/crustio/crust/wiki/)
-- [Fee](https://github.com/crustio/crust/wiki/)
+- [Currency](https://github.com/crustio/crust/wiki/Currency)
+- [Roles](https://github.com/crustio/crust/wiki/Roles)
+- [Staking](https://github.com/crustio/crust/wiki/Staking)
+- [Storage](https://github.com/crustio/crust/wiki/Storage)
+- [Fee](https://github.com/crustio/crust/wiki/Fee)
 
 #### Hack on Crust
 
