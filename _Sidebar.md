@@ -10,10 +10,10 @@
 
 #### Hack on Crust
 
-- [JS-SDK]()
-- [Crust Chain]()
-- [Crust Tee]()
-- [Crust Client]()
+- [JS-SDK](https://github.com/crustio/crust-api)
+- [Crust Chain](https://github.com/crustio/crust)
+- [Crust Tee](https://github.com/crustio/crust-tee)
+- [Crust Client](https://github.com/crustio/crust-client)
 
 #### Join Testnet
 
