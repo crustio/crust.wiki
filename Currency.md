@@ -1,0 +1,21 @@
+## What are CRUs?
+CRU is the native token of the Crust network in a similar way that BTC is the native token of Bitcoin or ether is the native token of the Ethereum blockchain.
+
+## What are the uses of CRUs?
+CRUs serve three key functions in Crust:
+- Network user to pay transaction fee
+- To be guaranteed for reward
+- To rent storage resources from network storage providers
+- Storage provider pledge CRUs to guarantee storage orders
+
+## CRUs to pay transaction fee
+Crust is a public block chain, users need to pay a fee to make their trasaction be accepted.
+
+## Guarantee validators for reward
+A guarantor can guarantee one or more (up to 16) validator candidates on CRU to earn rewards. CRUs and storage capacity which participants provide will be used to facilitate the consensus mechanism that underpins Crust. Participants will put their CRUs at risk (via staking) to perform functions such as voting and block generation. The staking of CRUs acts as a **guarantee** for malicious participants whom will be punished by the network by getting their CRUs slashed. The CRUs required to participate in the network will vary depending on the activity which is being performed, the duration the CRUs will be staked for, the network staorage capacity, and the total number of CRUs staked.
+
+## CRUs for storage payment
+Crust will provide a storage marketplace. Users can store there files permenently by sign a payment in CRU.
+
+## Guarantee storage orders
+Validators and candidators are all be storage providers. When a storage provider accept order from Crust marketplace, he needs to stake a number of CRU to guarantee that the data will be kept well. In fact, any behavior such as offline or data lose will be punished.
