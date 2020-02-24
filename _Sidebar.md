@@ -1,4 +1,4 @@
-[🎉Join our Alphanet 🎉](https://github.com/crustio/crust/wiki/)
+[🎉Join our Alphanet](https://github.com/crustio/crust/wiki/)
 
 #### Basics
 
