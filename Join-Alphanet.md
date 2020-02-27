@@ -32,4 +32,4 @@ We encourage everyone to explore Crust from the very beginning. At the same time
 
 Contact CrustCommunity@gmail.com for your rewards.
 
-[中文]()
+[中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
