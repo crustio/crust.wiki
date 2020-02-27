@@ -32,4 +32,4 @@ Crust运营团队将会在申请后的3个工作日内完成CRU分发。
   
 领取奖励请联系我们：Email: CrustCommunity@gmail.com
 
-[English](https://github.com/crustio/crust/wiki/Join-Alphanet)
+[English](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
