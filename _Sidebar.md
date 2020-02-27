@@ -1,4 +1,4 @@
-[🎉Join our Alphanet](https://github.com/crustio/crust/wiki/Join-Alphanet)
+[🎉Join our Alphanet](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
 
 #### Basics
 
@@ -17,7 +17,7 @@
 
 #### Join Testnet
 
-- [Join Alphanet](https://github.com/crustio/crust/wiki/Join-Alphanet)
+- [Join Alphanet](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
 
 #### Join Mainnet
 
