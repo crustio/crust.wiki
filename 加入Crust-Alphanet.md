@@ -30,6 +30,6 @@ Crust运营团队将会在申请后的3个工作日内完成CRU分发。
 * 提出架构或算法改进并被采纳
 * 在测试期间提供大量存储空间
   
-领取奖励请联系我们：Email: CrustCommunity@gmail.com; WeChat: XXXX
+领取奖励请联系我们：Email: CrustCommunity@gmail.com
 
 [English](https://github.com/crustio/crust/wiki/Join-Alphanet)
