@@ -1,7 +1,7 @@
 [🎉Join our Alphanet](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
 
 #### Basics
-
+- [Home](https://github.com/crustio/crust/wiki)
 - [Currency](https://github.com/crustio/crust/wiki/Currency)
 - [Roles](https://github.com/crustio/crust/wiki/Roles)
 - [Staking](https://github.com/crustio/crust/wiki/Staking)
