@@ -49,7 +49,7 @@ Crust云盘客户端[Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppI
 [Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
 [Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
 
-Crust 节点客户端 [Crust CLient](https://github.com/crustio/crust-client) 
+Crust 节点客户端 [Crust Client](https://github.com/crustio/crust-client) 
 
 
 [English](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
