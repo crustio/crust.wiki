@@ -9,6 +9,7 @@ Crust Alphanet测试网有四种角色：验证人、候选人、担保人、用
 
 [如何成为候选人？]()
 
+
 ## 担保人
 担保人是Crust网络中为任意一个或者多个节点提供担保的账户。拥有CRU通证的账户都可以成为担保人，可将其CRU作为担保资产。担保人为节点提供担保可以获得担保收入。成为担保人只需登录[Crust区块链浏览器]()并发起质押。
 
@@ -33,3 +34,14 @@ Crust运营团队将会在申请后的3个工作日内完成CRU分发。
 领取奖励请联系我们：Email: CrustCommunity@gmail.com
 
 [English](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
+
+
+## 相关下载
+[Crust Cloud Storage CLient Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
+
+[Crust Cloud Storage CLient Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
+
+[Crust Cloud Storage CLient Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
+[Crust CLient](https://github.com/crustio/crust-client) 
+
+[中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
