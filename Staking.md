@@ -6,7 +6,13 @@ A validator node is required to be responsive 24/7, perform its expected duties 
 ## Guaranteed proof of stake
 The staking mechanism in Crust is based on [NPOS](http://research.web3.foundation/en/latest/polkadot/NPoS/). To encourage more storage to be provided, CRUST set a positive correlation between node's staking limit and storage capacity it provides, so the algorithm named is **GPOS**(Guaranteed Proof of Stake). 
 
-Detailed GPOS process document is *coming soon*.
+GPoS Mechanism runs with 2 basic rules:
+1. `v_stash >= limitation` -> remove all nominators and reduce *v_stash*;
+2. `v_stash < limitation` -> reduce nominators' stash(**by time order(FILO, first in last out)**) until `limitation_remains` run out;
+
+For example, **limitation = 5000 CRUs**
+1. if the stash is: **`v_stash = 6000` + `nominators = {(n_stash1 = 2000), (n_stash2 = 3000)}`**, it will become into **`v_stash = 5000`**.
+2. If the stash is: **`v_stash = 4000` + `nominators = {(n_stash1 = 1500), (n_stash2 = 1000)}`**, it will become into **`v_stash = 4000` + `nominators = {(n_stash1 = 1000)}`**, at the same time, `n_stash1.locks.amount -= 500`.
 
 ## Staking limit calculation
 > NOTES: this following formula only used for our Alphanet, Mainnet may change in a better way
