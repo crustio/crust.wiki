@@ -4,7 +4,7 @@ As a guarantor, you can guarantee one or more (up to 16) validator candidates th
 A validator node is required to be responsive 24/7, perform its expected duties in a timely manner, and avoid any slashable behavior. You can check the validator guide page in *future release*.
 
 ## Guaranteed proof of stake
-> Now, GPoS in Alphanet for nominator is not the final effect.
+> Now, GPoS in Alphanet for nominator is not the final effect, you can find the known issue [here](https://github.com/crustio/crust/issues/39)
 
 The staking mechanism in Crust is based on [NPOS](http://research.web3.foundation/en/latest/polkadot/NPoS/). To encourage more storage to be provided, CRUST set a positive correlation between node's staking limit and storage capacity it provides, so the algorithm named is **GPoS**(Guaranteed Proof of Stake). 
 
