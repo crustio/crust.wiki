@@ -44,11 +44,11 @@ We encourage everyone to explore Crust from the very beginning. At the same time
 Contact CrustCommunity@gmail.com for your rewards.
 
 ## Related Downloads
-Crust Cloud Storage CLient [Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
+Crust Cloud Storage Client [Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
 [Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
 [Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
 
-Crust CLient[下载地址](https://github.com/crustio/crust-client) 
+Crust Client[下载地址](https://github.com/crustio/crust-client) 
 
 
 [中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
