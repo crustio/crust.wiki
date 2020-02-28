@@ -33,15 +33,14 @@ Crust运营团队将会在申请后的3个工作日内完成CRU分发。
   
 领取奖励请联系我们：Email: CrustCommunity@gmail.com
 
-[English](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
-
 
 ## 相关下载
-[Crust Cloud Storage CLient Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
 
-[Crust Cloud Storage CLient Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
+Crust云盘客户端[Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
+[Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
+[Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
 
-[Crust Cloud Storage CLient Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
-[Crust CLient](https://github.com/crustio/crust-client) 
+Crust 节点客户端 [Crust CLient](https://github.com/crustio/crust-client) 
 
-[中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
+
+[English](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
