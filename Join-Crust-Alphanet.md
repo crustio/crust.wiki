@@ -10,13 +10,15 @@ Or, you can check from Polka explore, by set the value of `settings -> remote no
 Crust Alphanet has four roles: validator, candidate, guarantor and user
 
 ## Validator
-Validators are nodes generate blocks in the Crust network, and maintain the entire blockchain network. The validator node needs to have storage resources to bond guarantees. It can receive staking CRU tokens of the corresponding amount, and it needs to stay online, so the validator node is also a node that provides storage resources. The **validator  participating in the network can obtain the rewards given to the packaged blocks separately and the reward share of each cycle of the blockchain**, and bear the risk of fined assets. Validators can also sell storage resources to gain revenue through the storage transaction market.To become a validator, you first need to [become a candidate] () and compete for validator status.
+Validators are nodes generate blocks in the Crust network, and maintain the entire blockchain network. The validator node needs to have storage resources to bond guarantees. It can receive staking CRU tokens of the corresponding amount, and it needs to stay online, so the validator node is also a node that provides storage resources. The **validator  participating in the network can obtain the rewards given to the packaged blocks separately and the reward share of each cycle of the blockchain**, and bear the risk of fined assets. Validators can also sell storage resources to gain revenue through the storage transaction market.
+
+[How to become a validator/candidate?] (https://github.com/crustio/crust-client) 
 
 
 ## Candidate 
 A candidate is a node in the Crust network that participates in the competition to become a validator, but does not qualify for verification. Like the validator node, the post-selector node also needs to have storage resources as a guarantee, and can Staking a corresponding amount of CRU tokens, and it needs to remain online. The difference from a validator node is that the candidate node does not participate in generating the block and cannot obtain the reward given to the generating block node alone. Candidate nodes can get the reward share of each cycle of the blockchain, and at the same time, they can also transfer the storage resources through the storage transaction market to obtain benefits. Candidates and validators are not fixed, and their identity may change with each cycle. The changement mainly based on the number of tokens staking by the node at the end of each cycle, and finally be determined by [Phragmen Process](https://research.web3.foundation/en/latest/polkadot/NPoS/4.%20Sequential%20Phragm%C3%A9n%E2%80%99s%20method.html).
 
-[How to become a candidate?]()
+[How to become a validator/candidate?](https://github.com/crustio/crust-client)
 
 ## Guarantor
 One guarantor is an account that provides guarantee for any one or more nodes in the Crust network. Any account with a CRU token can become a guarantor, its CRU can be used as a secured asset. Guarantors can provide guarantee income by providing guarantees for nodes. To become a guarantor, simply log in to [Crust Blockchain Browser]() and initiate a pledge.
@@ -43,6 +45,6 @@ Contact CrustCommunity@gmail.com for your rewards.
 
 ## Related Downloads
 [Crust Cloud Storage CLient]() 
-[Crust CLient]() 
+[Crust CLient](https://github.com/crustio/crust-client) 
 
 [中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
