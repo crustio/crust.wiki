@@ -24,7 +24,7 @@ A candidate is a node in the Crust network that participates in the competition 
 One guarantor is an account that provides guarantee for any one or more nodes in the Crust network. Any account with a CRU token can become a guarantor, its CRU can be used as a secured asset. Guarantors can provide guarantee income by providing guarantees for nodes. To become a guarantor, simply log in to [Crust Blockchain Browser]() and initiate a pledge.
 
 ## User
-Users refer to buyers who use Crust network resources, mainly referring to users who use storage and computing resources. Users will use CRU tokens or other token assets supported in the Crust network to purchase resources and services, such as, the currently officially released first Crust-based web disk application (you can find the download link in `Related Downloads`).
+Users refer to buyers who use Crust network resources, mainly referring to users who use storage and computing resources. Users will use CRU tokens or other token assets supported in the Crust network to purchase resources and services, such as, the currently officially released first Crust-based web disk application - [Crust Cloud Storage Client](https://github.com/crustio/crust/wiki/Crust%E4%BA%91%E7%9B%98%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C) (you can find the download link in `Related Downloads`).
 
 ## Get CRUs
 CRUs in alphanet are only for testing purpose, you can send email to CrustCommunity@gmail.com to get CRUs for free.
@@ -48,7 +48,7 @@ Crust Cloud Storage Client [Linux](http://101.132.117.183:9000/链盘_V0.1.9_set
 [Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
 [Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
 
-Crust Client[下载地址](https://github.com/crustio/crust-client) 
+Crust Client[Download](https://github.com/crustio/crust-client) 
 
 
 [中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
