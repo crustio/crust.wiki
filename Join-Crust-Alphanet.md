@@ -1,3 +1,12 @@
+> **_NOTE:_**  Before you start the exploration of Crust Alphanet, please note that the Alphanet is an unstable test net, data erasing and start-from-genesis are likely to happen.
+
+## Explore AlphaNet
+
+You can check from Crust Explore directly.
+
+Or, you can check from Polka explore, by set the value of `settings -> remote node/endpoint to connect to` to `ws://139.196.122.228:6013/`
+
+## Roles
 Crust Alphanet has four roles: validator, candidate, guarantor and user
 
 ## Validator
@@ -31,5 +40,9 @@ We encourage everyone to explore Crust from the very beginning. At the same time
 * Provide plenty of storage space for testing
 
 Contact CrustCommunity@gmail.com for your rewards.
+
+## Related Downloads
+[Crust Cloud Storage CLient]() 
+[Crust CLient]() 
 
 [中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
