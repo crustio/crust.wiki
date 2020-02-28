@@ -2,7 +2,7 @@
 
 ## Explore AlphaNet
 
-You can check from Crust Explore directly.
+You can check from [Crust Explore]() directly.
 
 Or, you can check from Polka explore, by set the value of `settings -> remote node/endpoint to connect to` to `ws://139.196.122.228:6013/`
 
