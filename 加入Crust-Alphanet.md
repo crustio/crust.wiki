@@ -2,7 +2,7 @@
 
 ## 探索Crust测试网
 
-你可以直接查看[Crust浏览器](http://101.132.117.183:8866/#/home)
+你可以直接查看[Crust浏览器](http://explorer.crustcloud.io/)
 
 或者, 你可以从Polka Apps 浏览器接入，接入步骤如下：进入 `settings` 找到`remote node/endpoint to connect to` ,修改它的的值为 `ws://139.196.122.228:6013/` 并保存。
 
