@@ -12,7 +12,7 @@ Crust Alphanet has four roles: validator, candidate, guarantor and user
 ## Validator
 Validators are nodes generate blocks in the Crust network, and maintain the entire blockchain network. The validator node needs to have storage resources to bond guarantees. It can receive staking CRU tokens of the corresponding amount, and it needs to stay online, so the validator node is also a node that provides storage resources. The **validator  participating in the network can obtain the rewards given to the packaged blocks separately and the reward share of each cycle of the blockchain**, and bear the risk of fined assets. Validators can also sell storage resources to gain revenue through the storage transaction market.
 
-[How to become a validator/candidate?](https://github.com/crustio/crust-client) 
+[How to become a validator/candidate?](https://github.com/crustio/crust-client#run-validator-node) 
 
 
 ## Candidate 
