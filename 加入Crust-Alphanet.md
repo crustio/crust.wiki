@@ -14,7 +14,7 @@ Crust Alphanet测试网有四种角色：验证人、候选人、担保人、用
 要成为验证人，首先需要[成为候选人/验证人](https://github.com/crustio/crust-client#run-validator-node)，并通过竞争获得验证人资格。
 
 ## 候选人 
-后选人是Crust网络中参与竞争成为验证人，但没有获得验证资格的节点。和验证人节点一样，后选人节点也需要有存储资源作为担保，并可Staking相应额度的CRU通证，且需要保持在线。和验证人节点的区别是，候选人节点不参与生成区块，不能获得单独给于生成区块节点的奖励。候选人节点可以获得区块链每个周期的奖励分成，同时也可以通过存储交易市场出让存储资源获得收益。候选人和验证人并不是固定的，每一个周期它们的身份可能产生变化。主要依据每个周期末节点staking的通证数量，最终由[Phragmenh算法](https://research.web3.foundation/en/latest/polkadot/NPoS/4.%20Sequential%20Phragm%C3%A9n%E2%80%99s%20method.html)决定。
+候选人是Crust网络中参与竞争成为验证人，但没有获得验证资格的节点。和验证人节点一样，候选人节点也需要有存储资源作为担保，并可Staking相应额度的CRU通证，且需要保持在线。和验证人节点的区别是，候选人节点不参与生成区块，不能获得单独给于生成区块节点的奖励。候选人节点可以获得区块链每个周期的奖励分成，同时也可以通过存储交易市场出让存储资源获得收益。候选人和验证人并不是固定的，每一个周期它们的身份可能产生变化。主要依据每个周期末节点staking的通证数量，最终由[Phragmenh算法](https://research.web3.foundation/en/latest/polkadot/NPoS/4.%20Sequential%20Phragm%C3%A9n%E2%80%99s%20method.html)决定。
 
 [成为候选人/提名人](https://github.com/crustio/crust-client#run-validator-node)
 
