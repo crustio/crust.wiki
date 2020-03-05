@@ -4,7 +4,7 @@
 
 你可以直接查看[Crust浏览器](http://explorer.crustcloud.io/)
 
-或者, 你可以从Polka Apps 浏览器接入，接入步骤如下：进入 `settings` 找到`remote node/endpoint to connect to` ,修改它的的值为 `ws://139.196.122.228:6013/` 并保存。
+或者, 你可以从Polka Apps 浏览器接入，接入步骤如下：进入 `settings` 找到`remote node/endpoint to connect to` ,修改它的的值为 `ws://139.196.122.228:6008/` 并保存。
 
 ## 角色
 Crust Alphanet测试网有四种角色：验证人、候选人、担保人、用户
