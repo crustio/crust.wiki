@@ -3,7 +3,7 @@
 ## Explore AlphaNet
 
 You can check from:
-1. [Crust Explore](http://explorer.crustcloud.io/) directly.
+1. [Crust Explore](http://explorer.crust.network/) directly.
 2. Using Polkadot apps, by set remote endpoint of `Settings -> remote node/endpoint to connect to` to `ws://139.196.122.228:6008/`
 
 ## Roles
