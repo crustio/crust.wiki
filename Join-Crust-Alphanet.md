@@ -41,7 +41,7 @@ We encourage everyone to explore Crust from the very beginning. At the same time
 * Propose architecture or algorithm improvements and be adopted
 * Provide plenty of storage space for testing
 
-Contact CrustCommunity@gmail.com for your rewards.
+Contact CrustNetwork@gmail.com for your rewards.
 
 ## Related Downloads
 Crust Cloud Storage Client [Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
