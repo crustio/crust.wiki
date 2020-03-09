@@ -27,7 +27,7 @@ One guarantor is an account that provides guarantee for any one or more nodes in
 Users refer to buyers who use Crust network resources, mainly referring to users who use storage and computing resources. Users will use CRU tokens or other token assets supported in the Crust network to purchase resources and services, such as, the currently officially released first Crust-based web disk application - [Crust Cloud Storage Client](https://github.com/crustio/crust/wiki/Crust%E4%BA%91%E7%9B%98%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C) (you can find the download link in `Related Downloads`).
 
 ## Get CRUs
-CRUs in alphanet are only for testing purpose, you can send email to CrustCommunity@gmail.com to get CRUs for free.
+CRUs in alphanet are only for testing purpose, you can send email to CrustNetwork@gmail.com to get CRUs for free.
 Please include following info in your request:
 * Your account
 * Your affiliation
