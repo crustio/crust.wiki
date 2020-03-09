@@ -26,7 +26,7 @@ Crust Alphanet测试网有四种角色：验证人、候选人、担保人、用
 用户是指使用Crust网络资源的购买方，主要指存储和计算资源使用用户。会使用CRU通证或者Crust网络中支持的其它通证资产购买资源和服务。目前官方发布了第一个基于Crust的网盘应用[Crust云盘](https://github.com/crustio/crust/wiki/Crust%E4%BA%91%E7%9B%98%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)。
 
 ## 获得测试网CRU通证
-测试网CRU仅用于测试用途，发送请求至邮箱 CrustCommunity@gmail.com 可免费获得CRU。
+测试网CRU仅用于测试用途，发送请求至邮箱 CrustNetwork@gmail.com 可免费获得CRU。
 请求包含：
 * Crust测试网账户
 * 所属单位
@@ -40,7 +40,7 @@ Crust运营团队将会在申请后的3个工作日内完成CRU分发。
 * 提出架构或算法改进并被采纳
 * 在测试期间提供大量存储空间
   
-领取奖励请联系我们：Email: CrustCommunity@gmail.com
+领取奖励请联系我们：Email: CrustNetwork@gmail.com
 
 
 ## 相关下载
