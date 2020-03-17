@@ -1,5 +1,5 @@
 ### Problem 1: CPU SGX functions are deactivated or SGX is not supported
-Seems your computer is not support SGX. [Here]() you can get a list, computers in this list are SGX functional supportive.
+Seems your computer is not support SGX. [Here](https://github.com/ayeks/SGX-hardware) you can get a list, computers in this list are SGX functional supportive.
 
 ### Problem 2: SGX is available for your CPU but not enabled in BIOS
 
