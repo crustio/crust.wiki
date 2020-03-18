@@ -16,4 +16,4 @@ step 1, Get into your **BIOS**;
 
 step 2, Find your **Intel Software Guard Extensions**;
 
-step 3, If you are able to find SGX configuration, change the mode to **Enabled** and reboot; If you are not able to find SGX configuration, you need to contact the mainboard manufacturer to **upgrade your BOIS**
+step 3, If you are able to find SGX configuration, change the mode to **Enabled** and reboot; If you are not able to find SGX configuration, you need to contact the mainboard manufacturer to **upgrade your BIOS**
