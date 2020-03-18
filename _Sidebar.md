@@ -18,6 +18,7 @@
 #### Join Testnet
 
 - [Join Alphanet](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
+- [Check TEE supportive](https://github.com/crustio/crust/wiki/Check-TEE-supportive)
 
 #### Join Mainnet
 
