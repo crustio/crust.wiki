@@ -1,3 +1,12 @@
+### Check if your machine is support SGX
+[Download](https://github.com/crustio/crust-client/blob/master/tool/test-sgx.c) and run this script with following command lines
+```shell
+sudo apt install build-essential
+gcc test-sgx.c -o test-sgx
+./test-sgx
+```
+
+
 ### Problem 1: CPU SGX functions are deactivated or SGX is not supported
 Seems your computer is not support SGX. [Here](https://github.com/ayeks/SGX-hardware) you can get a list, computers in this list are SGX functional supportive.
 
