@@ -2,8 +2,8 @@
 [Download](https://github.com/crustio/crust-client/blob/master/tool/test-sgx.c) and run this script with following command lines
 ```shell
 sudo apt install build-essential
-gcc test-sgx.c -o test-sgx
-./test-sgx
+gcc test-sgx.c -o test-sgx.o
+./test-sgx.o
 ```
 
 
