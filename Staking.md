@@ -4,6 +4,9 @@ As a guarantor, you can guarantee one or more (up to 16) validator candidates th
 A validator node is required to be responsive 24/7, perform its expected duties in a timely manner, and avoid any slashable behavior. You can check the validator guide page in *future release*.
 
 ## GPoS(Guaranteed Proof of Stake)
+
+> Now, GPoS in Alphanet for guarantor is not the final effect, you can find the known issue here
+
 Crust uses **GPoS(Guaranteed Proof of Stake)** as its mechanism for selecting the validator set. to maximize chain security. Actors who are interested in maintaining the network can run a validator node. At genesis, Crust will have a limited amount of slots available for these validators, but this number will grow over time to over one thousand.
 
 The system encourages CRU holders to participate as guarantors. Guarantors may back up to 16 validators as trusted validator candidates.
