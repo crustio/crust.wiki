@@ -5,7 +5,7 @@ A validator node is required to be responsive 24/7, perform its expected duties 
 
 ## GPoS(Guaranteed Proof of Stake)
 
-> Now, GPoS in Alphanet for guarantor is not the final effect, we keep updating this doc
+> Now, GPoS in Alphanet is not the final effect, we keep updating this doc
 
 Crust uses **GPoS(Guaranteed Proof of Stake)** as its mechanism for selecting the validator set. to maximize chain security. Actors who are interested in maintaining the network can run a validator node. At genesis, Crust will have a limited amount of slots available for these validators, but this number will grow over time to over one thousand.
 
