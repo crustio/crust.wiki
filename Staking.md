@@ -5,23 +5,22 @@ A validator node is required to be responsive 24/7, perform its expected duties 
 
 ## GPoS(Guaranteed Proof of Stake)
 
-> Now, GPoS in Alphanet is not the final effect, we keep updating this doc
+> Following description is based on the GPoS implementation of AlphaNet and is not final.  GPoS's TODO includes **Reward Distribution** and **Valid Stakes Calculation**. Those features will be described in future updates.
 
-Crust uses **GPoS(Guaranteed Proof of Stake)** as its mechanism for selecting the validator set. to maximize chain security. Actors who are interested in maintaining the network can run a validator node. At genesis, Crust will have a limited amount of slots available for these validators, but this number will grow over time to over one thousand.
+Crust uses **GPoS(Guaranteed Proof of Stake)** as its mechanism for selecting the validator set. to maximize chain security. Actors who are interested in maintaining the network can run a validator node. At genesis, Crust will have a limited amount of slots available for these validators(6 in Alphanet), but this number will grow over time.
 
-The system encourages CRU holders to participate as guarantors. Guarantors may back up to 16 validators as trusted validator candidates.
-
-Validators assume the role of producing new blocks in BABE, validating parachain blocks, and guaranteeing finality. Guarantors can choose to back select validators with their stake.
+The system encourages CRU holders to participate as guarantors. Validators assume the role of producing new blocks in BABE and guaranteeing finality. Guarantors can choose to back select validators with their stake.
 
 ### Valid Stakes
 
 GPoS limited validators' stakes according to the formula below:
 
 ```
-v_stake_limit = v_workload * (total_CRUs * 50%) / total_workload
+v_stake_limit = v_workload * (total_CRUs * R') / total_workload
+R' = R * (1 + Y*Z*M)
 ```
 
-> `v_stake_limit` means the stake limit of validator, `v_workload` means the storage amount of validator, `total_CRUs` means the total issurance, `total_workload` means the total storage amount
+> `v_stake_limit` means the stake limit of validator, `v_workload` means the storage amount of validator, `total_CRUs` means the total issuance, `total_workload` means the total storage amount, `R` means the coefficient of exchange, `Y` means the coefficient of meaningful file, `Z` means the coefficient of account index, `M` means the meaningful file rate
 
 The stake limitation will convert into `valid stakes` in both *Validator* and *Guarantor*. This will be used for the reward calculation.
 
@@ -115,8 +114,4 @@ Then if V1 bond extra stakes up to 30,000 CRUs, then the guarantee map will look
 After the Passive Checking in the end of era, GPoS will select next era's validator set based on validator's `total_staker_stakes` = `Valid Stakes` + `Validator's Guarantors voted total stakes`. Then the TopDown will sort the candidates by `total_staker_stakes`, and choose from high to low.
 
 ## Staking rewards distribution
-To explain how rewards are paid to validators and guarantors, we need to consider validator pools, where a validator pool consists of an elected validator together with the guarantors backing it. (Note: if a guarantor n with stake s backs several elected validators, say k, the NPoS election mechanism will split its stakes into pieces s_1, s_2, …, s_k, so that it backs validator i with stake s_i. In that case, guarantor n will be rewarded the same as if there were k guarantors in different pools, each backing a single validator i with stake s_i). For each validator pool, we keep a list of guarantors with the associated stakes.
-
-The general rule for rewards across validator pools is that two validator pools get paid the same amount of CRUs for equal work, i.e. they are NOT paid proportional to the stakes in each pool. Within a validator pool, a (configurable) part of the reward goes to pay the validator's commission fees and the remainder is paid pro-rata (i.e. proportional to stake) to the guarantors and validator. Notice in particular that the validator is rewarded twice: once as commission fees for validating, and once for nominating itself with stake.
-
-Staking and NPOS mechanism referenced from: https://wiki.polkadot.network/docs/en/learn-staking
+> TODO
