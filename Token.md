@@ -25,5 +25,5 @@ Validators and candidates are all be storage providers. When a storage provider 
 ## To be staked for network maintenance purpose
 Crust is a PoS-based blockchain system, which means the block generation is mainly based on token staking. The CRU token is the staking token to maintain the stability and security of Crust network.
 
-##To be used for governance of the network
+## To be used for governance of the network
 CRU can be used for advance and voting of on-chain governance mechanisms.
