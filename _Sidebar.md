@@ -2,7 +2,7 @@
 
 #### Basics
 - [Home](https://github.com/crustio/crust/wiki)
-- [Currency](https://github.com/crustio/crust/wiki/Currency)
+- [Token](https://github.com/crustio/crust/wiki/Token)
 - [Roles](https://github.com/crustio/crust/wiki/Roles)
 - [GPoS](https://github.com/crustio/crust/wiki/GPoS)
 - [Storage](https://github.com/crustio/crust/wiki/Storage)
