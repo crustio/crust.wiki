@@ -1,8 +1,3 @@
-In staking, you can be either a guarantor or a validator.
-As a guarantor, you can guarantee one or more (up to 16) validator candidates that you trust to help you earn rewards in CRUs. 
-
-A validator node is required to be responsive 24/7, perform its expected duties in a timely manner, and avoid any slashable behavior. You can check the validator guide page in *future release*.
-
 ## GPoS(Guaranteed Proof of Stake)
 
 > Following description is based on the GPoS implementation of AlphaNet and is not final.  GPoS's TODO includes **Reward Distribution** and **Valid Stakes Calculation**. Those features will be described in future updates.
