@@ -10,10 +10,10 @@ CRUs serve six key functions in Crust:
 - To be staked for maintenance of the GPoS consensus in Crust
 - To be used for governance of the network
 
-## CRUs to pay transaction fee
+## Network user to pay transaction fee
 Crust is a public block chain, users need to pay fees to make their transactions be accepted.
 
-## Guarantee validators for reward
+## To guarantee Crust nodes
 A guarantor can guarantee one or more (up to 16) validator candidates on CRU to earn rewards. CRUs and storage capacity which participants provide will be used to facilitate the consensus mechanism that underpins Crust. Participants will put their CRUs at risk (via staking) to perform functions such as voting and block generation. The staking of CRUs acts as a **guarantee** for malicious participants whom will be punished by the network by getting their CRUs slashed. The CRUs required to participate in the network will vary depending on the activity which is being performed, the duration the CRUs will be staked for, the network storage capacity, and the total number of CRUs staked.
 
 ## CRUs for storage payment
