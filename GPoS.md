@@ -101,7 +101,7 @@ Then if V1 bond extra stakes up to 30,000 CRUs, then the guarantee map will look
 | Name | Role      | Bonded Stakes | Valid Stakes | Stake Limit | Vote Targets   | Real Targets       | Validator's Guarantors |
 |------|-----------|---------------|--------------|-------------|----------------|--------------------|------------------------|
 | V1   | Validator | **30,000**    | **30,000**   | 40,000      | /              | /                  | **[V1]**               |
-| G1   | Guarantor | 900,000       | 10,000       | /           | [(V1, 18,000)] | **[(V1, 18,000)]** | /                      |
+| G1   | Guarantor | 900,000       | 10,000       | /           | [(V1, 18,000)] | **[(V1, 10,000)]** | /                      |
 | G2   | Guarantor | 40,000        | **0**        | /           | [(V1, 2,000)]  | **None**           | /                      |
 
 ### TopDown Election
