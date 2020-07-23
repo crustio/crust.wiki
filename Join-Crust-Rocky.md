@@ -1,13 +1,13 @@
-> **_NOTE:_**  Before you start the exploration of Crust Alphanet, please note that the Alphanet is an unstable test net, data erasing and start-from-genesis are likely to happen.
+> **_NOTE:_**  Before you start the exploration of Crust Rocky(aka. Alphanet), please note that the Rocky is an unstable test net, data erasing and start-from-genesis are likely to happen.
 
-## Explore AlphaNet
+## Explore Rocky
 
 You can check from:
 1. [Crust Explore](http://explorer.crust.network/) directly.
 2. Using Polkadot apps, by set remote endpoint of `Settings -> remote node/endpoint to connect to` to `ws://139.196.122.228:6008/`
 
 ## Roles
-Crust Alphanet has four roles: validator, candidate, guarantor and user
+Crust Rocky has four roles: validator, candidate, guarantor and user
 
 ## Validator
 Validators are nodes generate blocks in the Crust network, and maintain the entire blockchain network. The validator node needs to have storage resources to bond guarantees. It can receive staking CRU tokens of the corresponding amount, and it needs to stay online, so the validator node is also a node that provides storage resources. The **validator  participating in the network can obtain the rewards given to the packaged blocks separately and the reward share of each cycle of the blockchain**, and bear the risk of fined assets. Validators can also sell storage resources to gain revenue through the storage transaction market.
@@ -27,7 +27,7 @@ One guarantor is an account that provides guarantee for any one or more nodes in
 Users refer to buyers who use Crust network resources, mainly referring to users who use storage and computing resources. Users will use CRU tokens or other token assets supported in the Crust network to purchase resources and services, such as, the currently officially released first Crust-based web disk application - [Crust Cloud Storage Client](https://github.com/crustio/crust/wiki/Crust%E4%BA%91%E7%9B%98%E7%94%A8%E6%88%B7%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C) (you can find the download link in `Related Downloads`).
 
 ## Get CRUs
-CRUs in alphanet are only for testing purpose, you can send email to CrustNetwork@gmail.com to get CRUs for free.
+CRUs in rocky are only for testing purpose, you can send email to CrustNetwork@gmail.com to get CRUs for free.
 Please include following info in your request:
 * Your account
 * Your affiliation
@@ -44,11 +44,7 @@ We encourage everyone to explore Crust from the very beginning. At the same time
 Contact CrustNetwork@gmail.com for your rewards.
 
 ## Related Downloads
-Crust Cloud Storage Client [Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
-[Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
-[Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
-
-Crust Client[Download](https://github.com/crustio/crust-client) 
-
+- Crust Cloud(*Coming soon*)
+- [Crust Client](https://github.com/crustio/crust-client) 
 
 [中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
