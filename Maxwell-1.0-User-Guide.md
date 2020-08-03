@@ -1,6 +1,4 @@
-# Crust Maxwell 1.0 User Guide
-
-[中文](https://github.com/crustio/crust/wiki/Maxwell-用户手册)
+[中文](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
 
 Maxwell 1.0 is the first public testnet of Crust Network. Everyone can trade, guarantee and store data on the network through testnet tokens, and can also provide storage space to become a network validate node, welcome to join.
 
@@ -42,11 +40,11 @@ The guarantor provides guarantees to one or more nodes in Crust network. Any acc
 
 Storage users are consumers who use Crust network resources. Currently, storage users need to use CRU tokens to purchase storage resources and services.
 
-<center>entrance：Crust Cloud →「Storage」module</center>
+<center>Entrance：Crust Cloud →「Storage」module</center>
 
 ![store](https://www.showdoc.cc/server/api/attachment/visitfile/sign/1f8a3fa8abc42b4f351d62acfcd45cb7?showdoc=.jpg)
 
-### 4.Run a node
+### 4. Run a node
 
 Currently, users who provide storage resources can run two kinds of nodes: validators and candidates.
 
@@ -89,17 +87,17 @@ Please refer the [Node Setup Guide](https://shimo.im/docs/V6yDpTJgH8TgYwgX).
 
 #### 1. Validator/Candidate
 
-After the node has reported the normal workload according to the [Node Setup Guide](https://shimo.im/docs/V6yDpTJgH8TgYwgX#anchor-gohi)), we can see its Stake Limit. then you can Bond、Stake、Set Guarantee Fee or Receive Guarantee.
+After the node has reported the normal workload according to the [Node Setup Guide](https://shimo.im/docs/V6yDpTJgH8TgYwgX#anchor-gohi), we can see its Stake Limit. then you can Bond、Stake、Set Guarantee Fee or Receive Guarantee.
 
 - **Bond**  
-Users can bond the controller and stash accounts through [CRUST APPs](http://apps.crust.network). It should be noted here that all the initial bonding amount will be pledged to themselves.
+Users can bond the controller and stash accounts through [Crust Apps](http://apps.crust.network). It should be noted here that all the initial bonding amount will be pledged to themselves.
 
 ![bond](https://www.showdoc.cc/server/api/attachment/visitfile/sign/16613a5a0de5b3eb8dddb1b103477645?showdoc=.jpg)
   
 - **Guarantee Fee**  
   Refer to the economic white paper, the guarantee fee is a ratio of the node returning the income to the guarantor. 100% means that the guarantor gets all the stake income, and 80% means that the guarantor can get 80 % of income.
 
-- **Stake limit**  
+- **Stake Limit**  
   During Crust Maxwell 1.0, the stake limit is eassly calculated as: 1TB storage bring map to 88,000 CRU.
 
 - **Reward**：  
@@ -121,7 +119,7 @@ After workreport, you need to complete 2 steps to become a Provider:
   ![pledge](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
 
 - **Register**  
-  2 ways to register, register from [Karst](https://shimo.im/docs/V6yDpTJgH8TgYwgX#anchor-ZXoD) or register from [CRUST APPs](http://apps.crust.network)
+  2 ways to register, register from [Karst](https://shimo.im/docs/V6yDpTJgH8TgYwgX#anchor-ZXoD) or register from [Crust Apps](http://apps.crust.network)
   ![register](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ebd5e8aa5338f9e8e72f0eff699dc74b?showdoc=.jpg)
 
 After completing the registration, users can get the registration information of the node from the chain, and place an order to send the file to the node.
