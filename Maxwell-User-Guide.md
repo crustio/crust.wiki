@@ -91,45 +91,45 @@ Please refer the [Node Setup Guide](https://shimo.im/docs/V6yDpTJgH8TgYwgX).
 
 After the node has reported the normal workload according to the [Node Setup Guide](https://shimo.im/docs/V6yDpTJgH8TgYwgX#anchor-gohi)), we can see its Stake Limit. then you can Bond、Stake、Set Guarantee Fee or Receive Guarantee.
 
-- **Bond**
+- **Bond**  
 Users can bond the controller and stash accounts through [CRUST APPs](http://apps.crust.network). It should be noted here that all the initial bonding amount will be pledged to themselves.
 
 ![bond](https://www.showdoc.cc/server/api/attachment/visitfile/sign/16613a5a0de5b3eb8dddb1b103477645?showdoc=.jpg)
   
-- **Guarantee Fee**
+- **Guarantee Fee**  
   Refer to the economic white paper, the guarantee fee is a ratio of the node returning the income to the guarantor. 100% means that the guarantor gets all the stake income, and 80% means that the guarantor can get 80 % of income.
 
-- **Stake limit**
+- **Stake limit**  
   During Crust Maxwell 1.0, the stake limit is eassly calculated as: 1TB storage bring map to 88,000 CRU.
 
-- **Reward**：
-  - **Block reward(Validator Only)**
+- **Reward**：  
+  - **Block reward(Validator Only)**  
   At the beginning of each era, new Validators (block producing nodes) will be selected. In Crust Maxwell 1.0, the block reward is 5.073 CRU per era.
   
-  - **Stake Reward**
+  - **Stake Reward**  
   All Candidates can get Stake rewards, which will be distributed according to the ratio of their own staking to the total staking. In Crust Maxwell 1.0, the pledge reward is 285.192 CRU per era.
 
-- **Slash**
+- **Slash**  
   Maxwell's slashing mechanism is same as Kusama. Generally speaking, each session monitors whether the Validator (block-producing node only, Candidate is not affected) is online to punish the penalty. The upper limit of the penalty is 7% of the pledge amount. If in one session, the validator offline rate is less than 10%, them no penalty will be triggered.
 
 #### 2.Storage Provider
 
 After workreport, you need to complete 2 steps to become a Provider:
 
-- **Pledge**
+- **Pledge**  
   The pledge determines the upper limit of the order that the node can accept. Each time an order is received, the pledge will be consumed, and the consumption ratio is 1:1 in Crust Maxwell 1.0. For example, when a node pays a deposit of 100 CRU, the node can only accept storage orders with a total price of 100 CRU.
   ![pledge](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
 
-- **Register**
+- **Register**  
   2 ways to register, register from [Karst](https://shimo.im/docs/V6yDpTJgH8TgYwgX#anchor-ZXoD) or register from [CRUST APPs](http://apps.crust.network)
   ![register](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ebd5e8aa5338f9e8e72f0eff699dc74b?showdoc=.jpg)
 
 After completing the registration, users can get the registration information of the node from the chain, and place an order to send the file to the node.
 
-- **Reward**
+- **Reward**  
   Storage Provider can get all the reward from the order paid by users.
 
-- **Punishment**
+- **Punishment**  
   In Crust Maxwell 1.0, If node lost a file (in 300 era) :
 
   - Lost 15 work reports (SLA more than 95%): no punishment;
@@ -144,7 +144,9 @@ As one of the subjects participating in Crust, users play a particularly importa
 
 The guarantor is one of core concept of GPOS. The user obtains the corresponding guaranteed income by collateralizing his CRU to the Validator or Candidate.
 
-1. Create stash account
+#### 1. Create accounts
+
+- Create stash account
 
 Select "Accounts" in the left navigation bar, then click "Add account".
 
@@ -156,17 +158,19 @@ Enter the account name and the password to protect the account, click "Save", th
 
 We use the first newly created account TESTACCOUNT as the Stash account. The Stash account is the user's main account, used to manage the user's assets. Some CRUs are required in the account for subsequent operations such as various transactions and asset mortgages.
 
+- Create controller account
+
 Repeat the steps to create another account to create controller account.
 
 ![account3](https://www.showdoc.cc/server/api/attachment/visitfile/sign/9e332aa342f7e348094f928fcb129c27?showdoc=.jpg)
 
 You can name the new account as “TEST_CONTROLLER” to remind ourselves that this account will be used as a Controller to manipulate assets. T Some CRUs are required in the account to pay transaction fees for various actions.
 
-2. Get token
+#### 2. Get token
 
 Transfer the token to your stash account and controller account,transfer the main fund to stash account for guarantee,the fund in controller account is for pay transactions.
 
-3. Establish a bond relationship
+#### 3. Establish a bond relationship
 
 Click "Staking" in the left navigation bar, click "Account actions".
 ![bond1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/518d5f484cff9790a8b6067f4b10058a?showdoc=.jpg)
@@ -178,14 +182,14 @@ Since the Bond action involves on-chain operations, it is necessary to unlock th
 ![bond3](https://www.showdoc.cc/server/api/attachment/visitfile/sign/2cc924cce098eab03fb58bf4335d5c4f?showdoc=.jpg)
 
 Finally, Bond is successful, and you can see a new Bond relationship has been created in the page.
-  ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ea77d8c40a5d16cfee08ed9c124565d5?showdoc=.jpg)
+![bond4](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ea77d8c40a5d16cfee08ed9c124565d5?showdoc=.jpg)
 
-4. Select Validator or Candidate
+#### 4. Select Validator or Candidate
 
 Go to "Staking"->"Staking overview", you can view the current status of all validators. Among them, the stake limit is calculated by the storage capacity provided by the node, which represents the upper limit of stake that the node can accept; total stake represents the amount of the node's own stake plus the sum of the amount guaranteed by all guarantors to the node, if the total stake reaches Stake limit, the node cannot receive more stakes and guarantees; the own stake represents the amount that the node stakes to itself; the guarantee fee represents the node guarantee fee ratio, the higher the guarantee fee ratio, the higher the income guarantor obtained by guaranteeing the node; points represents the score obtained by the current era node, which will affect the reward at the end of era.
 ![staking overview](https://www.showdoc.cc/server/api/attachment/visitfile/sign/cef3fef9f991704c6f0167721c9b0ad3?showdoc=.jpg)
 
-5. Guarantee
+#### 5. Guarantee
 
 In “Account actions” page, Click the function button under the“Bond”butto, click “Set guarantee”.
 ![guarantee1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/97bb8ba298358369953a07384d7cdb08?showdoc=.jpg)
@@ -200,4 +204,4 @@ The guaranteed income will go to the Stash account by default. But if the node y
 
 ### Storage User
 
-The storage function is one of the key functions of Crust network. Storage users can store files through storage service provided by Crust nodes by paying a certain amount CRU. For specific operations, please refer to the user manual of the cloud storage application Crust cloud(*Comming Soon*).
+The storage function is one of the key functions of Crust network. Storage users can store files through storage service provided by Crust nodes by paying a certain amount CRU. For specific operations, please refer to the user manual of the cloud storage application Crust Cloud(*Comming in the mid of August*).
