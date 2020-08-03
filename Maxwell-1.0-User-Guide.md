@@ -67,11 +67,11 @@ Currently, users who provide storage resources can run two kinds of nodes: valid
 
 ### How to get testnet token?
 
-https://shimo.im/docs/j89RkcXGYWTcw6dP/read
+https://shimo.im/docs/HVwwCwq3k9CdYXHT/
 
 ### How to submit bugs/suggestions?
 
-https://shimo.im/docs/vTDx9yVqk6HPtd6P
+https://shimo.im/docs/y9YDGvhrwhpC8Rdj/
 
 ## Node
 
