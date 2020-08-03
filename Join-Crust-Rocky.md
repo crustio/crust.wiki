@@ -1,4 +1,4 @@
-> **_NOTE:_**  Before you start the exploration of Crust Rocky(aka. Alphanet), please note that the Rocky is an unstable test net, data erasing and start-from-genesis are likely to happen.
+> **_NOTE:_**  This doc was **ARCHIVED**, please follow the docs shows in TOC to continue exploring Crust Network
 
 ## Explore Rocky
 
@@ -47,4 +47,4 @@ Contact CrustNetwork@gmail.com for your rewards.
 - Crust Cloud(*Coming soon*)
 - [Crust Client](https://github.com/crustio/crust-client) 
 
-[中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Alphanet)
+[中文](https://github.com/crustio/crust/wiki/%E5%8A%A0%E5%85%A5Crust-Rocky)

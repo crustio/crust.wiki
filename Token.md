@@ -1,3 +1,5 @@
+> **_NOTE:_**  This doc was **ARCHIVED**, please follow the docs shows in TOC to continue exploring Crust Network
+
 ## What are CRUs?
 CRU is the native token of the Crust network in a similar way that BTC is the native token of Bitcoin or ether is the native token of the Ethereum blockchain.
 

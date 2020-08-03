@@ -1,5 +1,14 @@
-## What is Crust
-Crust normally refers to a digitally encrypted application layer built on TEE (Trusted Execution Environment)-based **MPOW(Meaningful Proof Of Work)** protocol. It is also a new generation of blockchain technology that supports decentralized storage and computing.
+# Crust Wiki Home
 
-## Join Crust
-See our [Alphanet Plan](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
+## What is Crust
+
+CRUST implements the incentive layer protocol for decentralized storage. It is adaptable to multiple storage layer protocols such as IPFS, and provides support for the application layer. Crust's architecture also has the capability of supporting a decentralized computing layer and building a decentralized cloud ecosystem.
+
+## Join to Play
+
+See our [Maxwell TestNet Plan](https://github.com/crustio/crust/wiki/Maxwell-User-Guide)
+
+## Hack on Crust
+- [Crust](https://github.com/crustio/crust#building)
+- [Crust sWorker](https://github.com/crustio/crust-sworker#local-device-model-for-developers)
+- [Karst](https://github.com/crustio/karst#install--run)

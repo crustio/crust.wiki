@@ -1,4 +1,4 @@
-> **_NOTE:_**  在你开始探索Crust Alphanet之前，请注意：Alphanet是功能不稳定的测试网络，网络中存储的数据有被擦除的可能。
+> **_NOTE:_**  此文档已经已经被设为只读模式，请关注目录中最新的Crust文档以探索和了解Crust Network
 
 ## 探索Crust测试网
 
@@ -42,14 +42,4 @@ Crust运营团队将会在申请后的3个工作日内完成CRU分发。
   
 领取奖励请联系我们：Email: CrustNetwork@gmail.com
 
-
-## 相关下载
-
-Crust云盘客户端[Linux](http://101.132.117.183:9000/链盘_V0.1.9_setup.AppImage)
-[Windows]( http://101.132.117.183:9000/链盘_V0.1.9_setup.exe)
-[Mac](http://101.132.117.183:9000/链盘_V0.1.9_setup.dmg)
-
-Crust 节点客户端 [Crust Client](https://github.com/crustio/crust-client) 
-
-
-[English](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
+[English](https://github.com/crustio/crust/wiki/Join-Crust-Rocky)

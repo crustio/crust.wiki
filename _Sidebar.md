@@ -1,26 +1,15 @@
-[🎉Join our Alphanet](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
+[🎉Join our Maxwell 1.0](https://github.com/crustio/crust/wiki/Maxwell-User-Guide)
 
-#### Basics
-- [Home](https://github.com/crustio/crust/wiki)
-- [Token](https://github.com/crustio/crust/wiki/Token)
-- [Roles](https://github.com/crustio/crust/wiki/Roles)
-- [GPoS](https://github.com/crustio/crust/wiki/GPoS)
-- [Storage](https://github.com/crustio/crust/wiki/Storage)
-- [Fee](https://github.com/crustio/crust/wiki/Fee)
+### EN
 
-#### Hack on Crust
+- [User Guide](https://github.com/crustio/crust/wiki/Maxwell-User-Guide)
+- [Node Setup](https://shimo.im/docs/V6yDpTJgH8TgYwgX/)
+- [How to get CRU(Test Coin)](https://shimo.im/docs/HVwwCwq3k9CdYXHT/)
+- [How to contribute](https://shimo.im/docs/y9YDGvhrwhpC8Rdj/)
 
-- [JS-SDK](https://github.com/crustio/crust-api)
-- [Crust Chain](https://github.com/crustio/crust)
-- [Crust Tee](https://github.com/crustio/crust-tee)
-- [Crust Client](https://github.com/crustio/crust-client)
+### ZH
 
-#### Join Testnet
-
-- [Join Alphanet](https://github.com/crustio/crust/wiki/Join-Crust-Alphanet)
-- [Check TEE supportive](https://github.com/crustio/crust/wiki/Check-TEE-supportive)
-
-#### Join Mainnet
-
-- Coming soon
-
+- [用户手册](https://github.com/crustio/crust/wiki/Maxwell-用户手册)
+- [节点手册](https://github.com/crustio/crust/wiki/Maxwell-节点手册)
+- [如何领取CRU(测试币)](https://github.com/crustio/crust/wiki/如何领取CRU)
+- [如何提交Bug和优化建议](https://github.com/crustio/crust/wiki/如何提交Bug和优化建议)

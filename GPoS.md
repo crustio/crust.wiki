@@ -1,3 +1,5 @@
+> **_NOTE:_**  This doc was **ARCHIVED**, please follow the docs shows in TOC to continue exploring Crust Network
+> 
 ## GPoS(Guaranteed Proof of Stake)
 
 > Following description is based on the GPoS implementation of AlphaNet and is not final.  GPoS's TODO includes **Reward Distribution** and **Valid Stakes Calculation**. Those features will be described in future updates.

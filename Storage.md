@@ -1,3 +1,5 @@
+> **_NOTE:_**  This doc was **ARCHIVED**, please follow the docs shows in TOC to continue exploring Crust Network
+
 The capacity of storage one candidate or validator provided will determine how many CRUs it can stake.
 
 ## Storage capacity

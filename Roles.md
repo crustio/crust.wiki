@@ -1,3 +1,5 @@
+> **_NOTE:_**  This doc was **ARCHIVED**, please follow the docs shows in TOC to continue exploring Crust Network
+
 There are four roles in Crust network: validator, candidate, guarantor and user.
 
 ## Validator
