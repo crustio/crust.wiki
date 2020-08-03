@@ -1,5 +1,5 @@
-[🎉Join our Maxwell 1.0](https://github.com/crustio/crust/wiki/Maxwell-1.0-User-Guide)  
-[🎉加入我们的Maxwell 1.0](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
+[🎉 Join our Maxwell 1.0](https://github.com/crustio/crust/wiki/Maxwell-1.0-User-Guide)  
+[🎉 加入我们的Maxwell 1.0](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
 
 ### EN
 

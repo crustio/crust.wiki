@@ -111,7 +111,6 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 节点按照挖矿手册进行了正常的工作量上报后，就具备成为Provider的能力，要成为Provider需要完成2个步骤
 
 - **保证金（Pledge）**  
-
 保证金决定了节点能够接单的上限，每接一笔订单，保证金就会被消耗，消耗的比例在Maxwell中是1:1。举例来讲，当节点缴纳100CRU的保证金，那么节点就只能接受总价100 CRU的存储订单。
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
@@ -120,7 +119,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 注册有2种方式，[Karst](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-R8YS)和Apps
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ebd5e8aa5338f9e8e72f0eff699dc74b?showdoc=.jpg)
 
-完成注册后，用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
+  完成注册后，用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
 Provider能够获取订单的全部收益。

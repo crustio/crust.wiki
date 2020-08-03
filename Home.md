@@ -4,7 +4,7 @@ CRUST implements the incentive layer protocol for decentralized storage. It is a
 
 ## Join to Play
 
-See our [🎉Maxwell TestNet Plan🎉](https://github.com/crustio/crust/wiki/Maxwell-1.0-User-Guide)
+See our [🎉 Maxwell TestNet Plan 🎉](https://github.com/crustio/crust/wiki/Maxwell-1.0-User-Guide)
 
 ## Hack on Crust
 - [Crust](https://github.com/crustio/crust#building)
