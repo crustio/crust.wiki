@@ -10,4 +10,4 @@
 
 ![](https://uploader.shimo.im/f/AjmDQR9gReDGQrmF.png)
 
-提交后请将关于 Bug 的截图反馈给 Crust 官方小助手@小脆皮，请扫描下方微信二维码，通过审核后会微信通知您。
+提交后请将关于 Bug 的截图反馈给 Crust 官方小助手@小脆皮，微信ID：crust_kele，通过审核后会微信通知您。
