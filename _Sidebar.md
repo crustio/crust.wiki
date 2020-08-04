@@ -13,5 +13,5 @@
 
 - [用户指南](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
 - [节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)
-- [如何领取CRU(测试币)](https://shimo.im/docs/j89RkcXGYWTcw6dP)
+- [如何领取CRU(测试币)](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
 - [如何提交Bug和优化建议](https://shimo.im/docs/vTDx9yVqk6HPtd6P/)
