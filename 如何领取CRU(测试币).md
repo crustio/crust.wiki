@@ -20,12 +20,12 @@
 
 2. 在左侧导航栏中选中 “Accounts”，然后点击 “Add account”。
 
-![]https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png
+![](https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png)
 
 3. 输入账号名称以及保护账号用的密码，点击 “Save”，账号将被默认备份在您的设备上。
 
-![]https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png
+![](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png)
 
 4. 返回左侧导航栏 “Accounts”，将鼠标光标放在您的 Stash 账号一栏光标上，点击后右上角会出现 “address  copied” 字样，便可将 Stash 账号地址发给小脆皮。
 
-![]https://uploader.shimo.im/f/4E0X72YsZMVMBu27.png
+![](https://uploader.shimo.im/f/4E0X72YsZMVMBu27.png)
