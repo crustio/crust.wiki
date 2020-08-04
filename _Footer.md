@@ -1,4 +1,6 @@
-**Contact us in the community if you have any questions or suggestions**
+**Follow us to get latest information of Crust Network**
 
-- WeChat：crust_kele
-- Telegram：https://t.me/CrustNetwork
+- Twitter: https://twitter.com/CrustNetwork
+- Telegram: https://t.me/CrustNetwork
+- Medium: https://medium.com/@crustnetwork
+- WeChat: crust_kele
