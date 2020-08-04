@@ -68,7 +68,7 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 ### [如何领取CRU测试币](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
 
-### [如何反馈Bug/提出优化建议](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4Bug%E5%92%8C%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
+### [如何反馈Bug/优化建议](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4Bug%E5%92%8C%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
 
 ## 节点操作指南
 
