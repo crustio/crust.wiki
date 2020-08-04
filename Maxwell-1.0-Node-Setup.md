@@ -13,7 +13,7 @@
 5. [Configuration](#5-Configuration)  
     5.1 [Config node settings](#5.1-Config-node-setting)  
     5.2 [Generate compose file](#5.2-Generate-compose-file)  
-6. [Start Node](#6-Start-Node)
+6. [Start Node](#6-Start-Node)  
     6.1 [Start Chain](#6.1-Start-Chain)  
     6.2 [Start API](#6.2-Start-API)  
     6.3 [Start sWorker](#6.3-Start-sWorker)  
