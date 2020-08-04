@@ -6,7 +6,7 @@
     3.1 [Create stash account](#3.1-Create-stash-account)  
     3.2 [Create controller account](#3.2-Create-controller-account)  
     3.3 [Bond](#3.3-Bond)  
-4. [Software Environment](#4-Software-Environment)
+4. [Software Environment](#4-Software-Environment)  
     4.1 [BIOS settings](#4.1-BIOS-setting)  
     4.2 [Download Crust node](#4.2-Download-Crust-node)  
     4.3 [Install dependencies](#4.3-Install-dependencies)  
@@ -33,11 +33,11 @@ In this tutorial, we will introduce how to become a validator (verifier) ​​a
 
 > ***Note***: Make sure your CPU supports SGX. Run a [checking script](https://github.com/crustio/crust/wiki/Check-TEE-supportive) or search from [Intel Official Website](https://www.intel.com/content/www/us/en/search.html)
 
-|    |Recommended Configuration |
-|:----|:----|:----|
-|Node Service |Intel Core i5-9600KF processor (support SGX, check other adequate processor type from intel official );Western Digital 512G solid state disk(as system disk to store node data);8G RAM or above;Hard Disk Seagate (SEAGATE) Surveillance Hard Disk 8TB Cool Eagle Series 7200 rpm 256M (as storage disk, storage service data); |
-|IO |Ubuntu 16.04/18.04 |
-|Bandwidth |100M，stable |
+|              | Recommended Configuration                                                                                                                                                                                                                                                                                                       |
+|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Node Service | Intel Core i5-9600KF processor (support SGX, check other adequate processor type from intel official );Western Digital 512G solid state disk(as system disk to store node data);8G RAM or above;Hard Disk Seagate (SEAGATE) Surveillance Hard Disk 8TB Cool Eagle Series 7200 rpm 256M (as storage disk, storage service data); |
+| OS           | Ubuntu 16.04/18.04                                                                                                                                                                                                                                                                                                              |
+| Bandwidth    | 100M，stable                                                                                                                                                                                                                                                                                                                    |
 
 ## 3. Account
 
