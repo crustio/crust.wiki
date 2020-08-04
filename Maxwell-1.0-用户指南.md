@@ -15,7 +15,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 ### 1. 转账
 
-<center>入口1: apps.crust.network →「Transfer」</center>
+<center>入口1: Crust Apps →「Transfer」</center>
 
 ![转账2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/776eb5b2df114c924ce0c0eb781667e3?showdoc=.jpg "转账2")
 
@@ -25,7 +25,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 ### 2. 质押（GPoS）
 
-<center>入口1：apps.crust.network →「Staking」</center>
+<center>入口1：Crust Apps →「Staking」</center>
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg)
 
@@ -45,7 +45,7 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 ### 4. 运行节点
 
-目前，提供存储资源的用户可以运行两种节点：验证人和候选人。
+具有存储资源的用户可以运行两种节点：验证人和候选人。
 
 **验证人**是Crust 网络中负责打包并生成区块的节点，维护着整个区块链网络的共识。验证人节点需要质押一定额度（根据提供的存储资源大小和占比）的CRU 通证，且需要保持在线。所以验证人节点也是一个提供存储资源的节点。参与到网络中的验证人节点可以获得单独给予打包区块的奖励和区块链每个周期的奖励分成，同时也要承担被罚没资产的风险。
 
@@ -66,11 +66,9 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 无论以哪种方式参与Crust 的测试网，都需要领取CRU 测试币。
 
-### 如何领取CRU 测试币？
-https://shimo.im/docs/j89RkcXGYWTcw6dP/read
+### [如何领取CRU测试币](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
 
-### 如何反馈Bug/提出优化建议？
-https://shimo.im/docs/vTDx9yVqk6HPtd6P
+### [如何反馈Bug/提出优化建议](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4Bug%E5%92%8C%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
 
 ## 节点操作指南
 
@@ -80,13 +78,13 @@ Crust网络由提供存储资源的节点组成。本节将详细介绍如何成
 
 ### 如何成为节点
 
-请参考[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK)进行配置。
+请参考[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)进行配置。
 
 ### 角色和操作
 
 #### 1. 验证人/候选人（Validator/Candidate）
 
-节点按照[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-H3Te)配置运行，并进行了正常的工作量上报后，就能够看到自己的质押上限了。接下来可以进行绑定、质押、设定担保费、接收担保等操作。
+节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就能够看到自己的质押上限了。接下来可以进行绑定、质押、设定担保费、接收担保等操作。
 
 - **绑定**  
 用户可以通过[Crust Apps](http://apps.crust.network)进行controller和stash账户的绑定，这里需要注意，初始绑定的金额会全部质押给自己。
@@ -110,7 +108,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 #### 2. 存储供应商（Storage Provider）
 
-节点按照[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-H3Te)配置运行，并进行了正常的工作量上报后，就具备了成为存储供应商的条件，要成为存储供应商需要完成2个步骤。
+节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就具备了成为存储供应商的条件，要成为存储供应商需要完成2个步骤。
 
 - **保证金（Pledge）**  
 保证金决定了节点能够接单的上限，每接一笔订单，保证金就会被消耗，消耗的比例在Maxwell中是1:1。举例来讲，当节点缴纳100CRU的保证金，那么节点就只能接受总价100 CRU的存储订单。
@@ -118,10 +116,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
 
 - **注册（Register）**  
-注册有2种方式，[Karst](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-R8YS)和Apps
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ebd5e8aa5338f9e8e72f0eff699dc74b?showdoc=.jpg)
-
-  完成注册后，用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
+参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
 存储供应商能够获取存储订单的全部收益。
