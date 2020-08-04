@@ -66,9 +66,9 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 无论以哪种方式参与Crust 的测试网，都需要领取CRU 测试币。
 
-### [如何领取CRU测试币](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
+### [如何领取CRU(测试币](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
 
-### [如何反馈Bug/提出优化建议](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4Bug%E5%92%8C%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
+### [如何反馈Bug/优化建议](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4Bug%E5%92%8C%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
 
 ## 节点操作指南
 
@@ -116,7 +116,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
 
 - **注册（Register）**  
-参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
+参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C/#register)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
 存储供应商能够获取存储订单的全部收益。

@@ -356,7 +356,7 @@ sudo docker-compose up -d karst
 ```
  
 
-### **8.5 保证金, 注册, 接单** 
+### **8.5 保证金, 注册, 接单** <h2 id="register"></h2>
 
 a. 设置保证金，进入 [Crust APPs](http://apps.crust.network)，左侧选择 Extrinsics 标签，第一个白框选择 Controller 账户，第二个白框左侧选择 market，右侧选择 pledge，第三个白框填写你要抵押的 CRU 数量，然后点击右下角的 Submit Transctions 发送交易: 
 
