@@ -1,39 +1,39 @@
 [English](https://github.com/crustio/crust/wiki/Maxwell-1.0-User-Guide)
 
-今天是Crust 具有里程碑意义的一天，Crust Network首个公开测试网——Maxwell 1.0版本正式上线，所有人都可以通过测试网代币在网络上进行交易、担保和存储，也可以提供存储空间成为节点进行挖矿，期待各位的加入。
+Crust Network首个公开测试网——Maxwell 1.0版本已经正式上线。测试网用户可以申领测试网代币并在Crust网络上进行交易、质押和存储，也可以提供存储空间成为节点进行挖矿，欢迎各位加入。
 
 ## 什么是Maxwell测试网
 
-Maxwell测试网可以理解为一个游戏的先行测试版本，这是一个用来测试和优化技术和产品的阶段，目的是在Crust 主网上线前，在一定规模的测试下，发现并修复可能出现的问题。所以公开测试网是开放给所有人来接入和访问的，Crust 的代码库也是开源和免费的，任何人都可以安装软件来体验我们的网络和产品。
+Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试。目的是在Crust Network主网上线前，在一定规模的测试下，发现并修复可能出现的问题，以及根据反馈不断优化。Maxwell测试网不设置门槛，开放给所有人来访问和接入。同时，Crust Network的核心代码库已经开源，任何人都可以根据指南步骤构建、安装和使用。
 
 **重要说明**
 
 1. Crust Network的协议尚未完全稳定和完成，所以可能会发生意外导致停止运行。
 2. 从官方领取的测试代币，除了测试和实验价值之外，并无其他价值。但是用户可以通过提交bug或者优化建议得到相应奖励。
 
-## 本版测试网功能概述
+## Maxwell测试网功能概述
 
 ### 1. 转账
 
-<center>入口1: Crust Cloud →「Wallet」</center>
-
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/4b5a78da415014ae48bdd79efaf3c518?showdoc=.jpg)
-
-<center>入口2: apps.crust.network →「Transfer」</center>
+<center>入口1: apps.crust.network →「Transfer」</center>
 
 ![转账2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/776eb5b2df114c924ce0c0eb781667e3?showdoc=.jpg "转账2")
 
-### 2. 担保（GPoS）
+<center>入口2: Crust Cloud →「Wallet」</center>
 
-<center>入口1：Crust Cloud →「担保」模块</center>
+![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/4b5a78da415014ae48bdd79efaf3c518?showdoc=.jpg)
 
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/73254d6df0df1169873edbb8a97917bb?showdoc=.jpg)
+### 2. 质押（GPoS）
 
-<center>入口2：apps.crust.network →「Staking」</center>
+<center>入口1：apps.crust.network →「Staking」</center>
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg)
 
-担保人是Crust 网络中为任意一个或多个节点提供担保的账户。拥有CRU 通证的账户都可以成为担保人，可将其CRU 作为担保资产，为节点提供担保从而获得相应的奖励。
+<center>入口2：Crust Cloud →「质押」模块</center>
+
+![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/73254d6df0df1169873edbb8a97917bb?showdoc=.jpg)
+
+Crust Network中的质押通过「担保」操作完成，担保人是Crust 网络中为任意一个或多个节点提供担保的账户。拥有CRU 通证的账户都可以成为担保人，可将其CRU 作为担保资产，为节点提供担保从而获得相应的奖励。
 
 ### 3.存储
 
@@ -41,28 +41,30 @@ Maxwell测试网可以理解为一个游戏的先行测试版本，这是一个�
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/1f8a3fa8abc42b4f351d62acfcd45cb7?showdoc=.jpg)
 
-存储用户是指使用Crust 网络资源的消费方，目前存储用户需要使用CRU 通证来购买存储资源和服务。
+存储用户是指使用Crust 网络中存储资源的用户方，目前存储用户需要使用CRU 通证来购买存储资源和服务。
 
 ### 4. 运行节点
 
 目前，提供存储资源的用户可以运行两种节点：验证人和候选人。
 
-**验证人**是Crust 网络中负责打包并生成区块的节点，维护着整个区块链网络的共识。验证人节点需要Staking一定额度（根据提供的存储资源大小和占比）的CRU 通证，且需要保持在线。所以验证人节点也是一个提供存储资源的节点。参与到网络中的验证人节点可以获得单独给予打包区块的奖励和区块链每个周期的奖励分成，同时也要承担被罚没资产的风险。验证人也可以通过存储交易市场出让存储资源获得收益。
+**验证人**是Crust 网络中负责打包并生成区块的节点，维护着整个区块链网络的共识。验证人节点需要质押一定额度（根据提供的存储资源大小和占比）的CRU 通证，且需要保持在线。所以验证人节点也是一个提供存储资源的节点。参与到网络中的验证人节点可以获得单独给予打包区块的奖励和区块链每个周期的奖励分成，同时也要承担被罚没资产的风险。
 
-**候选人**是Crust 网络中参与竞争成为验证人，但没有获得验证资格的节点，其和验证人的区别是，候选人节点不参与生成区块，不能获得单独给予生成区块节点的奖励，但是候选人可以获得区块链每个周期的奖励分成。并且也可以通过存储交易市场出让存储资源获得收益。
+**候选人**是Crust 网络中参与竞争成为验证人，但没有获得验证资格的节点，其和验证人的区别是，候选人节点不参与生成区块，不能获得单独给予生成区块节点的奖励，但是候选人可以获得区块链每个周期的奖励分成。
+
+候选人和验证人也可以通过存储交易市场出让存储资源获得收益。
 
 ***本篇文档主要阐述不同的角色如何参与到我们的Maxwell 测试网当中，并基于以上功能提供详细的功能介绍和操作示意。***
 
 ## Maxwell 1.0测试网的参与方式
 
-### 共有4种参与方式：
+### 主要有4种参与方式：
 
-1. 成为验证人/候选人节点，请参考[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK)进行配置。
-2. 成为存储提供商，请参考[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK)进行配置。
-3. 成为担保人，你需要了解“担保”的概念并在下文学习担保流程的操作。
-4. 成为存储用户，下载安装Crust Cloud客户端，体验「云存储」模块的上传下载功能。
+1. 成为验证人/候选人节点，请参考[节点操作指南](#节点操作指南)小节进行配置和体验。
+2. 成为存储供应商，请参考[节点操作指南](#节点操作指南)小节进行配置和体验。
+3. 成为担保人，请参考[用户操作指南](#用户操作指南)小节，了解“担保”的概念并进行相应操作。
+4. 成为存储用户，请参考[用户操作指南](#用户操作指南)小节，体验文件上传下载功能。
 
-但无论以哪种方式参与Crust 的测试网，都需要领取CRU 测试币。
+无论以哪种方式参与Crust 的测试网，都需要领取CRU 测试币。
 
 ### 如何领取CRU 测试币？
 https://shimo.im/docs/j89RkcXGYWTcw6dP/read
@@ -70,21 +72,21 @@ https://shimo.im/docs/j89RkcXGYWTcw6dP/read
 ### 如何反馈Bug/提出优化建议？
 https://shimo.im/docs/vTDx9yVqk6HPtd6P
 
-## 节点
+## 节点操作指南
 
 ### 概述
 
-Crust网络是由提供存储资源的节点组成，这个部分将详细介绍如何成为节点，以及成为节点之后，如何扮演不同的角色以获取奖励。
+Crust网络由提供存储资源的节点组成。本节将详细介绍如何成为节点，以及成为节点之后，如何扮演不同的角色，并获取对应奖励。
 
 ### 如何成为节点
 
 请参考[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK)进行配置。
 
-### 角色和术语表
+### 角色和操作
 
 #### 1. 验证人/候选人（Validator/Candidate）
 
-节点按照[《节点手册》](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-H3Te)进行了正常的工作量上报后，就能够看到自己的Stake Limit（质押上限）了，接下来便可以进行绑定、质押、设定担保费、接收担保等操作了。
+节点按照[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-H3Te)配置运行，并进行了正常的工作量上报后，就能够看到自己的质押上限了。接下来可以进行绑定、质押、设定担保费、接收担保等操作。
 
 - **绑定**  
 用户可以通过[Crust Apps](http://apps.crust.network)进行controller和stash账户的绑定，这里需要注意，初始绑定的金额会全部质押给自己。
@@ -103,12 +105,12 @@ Crust网络是由提供存储资源的节点组成，这个部分将详细介绍
   - Stake奖励
     所有的Candidate都能获得Stake奖励，会根据自身质押占总质押的比率进行分配，在Maxwell中，每个era的质押奖励为285.192个CRU。
 
-- **惩罚机制**  
-Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Validator（出块节点，Candidate不受影响）是否在线来进行惩罚，惩罚的上限为质押额度的7%，而本session低于10%的validator掉线并不会触发惩罚。
+- **罚没机制**  
+Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Validator（出块节点，Candidate不受影响）是否在线来进行罚没，罚没的上限为质押额度的7%，而本session低于10%的validator掉线并不会触发罚没。
 
-#### 2. 存储提供商（Storage Provider）
+#### 2. 存储供应商（Storage Provider）
 
-节点按照挖矿手册进行了正常的工作量上报后，就具备成为Provider的能力，要成为Provider需要完成2个步骤
+节点按照[节点手册](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-H3Te)配置运行，并进行了正常的工作量上报后，就具备了成为存储供应商的条件，要成为存储供应商需要完成2个步骤。
 
 - **保证金（Pledge）**  
 保证金决定了节点能够接单的上限，每接一笔订单，保证金就会被消耗，消耗的比例在Maxwell中是1:1。举例来讲，当节点缴纳100CRU的保证金，那么节点就只能接受总价100 CRU的存储订单。
@@ -122,7 +124,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
   完成注册后，用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
-Provider能够获取订单的全部收益。
+存储供应商能够获取存储订单的全部收益。
 
 - **相应惩罚**  
 在Maxwell中，节点如果丢失订单对应的文件，300个era为一个惩罚周期，如果丢失：
@@ -131,13 +133,13 @@ Provider能够获取订单的全部收益。
   - 大于15，小于等于30个 eras（服务可用性在90%-95%之间）：订单对应的保证金被扣除一半；
   - 大于30个eras（服务可用性低于90%）：订单对应的保证金全部扣除，订单终止，订单剩余未解锁金额全部返还给用户；
 
-## 用户
+## 用户操作指南
 
-用户作为参与Crust的主体之一，在整个网络中起到者尤为重要的作用。用户通过担保，存储订单等操作，使得整个网络平稳运行。在此同时，用户也会获得相应的收益，给网络注入活力。本节将从成为担保者和成为存储用户两个角度给出详细的操作指引。
+用户可以以多种角色参与到Crust网络中。作为担保人，用户可以发起担保操作完成质押，使得整个网络平稳运行，并获得相应收益；作为存储用户，用户可以根据需求发起存储订单，获得存储服务。本节将从成为担保者和成为存储用户两个角度给出详细的操作指引。
 
-### 担保者
+### 担保人
 
-担保者是GPOS的核心概念，用户通过将自己的CRU抵押给Validator或者Candidate来获得相应的担保收益。
+担保人是GPOS的核心概念，用户通过将自己的CRU担保给Validator或者Candidate来获得相应的质押收益。
 
 #### 1. 创建账号
 
@@ -145,7 +147,7 @@ Provider能够获取订单的全部收益。
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0348058a0018721f3fbfa7d8bedcc1ee?showdoc=.jpg)
 
-输入账号名称以及保护账号用的密码，点击“Save”，账号将被默认备份在您的设备上。
+输入账号名称以及保护账号用的密码，点击“Save”，账号将被默认备份在你的设备上。
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/331ba6c0a8e15cee87f2dcc323bbf55c?showdoc=.jpg)
 
@@ -156,9 +158,9 @@ Provider能够获取订单的全部收益。
 
 我们将新账号命名为TEST_CONTROLLER用来提醒自己，这个账号将用做Controller，用于操作资产。
 
-#### 2. 获取代币
+#### 2. 转入代币
 
-通过任何渠道将代币转入您的Stash账户和Controller账户内，主要的资金需要转入Stash用于担保，Controller里面的钱主要用于发送相关的交易。
+将代币转入Stash账户和Controller账户内，大部分代币需要转入Stash用于担保，Controller里的代币主要用于发送相关的交易。
 
 #### 3. 建立绑定关系
 
@@ -173,7 +175,7 @@ Provider能够获取订单的全部收益。
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/2cc924cce098eab03fb58bf4335d5c4f?showdoc=.jpg)
 
-最后，Bond成功了，可以看到在页面里新增了一个Bond关系。
+最后，Bond成功后，可以看到在页面里新增了一个Bond关系。
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ea77d8c40a5d16cfee08ed9c124565d5?showdoc=.jpg)
 
 #### 4. 查看和挑选Validator或者Candidate
@@ -199,4 +201,4 @@ Provider能够获取订单的全部收益。
 
 ### 存储用户
 
-存储功能是Crust网络的核心之一，存储用户可以通过支付一定的CRU来将文件存储到Crust节点提供的存储服务中。具体操作可以参考个人云空间Crust Cloud的使用手册（*会在8月中旬上线*）。
+存储功能是Crust网络的核心之一，存储用户可以通过支付一定的CRU来将文件存储到Crust节点提供的存储服务中。具体操作可以参考个人云空间Crust Cloud的使用手册（*Crust Cloud会在8月中旬上线*）。
