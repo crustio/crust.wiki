@@ -20,7 +20,7 @@
 7. [Join GPoS](#7-Join-GPoS)
 8. [Join Storage Market (Optional)](#8-Join-Storage-Market-Optional)  
     8.1 [Fixed public IP (Optional)](#81-Fixed-public-IP-Optional)  
-    8.2 [FastDFS setting](#82-FastDFS-setting)  
+    8.2 [FastDFS setting](#82FastDFS-setting)  
     8.3 [Karst configuration](#83-karst-configuration)  
     8.4 [Start Karst](#84start-karst)  
     8.5 [Pledge, Register, Order](#85-pledge-register-order)  
