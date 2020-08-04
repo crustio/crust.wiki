@@ -53,15 +53,15 @@ Enter the account name and the password, click "Save", the account will be backe
 
 ![create_stash](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png!thumbnail)
 
-We use the first newly created account `TESTACCOUNT` as the Stash account. The Stash account is the user's main account, used to manage the user's token. Some CRUs are required in the account for staking.
+We use this account (`TESTACCOUNT`) as the Stash account. The Stash account is the user's main account, used to manage the user's token. Some CRUs are required in the account for staking.
 
 ### 3.2 Create controller account
 
-Repeat the steps to create another account to create another account.
+Repeat the above steps to create another account (Controller account)
 
 ![create_controller](https://uploader.shimo.im/f/5zl4bEjo44KnHzUl.png!thumbnail)
 
-You can name the new account as "TEST_CONTROLLER" to remind ourselves that this account will be used as a Controller to manipulate assets. Some CRUs are required in the account to pay transaction fees for reporting works.
+This "TEST_CONTROLLER" account will be used as a Controller to manipulate assets. Some CRUs are required in the account to pay transaction fees for reporting works.
 
 ### 3.3 Bond
 
@@ -85,7 +85,7 @@ After bond operation, you can see that a Bond relationship has been added to the
 
 ### 4.1 BIOS setting
 
-Generally speaking, the SGX module of the machine is turned off by default, and we need to change it in the BIOS. First, set the "BIOS SGX" to enable, and turn off "Secure Boot" (some motherboards do not have this setting).
+SGX module is turned off by default, we need to turn it on in the BIOS. First, set the "BIOS SGX" to enable, and turn off "Secure Boot" (some motherboards do not have this setting).
 
 ### 4.2 Download Crust node
 
@@ -130,10 +130,10 @@ sudo ./scripts/install_sgx_driver.sh
 - Download official docker images
 
 ```shell
-sudo docker pull crustio/config-generator:0.1.0 &
-sudo docker pull crustio/crust:0.7.0 &
-sudo docker pull crustio/crust-api:0.5.0 &
-sudo docker pull crustio/crust-sworker:0.5.0 &
+sudo docker pull crustio/config-generator:0.1.0
+sudo docker pull crustio/crust:0.7.0
+sudo docker pull crustio/crust-api:0.5.0
+sudo docker pull crustio/crust-sworker:0.5.0
 sudo docker pull crustio/karst:0.2.0
 ```
 
@@ -153,7 +153,7 @@ vi config.yaml
 
 ![identity_config](https://uploader.shimo.im/f/ET5pTusm8PLJxkiY.png!thumbnail)
 
-3. Modify the path and capacity of SRD (Sealed Random Data)–
+3. Modify the path and capacity of SRD (Sealed Random Data)
 
 > Here is a brief introduction to SRD. The program temporarily fills the hard disk space under srd_paths through a random algorithm inside SGX, and then this space can be detected by TEE and the storage status can be reported to Crust Network as reserved space.
 
@@ -163,8 +163,8 @@ The format is as follows (it must be an absolute path)
 
 The config reprensents:
 
-- `srd_paths`: The program will perform SRD operations in the two directories `/harddisk1` and `/harddisk2` (you need to mount directories for certain hard disks), for example, in upper picture means there are two discs mounted to `/harddisk1` and `/harddisk2`
-- `srd_init_capacity`: refers to a total of SRD 2000G random files
+- `srd_paths`: sWorker will do SRD in the two directories - `/harddisk1` and `/harddisk2` (make sure you already mount the disks and fill in the right paths).
+- `srd_init_capacity`: capacity which sWorker will do SRD, unit is `GB`.
 
 ### 5.2 Generate compose file
 
@@ -262,13 +262,13 @@ sudo docker-compose up -d crust-sworker
 sudo docker logs crust-sworker-0.5.0 -f
 ```
 
-Follow shows Work Report upload success:
+Work Report upload success shows below:
 
 ![sworker_success](https://uploader.shimo.im/f/gNOSw4teo2tmXJv4.png!thumbnail)
 
 ## 7. Join GPoS
 
-Wait for 2 ERAs after the first Work Report uploaded，in Crust Apps, Go to "Chain state" -> "Storage" page, set "selected state query" to "staking", set the blank in the right as "Stake Limit", input your Stash account into the "AccountId" blank, then click "+" button, you can check your stake limit for your stash account.
+Wait for 2 ERAs after the first Work Report uploaded. Go to "Chain state" -> "Storage" page in [Crust Apps](http://apps.crust.network), set "selected state query" to "staking", set the blank in the right as "Stake Limit", input your Stash account into the "AccountId" blank, then click "+" button, you can check your stake limit for your stash account.
 
 ![stake_limit](https://uploader.shimo.im/f/yt9qutgKVruL1kX4.png!thumbnail)
 
@@ -276,7 +276,7 @@ If the result is not 0, **congratulations** 🎉! Now you are able to execute fo
 
 ![validate](https://uploader.shimo.im/f/GifgJLG72H1w2sOk.png!thumbnail)
 
-In the next era, you will whether be a validator or in the waiting list:
+In the next era, you will be a validator or candidate(in the waiting list):
 
 ![validate_success](https://uploader.shimo.im/f/q2lzskLLTCic5B0u.png!thumbnail)
 
@@ -291,8 +291,8 @@ If you want to provide public storage service to get more storage orders from in
 Make sure that FastDFS has been started locally. Note that the storage path of FastDFS storage must correspond to the SRD path configured by sWorker. Please clone the [repo](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx) and refer the [README](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx/blob/master/README.md) to install FastDFS. Assume that the configured FastDFS tracker port is 22122, storage port is 23000 and nginx port is 8888. Execute port opening command
 
 ```shell
-sudo ufw allow 22122 &
-sudo ufw allow 23000 &
+sudo ufw allow 22122
+sudo ufw allow 23000
 sudo ufw allow 8888
 ```
 
@@ -337,15 +337,15 @@ sudo docker-compose up -d karst
 
 #### Pledge
 
-In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected ac ecount", set "submit the following extrinsic" as "market", set right blank as "pledge", set "value" as the CRUs you would like to stake to yourself, then click "Submit Transaction".
+In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected account", set "submit the following extrinsic" as "market", set right blank as "pledge", set "value" as the CRUs you would like to stake to yourself, then click "Submit Transaction".
 
 ![pledge](https://uploader.shimo.im/f/IkGpGuUor7G2QPGv.png!thumbnail)
 
 #### Register
 
-> **Note**: Before you register, **make sure** you already:
-> 1.Your account have work report reported
-> 2.Controller account has deposit already
+> **Note**: Before you register, **make sure** you already:  
+> 1.Your account have work report reported  
+> 2.Controller account has deposit already  
 
 - Register with karst
 
