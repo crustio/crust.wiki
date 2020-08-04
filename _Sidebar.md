@@ -3,7 +3,7 @@
 ### EN
 
 - [User Guide](https://github.com/crustio/crust/wiki/Maxwell-1.0-User-Guide)
-- [Node Setup](https://shimo.im/docs/V6yDpTJgH8TgYwgX/)
+- [Node Setup](https://github.com/crustio/crust/wiki/Maxwell-1.0-Node-Setup)
 - [How to get CRU(Test Coin)](https://shimo.im/docs/HVwwCwq3k9CdYXHT/)
 - [How to contribute](https://shimo.im/docs/y9YDGvhrwhpC8Rdj/)
 
