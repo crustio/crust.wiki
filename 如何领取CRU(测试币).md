@@ -12,9 +12,10 @@
 
 我们将第一个新建的账号 Test  Account 用做 Stash 账号。Stash 账号是用户的主账号，用来管理用户的资产。
 
+
 创建流程：
 
-1. 点击「 Crust Apps」（链接 ： apps.crust.network）
+1. 进入[Crust apps](apps.crust.network)
 
 ![](https://uploader.shimo.im/f/mj3Uho93yqwX0Ey8.png)
 
