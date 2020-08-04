@@ -1,13 +1,13 @@
 # Overview
 
-1. [Overview](#1-Overview)
-2. [Hardware Environment](#2-Hardware-Environment)
-3. [Account](#3-Account)  
-    3.1 [Create stash account](#31-Create-stash-account)  
-    3.2 [Create controller account](#32-Create-controller-account)  
-    3.3 [Bond](#33-Bond)  
+1. [Overview](#1Overview)
+2. [Hardware Environment](#2hardware-environment)
+3. [Account](#3account)  
+    3.1 [Create stash account](#31create-stash-account)  
+    3.2 [Create controller account](#32create-controller-account)  
+    3.3 [Bond](#33bond)  
 4. [Software Environment](#4-Software-Environment)  
-    4.1 [BIOS settings](#41-BIOS-setting)  
+    4.1 [BIOS settings](#41bios-setting)  
     4.2 [Download Crust node](#42-Download-Crust-node)  
     4.3 [Install dependencies](#43-Install-dependencies)  
 5. [Configuration](#5-Configuration)  
@@ -21,9 +21,9 @@
 8. [Join Storage Market (Optional)](#8-Join-Storage-Market-Optional)  
     8.1 [Fixed public IP (Optional)](#81-Fixed-public-IP-Optional)  
     8.2 [FastDFS setting](#82-FastDFS-setting)  
-    8.3 [Software configuration](#83-Software-configuration)  
-    8.4 [Start Karst](#84-Start-Karst)  
-    8.5 [Pledge, Register, Order](#85-Pledge,-Register,-Order)  
+    8.3 [Karst configuration](#83-karst-configuration)  
+    8.4 [Start Karst](#84start-karst)  
+    8.5 [Pledge, Register, Order](#85-pledge-register-order)  
 
 ## 1. Overview
 
@@ -296,7 +296,7 @@ sudo ufw allow 23000
 sudo ufw allow 8888
 ```
 
-### 8.3 Software configuration
+### 8.3 Karst configuration
 
 - Back to `crust-node-0.5.0` dirctory
 - Open config file:
