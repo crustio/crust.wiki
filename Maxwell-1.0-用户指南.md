@@ -15,7 +15,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 ### 1. 转账
 
-<center>入口1: apps.crust.network →「Transfer」</center>
+<center>入口1: Crust Apps →「Transfer」</center>
 
 ![转账2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/776eb5b2df114c924ce0c0eb781667e3?showdoc=.jpg "转账2")
 
@@ -25,7 +25,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 ### 2. 质押（GPoS）
 
-<center>入口1：apps.crust.network →「Staking」</center>
+<center>入口1：Crust Apps →「Staking」</center>
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg)
 
@@ -45,7 +45,7 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 ### 4. 运行节点
 
-目前，提供存储资源的用户可以运行两种节点：验证人和候选人。
+具有存储资源的用户可以运行两种节点：验证人和候选人。
 
 **验证人**是Crust 网络中负责打包并生成区块的节点，维护着整个区块链网络的共识。验证人节点需要质押一定额度（根据提供的存储资源大小和占比）的CRU 通证，且需要保持在线。所以验证人节点也是一个提供存储资源的节点。参与到网络中的验证人节点可以获得单独给予打包区块的奖励和区块链每个周期的奖励分成，同时也要承担被罚没资产的风险。
 
@@ -118,10 +118,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
 
 - **注册（Register）**  
-注册有2种方式，[Karst](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-R8YS)和Apps
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ebd5e8aa5338f9e8e72f0eff699dc74b?showdoc=.jpg)
-
-  完成注册后，用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
+参考[节点手册的相应步骤](https://shimo.im/docs/YW8tyYGykGHCYdhK#anchor-R8YS)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
 存储供应商能够获取存储订单的全部收益。
