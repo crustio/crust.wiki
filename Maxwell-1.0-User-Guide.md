@@ -21,7 +21,7 @@ Maxwell is a test version of Crust Network. It is open to the public for testing
 
 <center>2. Crust Cloud →「Wallet」</center>
 
-![transfer](https://www.showdoc.cc/server/api/attachment/visitfile/sign/4b5a78da415014ae48bdd79efaf3c518?showdoc=.jpg)
+![arBS1I.png](https://s1.ax1x.com/2020/08/05/arBS1I.png)
 
 ### 2. Staking（GPoS）
 
@@ -32,7 +32,7 @@ The staking function in the Crust Network is completed through "guarantee" opera
 ![staking2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg "staking2")
 <center>2. Crust Cloud →「Staking」module</center>
 
-![staking](https://www.showdoc.cc/server/api/attachment/visitfile/sign/73254d6df0df1169873edbb8a97917bb?showdoc=.jpg)
+![ar0iFJ.png](https://s1.ax1x.com/2020/08/05/ar0iFJ.png)
 
 ### 3. Storage
 
