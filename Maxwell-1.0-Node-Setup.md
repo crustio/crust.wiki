@@ -27,21 +27,21 @@
 
 ## 1. Overview
 
-In this tutorial, we will introduce how to become a validator (verifier) ​​and provider (storage provider), including the recommendation of hardware devices, operating system settings, application startup, and the use of polkadot.js/apps website. Make you join the CRUST test network easily.
+In this tutorial, we will introduce how to become a validator (verifier) ​​and provider (storage provider) in Crust test network - Maxwell, including the recommendation of hardware devices, operating system settings, application startup processes, and the usage of polkadot.js/apps website. 
 
 ## 2. Hardware Environment
 
-> ***Note***: Make sure your CPU supports SGX. Run a [checking script](https://github.com/crustio/crust/wiki/Check-TEE-supportive) or search from [Intel Official Website](https://www.intel.com/content/www/us/en/search.html)
+> ***Note***: Make sure your CPU supports SGX. Run a [check script](https://github.com/crustio/crust/wiki/Check-TEE-supportive) or search from [Intel Official Website](https://www.intel.com/content/www/us/en/search.html)
 
 |              | Recommended Configuration                                                                                                                                                                                                                                                                                                       |
 |--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Node Service | Intel Core i5-9600KF processor (support SGX, check other adequate processor type from intel official );Western Digital 512G solid state disk(as system disk to store node data);8G RAM or above;Hard Disk Seagate (SEAGATE) Surveillance Hard Disk 8TB Cool Eagle Series 7200 rpm 256M (as storage disk, storage service data); |
+| Node Service | Intel Core i5-9600KF processor (support SGX, check other adequate processor type from intel official );Western Digital 512G SSD(as system disk to store node data);8G RAM or above;Seagate (SEAGATE) Hard Disk 8TB SkyHawk 7200 rpm 256M (as storage disk, storage service data); |
 | OS           | Ubuntu 16.04/18.04                                                                                                                                                                                                                                                                                                              |
 | Bandwidth    | 100M，stable                                                                                                                                                                                                                                                                                                                    |
 
 ## 3. Account
 
-Account system in Crust, is an on-chain identity system. As a node, you need an account to bind to the node to obtain block rewards. As a bi-account model (Controller/Stash), Crust requires specific account binding operations. By operating [Crust Apps](http://apps.crust.network/), this section will explain how to create an account and bind the account relationship.
+Account is your on-chain identity. As a node, you need an account to bind to the node to obtain block rewards. As a bi-account model (Controller/Stash), Crust requires specific account binding operations in [Crust Apps](http://apps.crust.network/), this section will explain how to create accounts and bind them.
 
 ### 3.1 Create stash account
 
@@ -49,19 +49,19 @@ Select "Accounts" in the left navigation bar, then click "Add account".
 
 ![add_account](https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png!thumbnail)
 
-Enter the account name and the password, click "Save", the account will be backed up on your device by default.
+Enter account name and password, click "Save", the account will be created and backed up on your device.
 
 ![create_stash](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png!thumbnail)
 
-We use this account (`TESTACCOUNT`) as the Stash account. The Stash account is the user's main account, used to manage the user's token. Some CRUs are required in the account for staking.
+We use account (`TESTACCOUNT`) as stash account. The stash account act as user's main account, used to manage the user's token. Some CRUs are required in the account for staking.
 
 ### 3.2 Create controller account
 
-Repeat the above steps to create another account (Controller account)
+Repeat steps above to create another account (Controller account)
 
 ![create_controller](https://uploader.shimo.im/f/5zl4bEjo44KnHzUl.png!thumbnail)
 
-This "TEST_CONTROLLER" account will be used as a Controller to manipulate assets. Some CRUs are required in the account to pay transaction fees for reporting works.
+The "TEST_CONTROLLER" account act as a "Controller" to manipulate assets. Some CRUs are required in the account to pay transaction fees.
 
 ### 3.3 Bond
 
@@ -69,11 +69,11 @@ Click "Staking" in the left navigation bar, click "Account actions".
 
  ![new_bond](https://uploader.shimo.im/f/IxWw4kEVl5QPxLBG.png!thumbnail)
 
-Click "Bond" in the upper right corner, and select Stash and Controller accounts accordingly in the pop-up page, fill in the amount of Bond required (the amount here represents the amount allowed to operate on the Controller account), and finally click "Bond".
+Click "Bond" in the upper right corner, and select Stash and Controller accounts accordingly in the pop-up page, fill in the amount of Bond value (the amount here represents the amount the Controller account governable), click "Bond".
 
 ![add_bond](https://uploader.shimo.im/f/HFGLAZqW9VWPiPcJ.png!thumbnail)
 
-Bond involves operations on the chain, so it is necessary to unlock the *Stash account* and consume the tx fee.
+Bond involves on-chain operations, so it is necessary to unlock the *Stash account* and consume the tx fee.
 
 ![stash_bond](https://uploader.shimo.im/f/w2unjuv471VpLKkI.png!thumbnail)
 
@@ -85,7 +85,7 @@ After bond operation, you can see that a Bond relationship has been added to the
 
 ### 4.1 BIOS setting
 
-SGX module is turned off by default, we need to turn it on in the BIOS. First, set the "BIOS SGX" to enable, and turn off "Secure Boot" (some motherboards do not have this setting).
+SGX module is turned off by default, you need to turn it on in your BIOS. First, set the "BIOS SGX" to enable, and turn off "Secure Boot" (some motherboards do not have this setting, then leave it).
 
 ### 4.2 Download Crust node
 
@@ -155,9 +155,9 @@ vi config.yaml
 
 3. Modify the path and capacity of SRD (Sealed Random Data)
 
-> Here is a brief introduction to SRD. The program temporarily fills the hard disk space under srd_paths through a random algorithm inside SGX, and then this space can be detected by TEE and the storage status can be reported to Crust Network as reserved space.
+> Here is a brief introduction to SRD. The program temporarily fills the hard disk space under srd_paths through a random algorithm inside SGX, then this space can be detected by TEE, and it's storage status can be reported to Crust Network as reserved space.
 
-The format is as follows (it must be an absolute path)
+The SRD path format is as following (it must be an absolute path)
 
 ![srd_config](https://uploader.shimo.im/f/ufbjQ8UexUvybDBw.png!thumbnail)
 
@@ -174,7 +174,7 @@ Run the generated configuration script
 sudo ./scripts/gen_config.sh
 ```
 
-You will see following logs once the script completed.
+You will see following logs once the script run to completed.
 
 ![compose_config](https://uploader.shimo.im/f/E06xL1x6H7iCNF7B.png!thumbnail)
 
@@ -218,7 +218,7 @@ sudo ufw allow 30333
 curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933 
 ```
 
-The session key is marked as following:
+Copy the session key which marked as following:
 
 ![session_key](https://uploader.shimo.im/f/bJTpPCS9jH0w3N4Z.png!thumbnail)
 
@@ -226,7 +226,7 @@ The session key is marked as following:
 
 Go to [Crust Apps](http://apps.crust.network), fill the session key into the "Keys" blank of `extrinsics/session/setKeys` page (by your controller account):
 
-![图片](https://uploader.shimo.im/f/blsK6LkrlIt0pr5G.png!thumbnail)
+![set_session_key](https://uploader.shimo.im/f/blsK6LkrlIt0pr5G.png!thumbnail)
 
 ### 6.2 Start API
 
@@ -244,7 +244,7 @@ sudo docker-compose up -d crust-api
 curl 'http://127.0.0.1:56666/api/v1/block/header'
 ```
 
-The following result shows successful startup:
+Following result means startup successful:
 
 ![crust-api-success](https://uploader.shimo.im/f/xItUHRFp1hvZyvJZ.png!thumbnail)
 
@@ -268,7 +268,7 @@ Work Report upload success shows below:
 
 ## 7. Join GPoS
 
-Wait for 2 ERAs after the first Work Report uploaded. Go to "Chain state" -> "Storage" page in [Crust Apps](http://apps.crust.network), set "selected state query" to "staking", set the blank in the right as "Stake Limit", input your Stash account into the "AccountId" blank, then click "+" button, you can check your stake limit for your stash account.
+Wait for 2 ERA cycles after the first Work Report uploaded. Go to "Chain state" -> "Storage" page in [Crust Apps](http://apps.crust.network), set "selected state query" to "staking", set the blank in the right as "Stake Limit", input your Stash account into the "AccountId" blank, then click "+" button, you can check your stake limit for your stash account.
 
 ![stake_limit](https://uploader.shimo.im/f/yt9qutgKVruL1kX4.png!thumbnail)
 
@@ -276,7 +276,7 @@ If the result is not 0, **congratulations** 🎉! Now you are able to execute fo
 
 ![validate](https://uploader.shimo.im/f/GifgJLG72H1w2sOk.png!thumbnail)
 
-In the next era, you will be a validator or candidate(in the waiting list):
+In the next era, you will becoming a validator or candidate(in the waiting list):
 
 ![validate_success](https://uploader.shimo.im/f/q2lzskLLTCic5B0u.png!thumbnail)
 
@@ -284,11 +284,11 @@ In the next era, you will be a validator or candidate(in the waiting list):
 
 ### 8.1 Fixed public IP (Optional)
 
-If you want to provide public storage service to get more storage orders from internet, fixed public ip is recommended solution. If you do not have fixed public ip, you can use [frp](https://github.com/fatedier/frp) to throught your network.
+If you want to provide public storage service to get storage orders from Crust network, a public IP address is recommended. If you do not have a public IP address, you can use [frp](https://github.com/fatedier/frp) to throught your network.
 
 ### 8.2 FastDFS setting
 
-Make sure that FastDFS has been started locally. Note that the storage path of FastDFS storage must correspond to the SRD path configured by sWorker. Please clone the [repo](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx) and refer the [README](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx/blob/master/README.md) to install FastDFS. Assume that the configured FastDFS tracker port is 22122, storage port is 23000 and nginx port is 8888. Execute port opening command
+Make sure that FastDFS has been started locally. Note that the storage path of FastDFS must same as the SRD path configured in sWorker. Please clone the [repo](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx) and refer the [README](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx/blob/master/README.md) to install FastDFS. Assume that the configured FastDFS tracker port is 22122, storage port is 23000 and nginx port is 8888. Execute port opening command
 
 ```shell
 sudo ufw allow 22122
@@ -337,13 +337,13 @@ sudo docker-compose up -d karst
 
 #### Pledge
 
-In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected account", set "submit the following extrinsic" as "market", set right blank as "pledge", set "value" as the CRUs you would like to stake to yourself, then click "Submit Transaction".
+In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected account", set "submit the following extrinsic" as "market", set right blank as "pledge", set "value" as the CRU amount you would like to stake to yourself, then click "Submit Transaction".
 
 ![pledge](https://uploader.shimo.im/f/IkGpGuUor7G2QPGv.png!thumbnail)
 
 #### Register
 
-> **Note**: Before you register, **make sure** you already:  
+> **Note**: Before you register, **make sure**:  
 > 1.Your account have work report reported  
 > 2.Controller account has deposit already  
 
