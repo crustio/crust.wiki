@@ -31,7 +31,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 <center>入口2：Crust Cloud →「质押」模块</center>
 
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/73254d6df0df1169873edbb8a97917bb?showdoc=.jpg)
+![ar0iFJ.png](https://s1.ax1x.com/2020/08/05/ar0iFJ.png)
 
 Crust Network中的质押通过「担保」操作完成，担保人是Crust 网络中为任意一个或多个节点提供担保的账户。拥有CRU 通证的账户都可以成为担保人，可将其CRU 作为担保资产，为节点提供担保从而获得相应的奖励。
 
