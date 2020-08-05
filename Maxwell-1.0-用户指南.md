@@ -27,7 +27,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 <center>入口1：Crust Apps →「Staking」</center>
 
-![质押1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg "质押1")
+![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg)
 
 <center>入口2：Crust Cloud →「质押」模块</center>
 
