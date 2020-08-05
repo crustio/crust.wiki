@@ -169,7 +169,7 @@ Click "Staking" in the left navigation bar, and click "Account actions".
 ![bond1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/518d5f484cff9790a8b6067f4b10058a?showdoc=.jpg)
 
 Click "Bond" in the upper right corner, and select Stash and Controller accounts accordingly in the pop-up page, fill in the amount of Bond required (the amount here represents the amount allowed to operate on the Controller account), and then click "Bond".
-![bond2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/78ca751b71dd7ad0db4762128fd53a88?showdoc=.jpg)
+![arcfrn.png](https://s1.ax1x.com/2020/08/05/arcfrn.png)
 
 Since the Bond action involves on-chain operations, it is necessary to unlock the Stash account and consume some fee.
 ![bond3](https://www.showdoc.cc/server/api/attachment/visitfile/sign/2cc924cce098eab03fb58bf4335d5c4f?showdoc=.jpg)
