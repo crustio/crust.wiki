@@ -224,8 +224,7 @@ Copy the session key which marked as following:
 
 - Set session key
 
-Go to [Crust Apps](http://apps.crust.network), fill the session key into the "Keys" blank of `extrinsics/session/setKeys` page (by your controller account):
-
+In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected account", set "submit the following extrinsic" as "session", set right blank as “setKeys", set “keys" as the session key you copied, then click "Submit Transaction".
 ![set_session_key](https://uploader.shimo.im/f/blsK6LkrlIt0pr5G.png!thumbnail)
 
 ### 6.2 Start API
@@ -262,7 +261,7 @@ sudo docker-compose up -d crust-sworker
 sudo docker logs crust-sworker-0.5.0 -f
 ```
 
-Work Report upload success shows below:
+Work Report upload successfully shows below:
 
 ![sworker_success](https://uploader.shimo.im/f/gNOSw4teo2tmXJv4.png!thumbnail)
 
