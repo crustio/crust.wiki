@@ -164,7 +164,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/518d5f484cff9790a8b6067f4b10058a?showdoc=.jpg)
 
 点击右上角的“Bond”，并在弹出页面中选择Stash和Controller账户，填入需要Bond的金额（这里的金额代表许可Controller账户操作的金额），最后点击“Bond”。
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/78ca751b71dd7ad0db4762128fd53a88?showdoc=.jpg)
+![arcfrn.png](https://s1.ax1x.com/2020/08/05/arcfrn.png)
 
 由于Bond操作涉及链上操作，因此需要解锁Stash账户并消耗一定手续费。
 
