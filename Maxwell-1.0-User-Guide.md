@@ -40,7 +40,7 @@ Storage users refer to users who use storage resources in the Crust network. Cur
 
 <center>Crust Cloud →「Storage」module</center>
 
-![store](https://www.showdoc.cc/server/api/attachment/visitfile/sign/1f8a3fa8abc42b4f351d62acfcd45cb7?showdoc=.jpg)
+![arBrUe.png](https://s1.ax1x.com/2020/08/05/arBrUe.png)
 
 ### 4. Run nodes
 
