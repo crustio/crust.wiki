@@ -21,7 +21,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 <center>入口2: Crust Cloud →「Wallet」</center>
 
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/4b5a78da415014ae48bdd79efaf3c518?showdoc=.jpg)
+![arBS1I.png](https://s1.ax1x.com/2020/08/05/arBS1I.png)
 
 ### 2. 质押（GPoS）
 
@@ -39,7 +39,7 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 <center>入口：Crust Cloud →「云存储」模块</center>
 
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/1f8a3fa8abc42b4f351d62acfcd45cb7?showdoc=.jpg)
+![arBrUe.png](https://s1.ax1x.com/2020/08/05/arBrUe.png)
 
 存储用户是指使用Crust 网络中存储资源的用户方，目前存储用户需要使用CRU 通证来购买存储资源和服务。
 
