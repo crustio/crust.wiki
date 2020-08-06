@@ -29,7 +29,7 @@ The staking function in the Crust Network is completed through "guarantee" opera
 
 <center>1. Crust Apps →「Staking」</center>
 
-![staking2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg "staking2")
+![acXSMQ.png](https://s1.ax1x.com/2020/08/06/acXSMQ.png)
 <center>2. Crust Cloud →「Staking」module</center>
 
 ![ar0iFJ.png](https://s1.ax1x.com/2020/08/05/ar0iFJ.png)
