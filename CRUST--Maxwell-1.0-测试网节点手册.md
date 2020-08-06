@@ -61,9 +61,7 @@
 
 注：检测 CPU 是否支持 SGX 
 
-脚本检测： [https://github.com/crustio/crust/wiki/Check-TEE-supportive](https://github.com/crustio/crust/wiki/Check-TEE-supportive)
-
-官网查询： [https://shimo.im/docs/yRcDKGYv8Rxwp6GV/](https://shimo.im/docs/yRcDKGYv8Rxwp6GV/)
+[脚本检测](https://github.com/crustio/crust/wiki/Check-TEE-supportive) 或者 [官网查询](https://www.intel.com/content/www/us/en/search.html)
 
 ## **3. Crust 账户** <h2 id="account"></h2>
 Crust 账户是你链上的身份的体现，也是各类交易的主体。作为节点，你需要对应的账户来和节点进行绑定，从而获取区块奖励。Crust 账户作为标准的双账户模型 Controller/Stash，需要进行特定的账户绑定操作，通过操作 [Crust APPs](http://apps.crust.network)，本节将说明如何创建账号和绑定账号关系。 
