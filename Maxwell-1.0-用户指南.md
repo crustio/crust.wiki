@@ -27,7 +27,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 <center>入口1：Crust Apps →「Staking」</center>
 
-![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0497d9231b9c36ab2dfe10ddd07c0439?showdoc=.jpg)
+![acXSMQ.png](https://s1.ax1x.com/2020/08/06/acXSMQ.png)
 
 <center>入口2：Crust Cloud →「质押」模块</center>
 
@@ -66,7 +66,7 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 无论以哪种方式参与Crust 的测试网，都需要领取CRU 测试币。
 
-### [如何领取CRU(测试币](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
+### [如何领取CRU(测试币)](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E9%A2%86%E5%8F%96CRU(%E6%B5%8B%E8%AF%95%E5%B8%81))
 
 ### [如何反馈Bug/优化建议](https://github.com/crustio/crust/wiki/%E5%A6%82%E4%BD%95%E6%8F%90%E4%BA%A4Bug%E5%92%8C%E4%BC%98%E5%8C%96%E5%BB%BA%E8%AE%AE)
 
