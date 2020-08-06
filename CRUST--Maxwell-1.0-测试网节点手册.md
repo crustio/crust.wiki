@@ -374,7 +374,7 @@ sudo docker exec -it karst-0.2.0 /bin/bash -c 'karst register ws://162.168.50.7:
 
 1、 “ws://162.168.50.7:17000” 为 karst 对外暴露的地址， 请修改为自己本地外网地址, 比如外网地址为 162.168.50.7， 
 
-2、 “100” 数值的单位为 pico（1 CRU = 10 12 pico），表示存储 1MB 大小文件存储 1min 收费的CRU数量, 数额自行设置，最小单位为 40 pico。 
+2、 “100” 数值的单位为 pico（1 CRU = 10的12次方 pico），表示存储 1MB 大小文件存储 1min 收费的CRU数量, 数额自行设置，最小单位为 40 pico。 
 
  
 
