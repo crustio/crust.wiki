@@ -134,7 +134,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 ### 担保人
 
-担保人是GPOS的核心概念，用户通过将自己的CRU担保给Validator或者Candidate来获得相应的质押收益。
+担保人是GPoS的核心概念，用户通过将自己的CRU担保给Validator或者Candidate来获得相应的质押收益。
 
 #### 1. 创建账号
 
