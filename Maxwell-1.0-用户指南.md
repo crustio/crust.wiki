@@ -138,7 +138,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 #### 1. 创建账号
 
-新建Stash账号，在左侧导航栏中选中“Accounts”，然后点击“Add account”。
+前往[Crust Apps](http://apps.crust.network)新建Stash账号，在左侧导航栏中选中“Accounts”，然后点击“Add account”。
 
 ![](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0348058a0018721f3fbfa7d8bedcc1ee?showdoc=.jpg)
 
