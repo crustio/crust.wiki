@@ -47,7 +47,7 @@
 
 	8.5 保证金, 注册, 接单
 
-9. [节点重启]（#nodeRestart）
+9. [节点重启](#nodeRestart)
 
         9.1 更新SGX driver
 
