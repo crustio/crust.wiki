@@ -49,7 +49,7 @@
 
 9. [节点重启](#nodeRestart)
 
-9.1 更新SGX driver
+        9.1 更新SGX driver
 
         9.2 确保Crust 相关程序已经关闭
 
