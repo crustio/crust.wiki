@@ -3,7 +3,7 @@
 1. [Overview](#1Overview)
 2. [Hardware Environment](#2hardware-environment)
 3. [Account](#3account)  
-    3.1 [Create stash account](#31create-stash-account）  
+    3.1 [Create stash account](#31create-stash-account)  
     3.2 [Create controller account](#32create-controller-account)  
     3.3 [Bond](#33bond) 
 4. [Software Environment](#4-Software-Environment)  
