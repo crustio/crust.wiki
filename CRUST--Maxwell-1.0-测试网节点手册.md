@@ -49,17 +49,15 @@
 
 9. [节点重启](#nodeRestart)
 
-        9.1 更新SGX driver
+9.2 确保Crust 相关程序已经关闭
 
-        9.2 确保Crust 相关程序已经关闭
+9.3 重新启动链
 
-        9.3 重新启动链
+9.4 重新启动API
 
-        9.4 重新启动API
+9.5 重新启动sWorker
 
-        9.5 重新启动sWorker
-
-        9.6 重新启动Karst
+9.6 重新启动Karst
 
 ## **1. 概述** <h2 id="overview"></h2>
 在本教程中，我们将介绍如何成为一个 Validator/Candidate（验证者/候选人）和 Provider（存储供应商），从而在 Crust 网络中获得相应的收益。具体包括硬件设备的推荐，操作系统的设定，各项应用的启动，以及 APPs 的使用等，让你成功加入 Crust Maxwell 1.0 测试网。本教程需要一定的 Linux 基础，请一定按照教程步骤，不要跳过任何一步。如有疑惑请联系 Crust 官方。 
