@@ -25,13 +25,13 @@
 
 	5.2 生成 docker-compose 配置 
 
-6. [程序启动](#programStart) 
+6. [程序首次启动](#programStart) 
 
 	6.1 启动链 
 
-	6.2. 启动 API 
+	6.2 启动 API 
 
-	6.3. 启动 sWorker
+	6.3 启动 sWorker
 
 7. [参与 GPoS](#GPoS) 
 
@@ -39,13 +39,27 @@
 
 	8.1 公网要求（可选） 
 
-	8.2. Fastdfs 配置 
+	8.2 Fastdfs 配置 
 
-	8.3. 修改软件配置
+	8.3 修改软件配置
 
-	8.4. Karst 启动 
+	8.4 Karst 启动 
 
-	8.5. 保证金, 注册, 接单
+	8.5 保证金, 注册, 接单
+
+9. [节点重启]（#nodeRestart）
+
+        9.1 更新SGX driver
+
+        9.2 确保Crust 相关程序已经关闭
+
+        9.3 重新启动链
+
+        9.4 重新启动API
+
+        9.5 重新启动sWorker
+
+        9.6 重新启动Karst
 
 ## **1. 概述** <h2 id="overview"></h2>
 在本教程中，我们将介绍如何成为一个 Validator/Candidate（验证者/候选人）和 Provider（存储供应商），从而在 Crust 网络中获得相应的收益。具体包括硬件设备的推荐，操作系统的设定，各项应用的启动，以及 APPs 的使用等，让你成功加入 Crust Maxwell 1.0 测试网。本教程需要一定的 Linux 基础，请一定按照教程步骤，不要跳过任何一步。如有疑惑请联系 Crust 官方。 
@@ -199,7 +213,7 @@ sudo ./scripts/gen_config.sh
 ![图片](https://uploader.shimo.im/f/E06xL1x6H7iCNF7B.png!thumbnail) 
 
 
-## **6. 程序启动**<h2 id="programStart"></h2>
+## **6. 程序首次启动**<h2 id="programStart"></h2>
 ### **6.1 启动链** 
 
 进入 build 运行目录: 
@@ -383,5 +397,57 @@ c. 开启端口，准备接单
 sudo ufw allow 17000 
 ```
 
+## **9. 节点重启** <h2 id="nodeRestart"></h2>
+### **9.1 更新SGX driver** 
+当机器重启后，Linux 内核可能会有一定的更新，为确保程序正常运行，请重新执行下列脚本更新 SGX 的驱动程序：
+```
+cd crust-node-0.5.0
+sudo ./scripts/install_sgx_driver.sh
+```
 
+### **9.2 确保 Crust 相关程序已经关闭** 
+```
+cd build
+sudo docker-compose down
+```
 
+### **9.3 重新启动链**
+链在断连一段时间后会与主网的最新块有一定差距，执行下面命令重启链： 
+```
+sudo docker-compose up -d crust
+```
+根据容器 ID 查询链的日志:
+```
+sudo docker logs crust-0.7.0 -f
+```
+日志如下表示链启动成功，正常同步:
+![UTOOLS1597232136803.png](https://img01.sogoucdn.com/app/a/100520146/f2db36fa4fcb7644bd4ac0f879814812)
+
+### **9.4 重新启动API**
+确保链已经同步最新块高再进行如下操作（日志输出如 “Imported #xxxx” ，并且best达到最高块，说明同步到最新），启动命令如下：
+```
+sudo docker-compose up -d crust-api
+``` 
+调用查询块高的 API 判断 API 是否成功启动：
+```
+curl 'http://127.0.0.1:56666/api/v1/block/header'
+```
+如下表明成功启动：
+![UTOOLS1597232160727.png](https://img02.sogoucdn.com/app/a/100520146/3c3e1ce8b9d30a54dfe14248a3879118)
+
+### **9.5 重新启动sWorker**
+启动命令如下：
+```
+sudo docker-compose up -d crust-sworker
+```
+查看 sWorker 日志：
+```
+sudo docker logs crust-sworker-0.5.0 -f
+```
+如下表示 workreport 上报成功：
+![UTOOLS1597232192341.png](https://img04.sogoucdn.com/app/a/100520146/314effa6bdc630a5d9839a3f5ef93379)
+
+### **9.6 重新启动Karst**
+```
+sudo docker-compose up -d karst
+```
