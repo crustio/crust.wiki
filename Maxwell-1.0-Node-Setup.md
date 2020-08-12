@@ -3,9 +3,9 @@
 1. [Overview](#1Overview)
 2. [Hardware Environment](#2hardware-environment)
 3. [Account](#3account)  
-    3.1 [Create stash account](#31create-stash-account)  
+    3.1 [Create stash account](#31create-stash-account 
     3.2 [Create controller account](#32create-controller-account)  
-    3.3 [Bond](#33bond)  
+    3.3 [Bond](#33bond) 
 4. [Software Environment](#4-Software-Environment)  
     4.1 [BIOS settings](#41bios-setting)  
     4.2 [Download Crust node](#42-Download-Crust-node)  
@@ -371,7 +371,7 @@ sudo docker exec -it karst-0.2.0 /bin/bash -c 'karst register ws://162.168.50.7:
     ```
 
 ## 9. Node Restart
-If you need to restart your host machine or Crust node process for any reason, please refer to the following steps. 
+If you need to restart your host machine or Crust node programs for any reason, please refer to the following steps. 
 Please note: This section only includes the startup steps of Crust node programs. Hardware/Software system settings and checks such as disk mounting, frp NAT penetration and FastDFS installation are not included. Please make sure your system operates normally and execute following steps. We will provide a one-click start program in future version.
 
 ### 9.1 Update SGX Driver
@@ -406,7 +406,7 @@ The following logs indicate that the chain gets started and synchronized success
 
 ### 9.4 Restart API
 
-Make sure that the chain has synchronized to the latest block height and then perform the following operations (once you got logs output contents like（不是举例，要用like） "Imported #xxxx" and value of "best" reaches the latest block, it indicates that it is synchronized to the latest block), run the command as follows:
+Make sure that the chain has synchronized to the latest block height and then perform the following operations (once you got logs output contents like "Imported #xxxx" and value of "best" reaches the latest block, it indicates that it is synchronized to the latest block), run the command as follows:
 
 ```shell
 sudo docker-compose up -d crust-api
