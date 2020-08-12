@@ -13,7 +13,7 @@
 5. [Configuration](#5-Configuration)  
     5.1 [Config node settings](#51-Config-node-setting)  
     5.2 [Generate compose file](#52-Generate-compose-file)  
-6. [Start Node](#6-Start-Node)  
+6. [Node Initial Start-up](#6-node-initial-start-up)  
     6.1 [Start Chain](#61-Start-Chain)  
     6.2 [Start API](#62-Start-API)  
     6.3 [Start sWorker](#63-Start-sWorker)  
@@ -24,6 +24,13 @@
     8.3 [Karst configuration](#83-karst-configuration)  
     8.4 [Start Karst](#84start-karst)  
     8.5 [Pledge, Register, Order](#85-pledge-register-order)  
+9. [Node Restart](#9-node-restart)
+    9.1 [Update SGX Driver](#91-update-sgx-driver)
+    9.2 [Stop Crust Related Processes](#92-stop-crust-related-processes)
+    9.3 [Restart Chain Process](#93-restart-chain-process)
+    9.4 [Restart API](#94-restart-api)
+    9.5 [Restart sWorker](#95-restart-sworker)
+    9.6 [Restart Karst](#96-restart-karst)
 
 ## 1. Overview
 
@@ -178,7 +185,7 @@ You will see following logs once the script run to completed.
 
 ![compose_config](https://uploader.shimo.im/f/E06xL1x6H7iCNF7B.png!thumbnail)
 
-## 6. Start Node
+## 6. Node Initial Start-up
 
 ### 6.1 Start Chain
 
@@ -224,7 +231,8 @@ Copy the session key which marked as following:
 
 - Set session key
 
-In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected account", set "submit the following extrinsic" as "session", set right blank as “setKeys", set “keys" as the session key you copied, then click "Submit Transaction".
+Go to [Crust Apps](http://apps.crust.network), fill the session key into the "Keys" blank of `extrinsics/session/setKeys` page (by your controller account):
+
 ![set_session_key](https://uploader.shimo.im/f/blsK6LkrlIt0pr5G.png!thumbnail)
 
 ### 6.2 Start API
@@ -261,7 +269,7 @@ sudo docker-compose up -d crust-sworker
 sudo docker logs crust-sworker-0.5.0 -f
 ```
 
-Work Report upload successfully shows below:
+Work Report upload success shows below:
 
 ![sworker_success](https://uploader.shimo.im/f/gNOSw4teo2tmXJv4.png!thumbnail)
 
@@ -361,3 +369,76 @@ sudo docker exec -it karst-0.2.0 /bin/bash -c 'karst register ws://162.168.50.7:
     ```shell
     sudo ufw allow 17000
     ```
+
+## 9. Node Restart
+If you need to restart your host machine or Crust node process for any reason, please refer to the following steps. 
+Please note: This section only includes the startup steps of Crust node programs. Hardware/Software system settings and checks such as disk mounting, frp NAT penetration and FastDFS installation are not included. Please make sure your system operates normally and execute following steps. We will provide a one-click start program in future version.
+
+### 9.1 Update SGX Driver
+
+Once the machine gets restarted, the system may automatically check and update some of related OS modules. To ensure the normal operation of the node program, please re-execute the following script to keep the SGX driver verison up to date:
+
+```shell
+cd crust-node-0.5.0
+sudo ./scripts/install_sgx_driver.sh
+```
+
+### 9.2 Stop Crust Related Processes
+
+```shell
+cd build
+sudo docker-compose down
+```
+
+### 9.3 Restart Chain Process
+After the local chain is disconnected from Crust main network for a period of time, the local chain needs to sync to the latest block. Execute the following command to restart the chain:
+
+```shell
+sudo docker-compose up -d crust
+```
+
+Query the chain logs based on a container ID:
+```shell
+sudo docker logs crust-0.7.0 -f
+```
+The following logs indicate that the chain gets started and synchronized successfully:
+![UTOOLS1597232136803.png](https://img01.sogoucdn.com/app/a/100520146/f2db36fa4fcb7644bd4ac0f879814812)
+
+### 9.4 Restart API
+
+Make sure that the chain has synchronized to the latest block height and then perform the following operations (once you got logs output contents like（不是举例，要用like） "Imported #xxxx" and value of "best" reaches the latest block, it indicates that it is synchronized to the latest block), run the command as follows:
+
+```shell
+sudo docker-compose up -d crust-api
+```
+
+Test the height query API
+```shell
+curl 'http://127.0.0.1:56666/api/v1/block/header'
+```
+
+Following result indicates startup successful:
+![UTOOLS1597232160727.png](https://img02.sogoucdn.com/app/a/100520146/3c3e1ce8b9d30a54dfe14248a3879118)
+
+### 9.5 Restart sWorker
+
+The startup command is as follows:
+
+```shell
+sudo docker-compose up -d crust-sworker
+```
+
+Check sWorker logs:
+
+```shell
+sudo docker logs crust-sworker-0.5.0 -f
+```
+
+Following result indicates workreport is reported successfullly:
+![UTOOLS1597232192341.png](https://img04.sogoucdn.com/app/a/100520146/314effa6bdc630a5d9839a3f5ef93379)
+
+### 9.6 Restart Karst
+
+```shell
+sudo docker-compose up -d karst
+```
