@@ -25,12 +25,16 @@
     8.4 [Start Karst](#84start-karst)  
     8.5 [Pledge, Register, Order](#85-pledge-register-order)  
 9. [Node Restart](#9-node-restart)
-
     9.1 [Update SGX Driver](#91-update-sgx-driver)
+
     9.2 [Stop Crust Related Processes](#92-stop-crust-related-processes)
+
     9.3 [Restart Chain Process](#93-restart-chain-process)
+
     9.4 [Restart API](#94-restart-api)
+
     9.5 [Restart sWorker](#95-restart-sworker)
+
     9.6 [Restart Karst](#96-restart-karst)
 
 ## 1. Overview
