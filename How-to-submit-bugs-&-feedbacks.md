@@ -5,8 +5,6 @@ Rewards regarding to storage provision is currently not available. We will annou
 
 # 2. How to feedback bugs and suggest improvements?
 
-You can submit issue on GitHub (link: https://github.com/crustio/crust/issues/new) and add Help24h Label.
-
-![](https://uploader.shimo.im/f/AjmDQR9gReDGQrmF.png!thumbnail)
+You can submit issue on GitHub (link: https://github.com/crustio/crust/issues/new).
 
 After submitting, please send the screenshot of the bug to the Telegram Group or Wechat group.
