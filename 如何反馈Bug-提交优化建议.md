@@ -6,8 +6,6 @@
 
 # 二、如何反馈 Bug 并提出改进意见？
 
-请在 [GitHub](链接：https://github.com/crustio/crust/issues/new)上提交 Issue，并在 Labels 添加上 Help24h。
-
-![](https://uploader.shimo.im/f/AjmDQR9gReDGQrmF.png)
+请前往GitHub上提交Issue，链接：[https://github.com/crustio/crust/issues/new](https://github.com/crustio/crust/issues/new)
 
 提交后请将关于 Bug 的截图反馈给Crust官方小助手@小脆皮（Wechat：crust_kele），或者将截图发送至Telegram社群中。
