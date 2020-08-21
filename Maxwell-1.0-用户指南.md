@@ -196,4 +196,4 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 ### 存储用户
 
-存储功能是Crust网络的核心之一，存储用户可以通过支付一定的CRU来将文件存储到Crust节点提供的存储服务中。具体操作可以参考个人云空间Crust Cloud的使用手册（*Crust Cloud会在8月中旬上线*）。
+存储功能是Crust网络的核心之一，存储用户可以通过支付一定的CRU来将文件存储到Crust节点提供的存储服务中。具体操作可以参考个人云空间Crust Cloud的使用手册（*Crust Cloud会在9月初上线*）。
