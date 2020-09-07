@@ -17,11 +17,11 @@ Maxwell is a test version of Crust Network. It is open to the public for testing
 
 <center>1. Crust Apps →「Transfer」</center>
 
-![transfer2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/776eb5b2df114c924ce0c0eb781667e3?showdoc=.jpg "staking2")
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/send1.png)
 
 <center>2. Crust Cloud →「Wallet」</center>
 
-![arBS1I.png](https://s1.ax1x.com/2020/08/05/arBS1I.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/send2.png)
 
 ### 2. Staking（GPoS）
 
@@ -29,10 +29,10 @@ The staking function in the Crust Network is completed through "guarantee" opera
 
 <center>1. Crust Apps →「Staking」</center>
 
-![acXDFP.png](https://s1.ax1x.com/2020/08/06/acXDFP.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/staking1.png)
 <center>2. Crust Cloud →「Staking」module</center>
 
-![ar0iFJ.png](https://s1.ax1x.com/2020/08/05/ar0iFJ.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/staking2.png)
 
 ### 3. Storage
 
@@ -40,7 +40,7 @@ Storage users refer to users who use storage resources in the Crust network. Cur
 
 <center>Crust Cloud →「Storage」module</center>
 
-![arBrUe.png](https://s1.ax1x.com/2020/08/05/arBrUe.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/storage.png)
 
 ### 4. Run nodes
 
@@ -88,7 +88,7 @@ Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0
 - **Bond**  
 You can bond the controller and stash accounts through [Crust Apps](https://apps.crust.network). Note that all the initial bonding amount will be staked automatically.
 
-![bond](https://www.showdoc.cc/server/api/attachment/visitfile/sign/16613a5a0de5b3eb8dddb1b103477645?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/bond.jpg)
   
 - **Guarantee Fee**  
 
@@ -113,11 +113,10 @@ Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0
 
 - **Pledge**  
   The pledge determines the upper limit of storage orders that the node can accept. Every time an order is received, the pledge will be consumed. The consumption ratio is 1:1 in Maxwell 1.0. For example, when a node pays a pledge of 100 CRU, it can only accept storage orders with a total price of 100 CRU.
-  ![pledge](https://www.showdoc.cc/server/api/attachment/visitfile/sign/7a5a55726370fd768eb0ae74383f5725?showdoc=.jpg)
+  ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/pledge.jpg)
 
 - **Register**  
   Please refer to the corresponding steps of the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0-Node-Setup#register) to complete the storage provider registration steps. After completing the registration, storage users can view the registration information of the node on the chain, and then place storage orders and store files to the node.
-  ![register](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ebd5e8aa5338f9e8e72f0eff699dc74b?showdoc=.jpg)
 
 - **Reward**  
   Storage Providers can obtain income from the storage orders paid by users.
@@ -143,11 +142,11 @@ Guarantor is one of the core concepts in GPoS. Guarantors use their CRUs to prov
 
 Select "Accounts" in the left navigation bar, then click "Add account".
 
-![account1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/0348058a0018721f3fbfa7d8bedcc1ee?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/creataccounts.jpg)
 
 Enter the account name and the password to protect the account, click "Save", the account will be backed up on your device by default.
 
-![account2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/331ba6c0a8e15cee87f2dcc323bbf55c?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/save.jpg)
 
 We use the first newly created account TESTACCOUNT as the Stash account. The Stash account is the user's main account, used to manage the user's assets. Some CRUs are required in the account for subsequent operations such as various transactions and asset mortgages.
 
@@ -155,7 +154,7 @@ We use the first newly created account TESTACCOUNT as the Stash account. The Sta
 
 Repeat the steps of creating account, to create the controller account.
 
-![account3](https://www.showdoc.cc/server/api/attachment/visitfile/sign/9e332aa342f7e348094f928fcb129c27?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/creatOtherAccount.jpg)
 
 You can name the new account as “TEST_CONTROLLER” to remark that this account will be used as a Controller to manipulate assets. Some CRUs are required in the account to pay transaction fees for various actions.
 
@@ -166,32 +165,32 @@ Transfer some CRU tokens to your stash account and controller account. Please ke
 #### 3. Establish a bond relationship
 
 Click "Staking" in the left navigation bar, and click "Account actions".
-![bond1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/518d5f484cff9790a8b6067f4b10058a?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/creatBond.jpg)
 
 Click "Bond" in the upper right corner, and select Stash and Controller accounts accordingly in the pop-up page, fill in the amount of Bond required (the amount here represents the amount allowed to operate on the Controller account), and then click "Bond".
-![arcfrn.png](https://s1.ax1x.com/2020/08/05/arcfrn.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/bondamounts.png)
 
 Since the Bond action involves on-chain operations, it is necessary to unlock the Stash account and consume some fee.
-![bond3](https://www.showdoc.cc/server/api/attachment/visitfile/sign/2cc924cce098eab03fb58bf4335d5c4f?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/bondfee.jpg)
 
 Finally, Bond is successful, and you can see a new Bond relationship has been created in the page.
-![bond4](https://www.showdoc.cc/server/api/attachment/visitfile/sign/ea77d8c40a5d16cfee08ed9c124565d5?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/checkbond.jpg)
 
 #### 4. Select Validator or Candidate
 
 Go to "Staking"->"Staking overview", you can view the current status of all validators. Among them, the staking limit is calculated by the storage space provided by the node, which represents the upper limit of stake that the node can accept; total stake represents the amount of the node's own stake plus the sum of the amount guaranteed by all guarantors to the node, and if the total stake reaches Stake limit, the node cannot receive more stakes and guarantees; the own stake represents the amount that the node stakes to itself; the guarantee fee represents the node guarantee fee ratio, the higher the guarantee fee ratio, the higher the income guarantor obtained by guaranteeing the node; points represent the score obtained by the current era node, which will affect the reward at the end of era.
-![staking overview](https://www.showdoc.cc/server/api/attachment/visitfile/sign/cef3fef9f991704c6f0167721c9b0ad3?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/checkValidator.jpg)
 
 #### 5. Guarantee
 
 In “Account actions” page, Click the function button under the“Bond”butto, click “Set guarantee”.
-![guarantee1](https://www.showdoc.cc/server/api/attachment/visitfile/sign/97bb8ba298358369953a07384d7cdb08?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/setGuarantee.jpg)
 
 Select one account from “candidate accounts”, it will move to “guaranteed accounts”list, enter amount to guarantee and click “Guarantee”.
-![guarantee2](https://www.showdoc.cc/server/api/attachment/visitfile/sign/bad14829a94cd11b241d69fc84e19740?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/guarantee.jpg)
 
 After the end of current era, you can find your guarantee listed in “Staking”-> “Staking overview”page, under the “other stake”list of corresponding validator.
-![guarantee3](https://www.showdoc.cc/server/api/attachment/visitfile/sign/6bbbfcc1c4d1290b8ba2866f127b353e?showdoc=.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/checkGuarantee.jpg)
 
 The guaranteed income will go to the Stash account by default. But if the node you guarantee is offline or encountered some other mistake, there will be certain penalties impact your guarantee fee.
 
