@@ -2,7 +2,7 @@
 
 1. [概述](#1概述)
 2. [硬件环境](#2硬件环境)
-3. [Crust 账户](#3Crust账户)  
+3. [Crust 账户](#3Crust-账户)  
     3.1 [创建 stash 账户](#31创建-stash-账户)  
     3.2 [创建 controller 账户](#32创建-controller-账户)  
     3.3 [建立 controller 和 stash 的绑定关系](#33建立-controller-和-stash-的绑定关系) 
