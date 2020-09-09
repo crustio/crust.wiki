@@ -236,8 +236,6 @@ Open the configuration:
 sudo vim /opt/crust/crust-node/config.yaml
 ```
 
-Configuration file is successfully generated if you see the following log page.
-
 
 Modify the status of node.karst into "enable", and modify "tracker_addrs" into the address of "fdfs tracker".
 
