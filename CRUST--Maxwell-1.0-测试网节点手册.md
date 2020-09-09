@@ -1,453 +1,306 @@
-# 目录 
-1. [概述](#overview)
+# Overview
 
-2. [硬件环境](#hardwareEnvir)
+1. [Overview](#1-Overview)
+2. [Hardware requests](#2-hardware-requests)
+3. [Crust Account](#3-crust-account)  
+    3.1 [Create Stash Account](#31-create-stash-account)  
+    3.2 [Create Controller Account](#32-create-controller-account)  
+    3.3 [Bond Controller with Stash](#33-bond-controller-with-stash) 
+4. [Software Requests](#4-software-requests)  
+    4.1 [BIOS Settings](#41-bios-settings)  
+    4.2 [Download Crust-node Installation Package](#42-Download-Crust-node-installation-package)  
+    4.3 [Install Crust Service](#43-Install-crust-service)  
+5. [Configurations](#5-configurations)  
+6. [Start Crust Service](#6-start-crust-service)  
+7. [Join GPoS](#7-join-gpos)
+8. [Join Storage Market (Optional)](#8-Join-Storage-Market-Optional)  
+    8.1 [Fixed public Network Requirements (Optional)](#81-Fixed-public-network-requirements-optional)  
+    8.2 [FastDFS Settings](#82-fastdfs-settings)  
+    8.3 [Modify Software Configurations](#83-modify-software-configurations)  
+    8.4 [Karst Starting](#84-karst-starting)  
+    8.5 [Pledge, Register, Order Picking](#85-pledge-register-order-picking)  
+9. [Node Restart](#9-node-restart)  
 
-3. [Crust 账户](#account)
 
-	3.1 创建 stash 账户 
+## 1. Overview
 
-	3.2 创建 controller 账户
+In this tutorial, we will introduce how you can become a Validator/Candidate or a Merchant to get corresponding revenues in Crust network. We will specifically cover such aspects as the selection of hardware equipment, operating system settings, as well as the startup and use of related Apps to help you join Crust Maxwell CC2 testnet. **It should be noted that some Linux pre-knowledge is expected of you by this tutorial, and please do follow our guideline steps and do not skip any of them.** If you have any questions, please contact the Crust official.
 
-	3.3 建立 controller 和 stash 的绑定关系
+## 2. Hardware Requests
 
-4. [软件环境](#softEnvir) 
 
-	4.1 BIOS 设置
-	
-	4.2 下载 crust-node 安装包 
+|              | Recommended Configuration                                                                                                                                                                                                                                                                                                       |
+|--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| Node Service | Intel Core i5-9600KF processor (supporting SGX; Visit Intel official website to find out whether your chips support SGX or not); If SGX only supports "software enabled", please go to https://github.com/intel/sgx-software-enable; Western Digital 512G SSD (as a system disk to store node data);8G RAM or above;Seagate (SEAGATE) Hard Disk 8*8TB SkyHawk 7200 rpm 256M (as storage disk, storage service data);|
+| OS           | Ubuntu 16.04/18.04                                                                                                                                                                                                                                                                                                              |
+| Bandwidth    | 100M，stable                                                                                                                                                                                                                                                                                                                    |
 
-	4.3 安装依赖 
+> ***Note***: detect whether CPU supports SGX
 
-5. [程序配置](#programConfig) 
+Script detection: https://github.com/crustio/crust/wiki/Check-TEE-supportive
 
-	5.1 修改配置文件 
+Official website detection: https://shimo.im/docs/yRcDKGYv8Rxwp6GV/
 
-	5.2 生成 docker-compose 配置 
+## 3. Crust Account
 
-6. [程序首次启动](#programStart) 
+Account is your on-chain identity. As a node, you need an account to bond to the node to obtain block rewards. As a bi-account model (Controller/Stash), Crust requires specific account bonding operations in [Crust Apps](http://apps.crust.network/), this section will explain how to create accounts and bond them.
 
-	6.1 启动链 
+### 3.1 Create stash account
 
-	6.2 启动 API 
+Click "Accounts" from the "Accounts" column in navigation bar at the top of the page, and click "Add account", as demonstrated below.
 
-	6.3 启动 sWorker
+![add_account](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addaccount.png)
 
-7. [参与 GPoS](#GPoS) 
+Enter account name and password twice, and click "Save", and the account will be backed up on your device by default.
 
-8. [参与存储市场（可选）](#storageMarket)
+![create_stash](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addaccount2.png)
 
-	8.1 公网要求（可选） 
+We will use the first created account as a Stash account. Stash account is a user's asset account, which is often used to manage the user's assets. Besides, *a certain number of CRUs are required of the Stash account for subsequent actions such as transactions and asset staking.*
 
-	8.2 Fastdfs 配置 
+### 3.2 Create controller account
 
-	8.3 修改软件配置
+Repeat the above steps to create another account. (Controller account)
 
-	8.4 Karst 启动 
+![create_controller](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addcol.png)
 
-	8.5 保证金, 注册, 接单
+We name this new account CONTROLLER as a mark that this account will be used as a controller to control assets. *Also, a certain number of CRUs are required of the account to pay transaction fees.*
 
-9. [节点重启](#nodeRestart)
+### 3.3 Bond Controller with Stash 
 
-	9.1 更新SGX driver
-	
-	9.2 确保Crust 相关程序已经关闭
+Click "Staking" column in the navigation bar, and select "Account actions".
 
-	9.3 重新启动链
+ ![new_bond](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/accountaction.png)
 
-	9.4 重新启动API
+Click "Stash" in the upper right corner, select the right Stash and Controller account in the pop-up page, enter the amount of CRUs to be Bonded (the "amount" here represents the number of CRUs allowed to be controlled by the controller account), and then click "Bond".
 
-	9.5 重新启动sWorker
+![add_bond](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonding.png)
 
-	9.6 重新启动Karst
+Bond involves on-chain operations, so it is necessary to unlock the Stash account and consume the tx fee.
 
-## **1. 概述** <h2 id="overview"></h2>
-在本教程中，我们将介绍如何成为一个 Validator/Candidate（验证者/候选人）和 Provider（存储供应商），从而在 Crust 网络中获得相应的收益。具体包括硬件设备的推荐，操作系统的设定，各项应用的启动，以及 APPs 的使用等，让你成功加入 Crust Maxwell 1.0 测试网。本教程需要一定的 Linux 基础，请一定按照教程步骤，不要跳过任何一步。如有疑惑请联系 Crust 官方。 
+After bond operation, you can see that a Bond relationship has been added to the page.
 
-## **2. 硬件环境** <h2 id="hardwareEnvir"></h2>
-![图片](https://uploader.shimo.im/f/XK17N6xLlg80h5YM.png!thumbnail)
+![bond_done](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonded.png)
+So far, your account configurations have been well completed.
 
-|    |推荐配置信息 |
-|:----|:----|
-|节点服务器 |英特尔 酷睿 i5-9600KF 处理器（支持SGX，其他芯片具体可以查询 [intel官网](http://#t=Products)）, <br>西数512G固态盘 (做系统盘，存放节点数据) <br>8G内存或以上， <br>希捷监控级硬盘8TB 酷鹰系列 7200转256M 若干（做存储盘, 存放服务数据） |
-|操作系统 |Ubuntu 16.04/18.04 |
-|网络要求 |100M，要求稳定 |
+## 4. Software Requests
+### 4.1 BIOS Settings
 
-注：检测 CPU 是否支持 SGX 
+In most cases, the SGX module of a device is turned off by default, and we need to do some settings on it in BIOS. First, **we switch the BIOS SGX to "enable"**, and **turn off Secure Boot** (some motherboards may do not have such an option).
 
-[脚本检测](https://github.com/crustio/crust/wiki/Check-TEE-supportive) 或者 [官网查询](https://www.intel.com/content/www/us/en/search.html)
+### 4.2 Download Crust-node Installation Package
 
-## **3. Crust 账户** <h2 id="account"></h2>
-Crust 账户是你链上的身份的体现，也是各类交易的主体。作为节点，你需要对应的账户来和节点进行绑定，从而获取区块奖励。Crust 账户作为标准的双账户模型 Controller/Stash，需要进行特定的账户绑定操作，通过操作 [Crust APPs](http://apps.crust.network)，本节将说明如何创建账号和绑定账号关系。 
+- Download:
 
-### **3.1 创建 stash 账户** 
-
-在左侧导航栏中选中 “Accounts”，然后点击 “Add account”。 
-
-![图片](https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png!thumbnail)
-
-输入账号名称以及密码，点击 “Save”，账号将被默认备份在您的设备上。 
-
-![图片](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png!thumbnail)
-
-我们将第一个新建的账号 TESTACCOUNT 用做 Stash 账号。Stash 账号是用户的资产账号，用来管理用户的资产。 账户里面需要有一定数量的 CRU 进行后续的各类交易和资产抵押等操作。 
-
-### **3.2  创建 controller 账户** 
-
-重复新建账号步骤，再次创建另一个账号。 
-
-![图片](https://uploader.shimo.im/f/5zl4bEjo44KnHzUl.png!thumbnail)
+```shell
+wget https://github.com/crustio/crust-node/archive/v0.6.0.tar.gz
+```
 
-我们将新账号命名为 TEST_CONTROLLER 用来提醒自己，这个账号将用做 Controller，用于操作资产。 账户里面需要有一定数量的 CRU 用于支付各类交易的交易费。 
+- Unzip
 
-### **3.3  建立 controller 和 stash 的绑定关系** 
+```shell
+tar -xvf v0.6.0.tar.gz
+```
 
-点击左侧导航栏的 “Staking”，点击 “Account actions”。 
+- Enter installation directory:
 
- ![图片](https://uploader.shimo.im/f/IxWw4kEVl5QPxLBG.png!thumbnail)
+```shell
+cd crust-node-0.6.0
+```
 
- 
+### 4.3 Install Crust Service
 
-点击右上角的 “Bond”，并在弹出页面中选择 Stash 和 Controller 账户，填入需要 Bond 的金额（这里的金额代表许可 Controller 账户操作的金额），最后点击 “Bond”。 
+Execute the following command to install crust services. This process involves downloading related dependencies and docker images, which may be a little time-consuming and may even fail due to some unexpected network problems. If this does occur, please repeat installation actions until they are 100% complete.
 
-![图片](https://uploader.shimo.im/f/HFGLAZqW9VWPiPcJ.png!thumbnail)
+```shell
+sudo ./install.sh
+```
 
- 
+## 5. Configurations
 
-Bond 操作涉及链上操作，因此需要解锁 Stash 账户并消耗一定手续费。 
+*Note: If the port used in the configuration file is not occupied, you can adopt the default configuration.*
 
-![图片](https://uploader.shimo.im/f/w2unjuv471VpLKkI.png!thumbnail)
+1. Edit config
 
- 
+    ```shell
+    sudo vim /opt/crust/crust-node/config.yaml
+    ```
 
-最后，Bond 成功了，可以看到在页面里新增了一个 Bond 关系。 
+2. Change the value of "backup" and "password" in `config.yaml`
 
-![图片](https://uploader.shimo.im/f/TI91I7DTz6kaoAQl.png!thumbnail) 
+    > **backup** is the backup file for the controller account，while **password** is the password.
 
-到目前为止，你的账户配置已经完成。 
+    ![identity_config](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/backupfile.png)
 
+3. Modify the name of the node in Crust chain in config.yaml
 
+    ![srd_config](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyname.png)
 
-## **4. 软件环境** <h2 id="softEnvir"></h2>
-### **4.1  BIOS 设置** 
+4. Modify the path and capacity of SRD (Sealed random data)
+   
+   Here is a brief introduction to SRD. The program generates files through SGX's internal random algorithm and temporarily fill the hard disk space under srd_paths, and this space will be reported to Crust network as Over-Provisioning (OP). This will determine the upper limit of your effective staking, and also the amount of orders you can pick. The format is as follows (**An absolute path is needed here**):
+    ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/srdpath.png)
 
- 一般来说，机器的 SGX 模块的默认关闭的，我们需要在机器的 BIOS 设置。首先将 BIOS SGX 开关 设置 enable， 同时把 Secure Boot 关闭 （部分主板没有）。 
+    These two lines of configurations represent:
+   - The program will perform SRD actions in two directories: /harddisk1 and /harddisk2 (you may learn by yourself how to configure directories under different hard disks and how to mount hard disks). For example, when two hard disks (A and B) were respectively mounted to /harddisk1 and /harddisk 2, you should configure directories as did in the above illustration.
+   - srd_init_capacity refers to a total of 2000G SRD files.
 
-### **4.2 下载  crust-node  安装包** 
+## 6. Start Crust Service
 
-下载 
-```
-wget https://github.com/crustio/crust-node/archive/v0.5.0.tar.gz 
-```
-解压 
-```
-tar -xvf v0.5.0.tar.gz 
-```
-进入安装目录 
-```
-cd crust-node-0.5.0 
-```
-### **4.3 安装依赖** 
+a. Start command:
 
-安装 docker 
-```
-curl -fsSL https://get.docker.com | bash -s docker --mirror Aliyun 
-```
-安装 docker-compose 
-```
-sudo apt install docker-compose 
-```
-安装 SGX 驱动 
-```
-sudo ./scripts/install_sgx_driver.sh 
-```
-下载官方 docker images (国内网络会比较耗时)。 
+```shell
+sudo systemctl start crust
 ```
-sudo docker pull crustio/config-generator:0.1.0 
 
-sudo docker pull crustio/crust:0.7.0 
+b. Detect the startup status of the Crust service:
 
-sudo docker pull crustio/crust-api:0.5.0 
-
-sudo docker pull crustio/crust-sworker:0.5.0 
-
-sudo docker pull crustio/karst:0.2.0 
+```shell
+sudo systemctl status crust
 ```
+Crust service successfully started when you see the following page:
 
+![start chain](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/crustservicestarted.png)
 
-## **5. 程序配置** <h2 id="programConfig"></h2>
-### **5.1 修改配置文件** 
+c. Monitoring 
 
-a. 开始编辑： 
-```
-vi config.yaml 
+Monitoring command:
+```shell
+sudo docker logs build_crust-sworker_1 -f
 ```
- 
-
-b. 修改 config.yaml 中 “backup” 和 “password” 的值 ( “backup”为 controller 账户创建时备份的文件内容，“password” 为 controller 账户密码 ) 格式如下： 
-
-![图片](https://uploader.shimo.im/f/ET5pTusm8PLJxkiY.png!thumbnail)
-
- 
-
-c. 修改 SRD（Sealed random data）的路径和容量 
-
-这里简单的介绍下 SRD，程序通过 SGX 内部的随机算法生成文件暂时填充 srd_paths 下面的硬盘空间，然后此空间将作为预留空间上报到 Crust 网络。格式如下 （需为绝对路径） ： 
-
-![图片](https://uploader.shimo.im/f/ufbjQ8UexUvybDBw.png!thumbnail) 
-
-这几行配置代表： 
-
-1. 程序将在 /harddisk1与/harddisk2 这两个目录下 （需要配置不同硬盘下的目录，关于如何挂载硬盘请自行了解） 进行 SRD 操作。例如，有两个硬盘 A 和 B 分别挂载到了 /harddisk1与/harddisk  2 两个目录，这时，就如上图这样配置。 
-
-2. srd_init_capacity 指的是一共 SRD 2000G 的随机文件。 
+Monitoring logs are as follows:
+1. Indicating that the block is being synchronized;
+2. Successfully registering sWorker identity on the chain;
+   *Note: If "[ERROR] {"action":"identity","status":"error","message":"1010":Invalid Transaction:Transaction has a bad signature"}" appears in the monitoring log, it signals that the registration has failed. In that case, you will need to execute the command "sudo systemctl reload crust" by hand to restart the service.*
+3. sWoker is performing srd actions;
+4. Indicating that the workreport has been successfully reported.
 
-### **5.2 生成 docker-compose 配置** 
+![monitor_log1](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/startmonitorlog1.png)
+![monitor_log2](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/startmonotorlog2.png)
 
-运行生成配置文件脚本 
+d. Obtain session key:
+```shell
+curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933
 ```
-sudo ./scripts/gen_config.sh 
-```
-如下日志表示生成配置文件成功 
-
-![图片](https://uploader.shimo.im/f/E06xL1x6H7iCNF7B.png!thumbnail) 
-
 
-## **6. 程序首次启动**<h2 id="programStart"></h2>
-### **6.1 启动链** 
-
-进入 build 运行目录: 
-```
-cd build 
-```
-启动命令如下： 
-```
-sudo docker-compose up -d crust 
-```
- 
+Below is the result, and inside the red box is the obtained session key:
 
-根据容器 ID 查询链的日志: 
-```
-sudo docker logs crust-0.7.0 -f 
-```
- 
+![get_sessionkey](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/getsessionkey.png)
 
-日志如下表示链启动成功，正常同步: 
+Enter [Crust Apps](http://apps.crust.network), select "Staking" from "Network" in the navigation bar, click "Account actions", select "Change session keys", click "setKeys" on the right, fill in the sessionkey obtained from above, and send the transaction.
 
-![图片](https://uploader.shimo.im/f/WPS4Y5gYP4Ttmb0g.png!thumbnail)
+![set_sessionkey1](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/6.1.png)
 
- 
+![set_sessionkey2](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/6.2.png)
 
-开放端口: 
-```
-sudo ufw allow 30333 
-```
- 
+e. Open chain port:
 
-确保链已经同步最新块高再进行如下操作（日志输出如 “Imported #xxxx” 说明同步到最新）， 获取 session key: 
-```
-curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933 
+```shell
+sudo ufw allow 30333
 ```
- 
 
-结果如下，红框里面是得到的 session key: 
+## 7. Join GPoS
 
-![图片](https://uploader.shimo.im/f/bJTpPCS9jH0w3N4Z.png!thumbnail)
+After 1-2 eras (when Work Report is successfully reported), you can query stake limit by entering [Crust Apps](http://apps.crust.network), selecting "Developer" in the upper menu bar, rolling down to select "Chain status", selecting your Stash account in the second line, and clicking "+" on the right.
 
- 
+![query_staking_limit](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/stakelimit.png)
 
-进入 [Crust APPs](http://apps.crust.network)在左侧选择 Extrinsics 标签，第一个白框选择你的 Controller 账户，第二个白框左侧选择 session，右侧选择 setKeys，第三行填入上面得到的 sessionkey，然后发送交易（用 Controller 执行）。
+When the result of the above query is not 0 (as shown in the page below), perform the "Be validator" action.
 
-![图片](https://uploader.shimo.im/f/blsK6LkrlIt0pr5G.png!thumbnail)
+![be_validator](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/7.2.png)
 
-### **6.2 启动 API** 
+By the next era, when you can find it (them) in the "Staking overview" or in the "Waiting" list, the action is successfully performed.
 
-确保链已经同步最新块， 启动命令如下： 
-```
-sudo docker-compose up -d crust-api 
-```
- 
-
-调用查询块高的 API 判断 API 是否成功启动： 
-```
-curl 'http://127.0.0.1:56666/api/v1/block/header' 
-```
- 
+![validator_overview](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/7.3.png)
 
-如下表明成功启动： 
+## 8 Join storage market (optional)
 
-![图片](https://uploader.shimo.im/f/xItUHRFp1hvZyvJZ.png!thumbnail)
+### 8.1 Fixed public network requirements (optional)
 
- 
+A fixed public IP address will be recommended if you want to provide storage services for users across the network and receive more storage orders. But if you don't have a fixed public IP, you can come to the [essay](https://blog.csdn.net/weixin_40944846/article/details/107763866) on FRP for some guidelines and inspirations.
 
-### **6.3 启动 sWorker** 
+### 8.2  FastDFS settings
 
-启动命令如下 
-```
-sudo docker-compose up -d crust-sworker 
+Please make sure FastDFS has been started locally, and note that **the storage path of FastDFS storage needs to correspond to the SRD path configured by sWorker**. You may refer to this [link](https://blog.csdn.net/weixin_40944846/article/details/107686309) to install FastDFS. Suppose that the configured FastDFS tracker port is 22122 and the storage port is 23000. Execute the opening-port command:
+```shell
+sudo ufw allow 22122
 ```
-查看 sWorker 日志 
+```shell
+sudo ufw allow 23000
 ```
-sudo docker logs crust-sworker-0.5.0 -f 
-```
-如下表示 workreport 上报成功。 
-
-![图片](https://uploader.shimo.im/f/gNOSw4teo2tmXJv4.png!thumbnail)
-
- 
-
-
-## **7. 参与 GPoS** <h2 id="GPoS"></h2>
-
-等待 1 到 2 个 era 后 (Work Report 上报成功)， 进入 [Crust APPs](http://apps.crust.network)，左侧选择 Chain state 标签，第一个白框左侧选择 staking，右侧选择 stakeLimit，第二行选择你的 Stash 账户，然后点击右侧“+”号查询 stake limit。 
 
- 
+### 8.3 Modify Software Configurations
 
-![图片](https://uploader.shimo.im/f/yt9qutgKVruL1kX4.png!thumbnail) 
+Open the configuration:
 
-当上面步骤查询返回结果非 0 时，如下图所示，执行 Validate 操作。 
-
-![图片](https://uploader.shimo.im/f/GifgJLG72H1w2sOk.png!thumbnail)
-
- 
-
-等到下个 era，能够查询到为 Validator 或在 Waiting 列表中，代表操作成功。如下： 
-
-![图片](https://uploader.shimo.im/f/q2lzskLLTCic5B0u.png!thumbnail)
-
- 
-
-
-## **8. 参与存储市场（可选）** <h2 id="storageMarket"></h2>
-### **8.1** **固定** **公网要求（可选）** 
-
-如果你希望为全网用户提供存储服务，从而接到更多的存储订单， 固定 公网IP地址是 推荐 的选择。如果你没有 固定 公网IP，可以参考这篇 [frp内网穿透的文章](https://blog.csdn.net/weixin_40944846/article/details/107763866)。 
+```shell
+sudo vim /opt/crust/crust-node/config.yaml
+```
 
- 
-### **8.2  Fastdfs 配置** 
+Configuration file is successfully generated if you see the following log page.
 
-确保本地已经启动 fastdfs, 注意 fastdfs storage 的存储路径需与 sWorker 配置的SRD路径一一对应， 安装 fastdfs 请参考这个 [链接](https://blog.csdn.net/weixin_40944846/article/details/107686309)。假设配置好的 fastdfs tracker端口为 22122，storage 端口23000，nginx 端口为 8888。执行端口开放命令： 
-```
-sudo ufw allow 22122 
 
-sudo ufw allow 23000 
+Modify the status of node.karst into "enable", and modify "tracker_addrs" into the address of "fdfs tracker".
 
-sudo ufw allow 8888 
-```
-### **8.3  修改软件配置** 
+![modify_addr1](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyaddr.png)
+![modifyaddr2](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyaddr2.png)
 
-回到 crust-node 主目录， 打开配置: 
-```
-vi config.yaml 
+Run again to generate configuration file script:
+```shell
+sudo /opt/crust/crust-node/scripts/gen_config.sh
 ```
-修改 tracker_addrs。 
+Configuration file is successfully generated if you see the following log.
+![configfile_generation](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/configfilegen.png)
 
- 
+### 8.4 Karst Starting
 
-![图片](https://uploader.shimo.im/f/poWnFzTXOIGkkqH5.png!thumbnail)
+Enter the build directory again:
 
- 
-
-再次运行生成配置文件脚本 
+```shell
+cd /opt/crust/crust-node/build
 ```
-sudo ./scripts/gen_config.sh 
-```
-如下日志表示生成配置文件成功 
-
-![图片](https://uploader.shimo.im/f/ioarz9UdLpEpEdBF.png!thumbnail) 
 
-### **8.4  Karst 启动** 
+Start karst:
 
-再次进入 build 目录： 
-```
-cd build 
-```
-启动 karst： 
-```
-sudo docker-compose up -d karst 
+```shell
+sudo docker-compose up -d karst
 ```
- 
 
-### **8.5 保证金, 注册, 接单** <h2 id="register"></h2>
 
-a. 设置保证金，进入 [Crust APPs](http://apps.crust.network)，左侧选择 Extrinsics 标签，第一个白框选择 Controller 账户，第二个白框左侧选择 market，右侧选择 pledge，第三个白框填写你要抵押的 CRU 数量，然后点击右下角的 Submit Transctions 发送交易: 
+### 8.5 Pledge, Register, Order Picking
 
-![图片](https://uploader.shimo.im/f/IkGpGuUor7G2QPGv.png!thumbnail)
+a. Pledge setting
 
- 
+Enter [Crust Apps](http://apps.crust.network), select "Extrinsic" in the "Developer" column in the menu bar, select Controller account from the first box, select market on the left side of the second box, select pledge on the right side of the same box, enter the number of CRUs that you want to pledge in the third box, and then click "Submit Transactions" in the lower right corner to send the transaction:
 
-b．注册地址 
+![set_pledge](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/8.5.1.png)
 
-条件 1 ：对应账户有 work report（Controller 账户） 
+b. Address registering 
 
-条件 2 ：Controller 账户有保证金（保证金额度决定接单能力） 
-```
-sudo docker exec -it karst-0.2.0 /bin/bash -c 'karst register ws://162.168.50.7:17000 100' 
-```
-上述命令参数说明： 
-
-1、 “ws://162.168.50.7:17000” 为 karst 对外暴露的地址， 请修改为自己本地外网地址, 比如外网地址为 162.168.50.7， 
+> ***Note***: The "Address registring" here is only a short-term solution. A decentralized method will be used to achieve address discovery in the future.
 
-2、 “100” 数值的单位为 pico（1 CRU = 10的12次方 pico），表示存储 1MB 大小文件存储 1min 收费的CRU数量, 数额自行设置，最小单位为 40 pico。 
+Condition 1: Corresponding accounts have work reports (Controller account)
 
- 
+Condition 2: Controller accounts have pledges (the pledge size determines the capability of order picking)
 
-c. 开启端口，准备接单 
+```shell
+sudo docker exec -it build_karst_1 /bin/bash -c 'karst register ws://162.168.50.7:17000 100'
 ```
-sudo ufw allow 17000 
-```
 
-## **9. 节点重启** <h2 id="nodeRestart"></h2>
-### **9.1 更新SGX driver** 
-当机器重启后，Linux 内核可能会有一定的更新，为确保程序正常运行，请重新执行下列脚本更新 SGX 的驱动程序：
-```
-cd crust-node-0.5.0
-sudo ./scripts/install_sgx_driver.sh
-```
+The above command parameters indicate:
 
-### **9.2 确保 Crust 相关程序已经关闭** 
-```
-cd build
-sudo docker-compose down
-```
+1. "ws://162.168.50.7:17000" is a karst’s public address, so **please modify and replace it with your own local external IP address**;
+2. The unit of the "100" value is pico (1 CRU = 10^12 pico), which stands for the number of CRUs charged for storing a 1MB file for 1 minute. The amount of CRUs should be set by yourself, and the minimum is 40 pico.
 
-### **9.3 重新启动链**
-链在断连一段时间后会与主网的最新块有一定差距，执行下面命令重启链： 
-```
-sudo docker-compose up -d crust
-```
-根据容器 ID 查询链的日志:
-```
-sudo docker logs crust-0.7.0 -f
-```
-日志如下表示链启动成功，正常同步:
-![UTOOLS1597232136803.png](https://img01.sogoucdn.com/app/a/100520146/f2db36fa4fcb7644bd4ac0f879814812)
+c. Open the port and get ready for picking up orders:
 
-### **9.4 重新启动API**
-确保链已经同步最新块高再进行如下操作（日志输出如 “Imported #xxxx” ，并且best达到最高块，说明同步到最新），启动命令如下：
+```shell
+sudo ufw allow 17000
 ```
-sudo docker-compose up -d crust-api
-``` 
-调用查询块高的 API 判断 API 是否成功启动：
-```
-curl 'http://127.0.0.1:56666/api/v1/block/header'
-```
-如下表明成功启动：
-![UTOOLS1597232160727.png](https://img02.sogoucdn.com/app/a/100520146/3c3e1ce8b9d30a54dfe14248a3879118)
 
-### **9.5 重新启动sWorker**
-启动命令如下：
-```
-sudo docker-compose up -d crust-sworker
-```
-查看 sWorker 日志：
-```
-sudo docker logs crust-sworker-0.5.0 -f
-```
-如下表示 workreport 上报成功：
-![UTOOLS1597232192341.png](https://img04.sogoucdn.com/app/a/100520146/314effa6bdc630a5d9839a3f5ef93379)
+## 9. Node Restart
+If you need to restart your host machine or Crust node programs for any reason, please refer to the following steps. 
+Please note: This section only includes the startup steps of Crust node programs. Hardware/Software system settings and checks such as disk mounting, frp NAT penetration and FastDFS installation are not discussed here. Please perform the following action with a software and hardware system normally operating.
 
-### **9.6 重新启动Karst**
-```
-sudo docker-compose up -d karst
+```shell
+sudo systemctl reload crust
 ```
