@@ -8,7 +8,7 @@
     3.3 [建立 controller 和 stash 的绑定关系](#33建立-controller-和-stash-的绑定关系) 
 4. [软件环境](#4-软件环境)  
     4.1 [BIOS 设置](#41BIOS-设置)  
-    4.2 [下载 crust-node 安装包](#42下载crust-node-安装包)  
+    4.2 [下载 crust-node 安装包](#42-下载crust-node-安装包)  
     4.3 [安装Crust服务](#43-安装Crust服务) 
 5. [程序配置](#5-程序配置)  
 6. [启动Crust服务](#6-启动Crust服务)  
