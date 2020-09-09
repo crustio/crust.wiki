@@ -1,444 +1,306 @@
 # Overview
 
-1. [Overview](#1Overview)
-2. [Hardware Environment](#2hardware-environment)
-3. [Account](#3account)  
-    3.1 [Create stash account](#31create-stash-account)  
-    3.2 [Create controller account](#32create-controller-account)  
-    3.3 [Bond](#33bond) 
-4. [Software Environment](#4-Software-Environment)  
-    4.1 [BIOS settings](#41bios-setting)  
-    4.2 [Download Crust node](#42-Download-Crust-node)  
-    4.3 [Install dependencies](#43-Install-dependencies)  
-5. [Configuration](#5-Configuration)  
-    5.1 [Config node settings](#51-Config-node-setting)  
-    5.2 [Generate compose file](#52-Generate-compose-file)  
-6. [Node Initial Start-up](#6-node-initial-start-up)  
-    6.1 [Start Chain](#61-Start-Chain)  
-    6.2 [Start API](#62-Start-API)  
-    6.3 [Start sWorker](#63-Start-sWorker)  
-7. [Join GPoS](#7-Join-GPoS)
+1. [Overview](#1-Overview)
+2. [Hardware requests](#2-hardware-requests)
+3. [Crust Account](#3-crust-account)  
+    3.1 [Create Stash Account](#31-create-stash-account)  
+    3.2 [Create Controller Account](#32-create-controller-account)  
+    3.3 [Bond Controller with Stash](#33-bond-controller-with-stash) 
+4. [Software Requests](#4-software-requests)  
+    4.1 [BIOS Settings](#41-bios-settings)  
+    4.2 [Download Crust-node Installation Package](#42-Download-Crust-node-installation-package)  
+    4.3 [Install Crust Service](#43-Install-crust-service)  
+5. [Configurations](#5-configurations)  
+6. [Start Crust Service](#6-start-crust-service)  
+7. [Join GPoS](#7-join-gpos)
 8. [Join Storage Market (Optional)](#8-Join-Storage-Market-Optional)  
-    8.1 [Fixed public IP (Optional)](#81-Fixed-public-IP-Optional)  
-    8.2 [FastDFS setting](#82FastDFS-setting)  
-    8.3 [Karst configuration](#83-karst-configuration)  
-    8.4 [Start Karst](#84start-karst)  
-    8.5 [Pledge, Register, Order](#85-pledge-register-order)  
+    8.1 [Fixed public Network Requirements (Optional)](#81-Fixed-public-network-requirements-optional)  
+    8.2 [FastDFS Settings](#82-fastdfs-settings)  
+    8.3 [Modify Software Configurations](#83-modify-software-configurations)  
+    8.4 [Karst Starting](#84-karst-starting)  
+    8.5 [Pledge, Register, Order Picking](#85-pledge-register-order-picking)  
 9. [Node Restart](#9-node-restart)  
-    9.1 [Update SGX Driver](#91-update-sgx-driver)  
-    9.2 [Stop Crust Related Processes](#92-stop-crust-related-processes)  
-    9.3 [Restart Chain Process](#93-restart-chain-process)  
-    9.4 [Restart API](#94-restart-api)  
-    9.5 [Restart sWorker](#95-restart-sworker)  
-    9.6 [Restart Karst](#96-restart-karst)  
+
 
 ## 1. Overview
 
-In this tutorial, we will introduce how to become a validator (verifier) ​​and provider (storage provider) in Crust test network - Maxwell, including the recommendation of hardware devices, operating system settings, application startup processes, and the usage of polkadot.js/apps website. 
+In this tutorial, we will introduce how you can become a Validator/Candidate or a Merchant to get corresponding revenues in Crust network. We will specifically cover such aspects as the selection of hardware equipment, operating system settings, as well as the startup and use of related Apps to help you join Crust Maxwell CC2 testnet. **It should be noted that some Linux pre-knowledge is expected of you by this tutorial, and please do follow our guideline steps and do not skip any of them.** If you have any questions, please contact the Crust official.
 
-## 2. Hardware Environment
+## 2. Hardware Requests
 
-> ***Note***: Make sure your CPU supports SGX. Run a [check script](https://github.com/crustio/crust/wiki/Check-TEE-supportive) or search from [Intel Official Website](https://www.intel.com/content/www/us/en/search.html)
 
 |              | Recommended Configuration                                                                                                                                                                                                                                                                                                       |
 |--------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| Node Service | Intel Core i5-9600KF processor (support SGX, check other adequate processor type from intel official );Western Digital 512G SSD(as system disk to store node data);8G RAM or above;Seagate (SEAGATE) Hard Disk 8TB SkyHawk 7200 rpm 256M (as storage disk, storage service data); |
+| Node Service | Intel Core i5-9600KF processor (supporting SGX; Visit Intel official website to find out whether your chips support SGX or not); If SGX only supports "software enabled", please go to https://github.com/intel/sgx-software-enable; Western Digital 512G SSD (as a system disk to store node data);8G RAM or above;Seagate (SEAGATE) Hard Disk 8*8TB SkyHawk 7200 rpm 256M (as storage disk, storage service data);|
 | OS           | Ubuntu 16.04/18.04                                                                                                                                                                                                                                                                                                              |
 | Bandwidth    | 100M，stable                                                                                                                                                                                                                                                                                                                    |
 
-## 3. Account
+> ***Note***: detect whether CPU supports SGX
 
-Account is your on-chain identity. As a node, you need an account to bind to the node to obtain block rewards. As a bi-account model (Controller/Stash), Crust requires specific account binding operations in [Crust Apps](http://apps.crust.network/), this section will explain how to create accounts and bind them.
+Script detection: https://github.com/crustio/crust/wiki/Check-TEE-supportive
+
+Official website detection: https://shimo.im/docs/yRcDKGYv8Rxwp6GV/
+
+## 3. Crust Account
+
+Account is your on-chain identity. As a node, you need an account to bond to the node to obtain block rewards. As a bi-account model (Controller/Stash), Crust requires specific account bonding operations in [Crust Apps](http://apps.crust.network/), this section will explain how to create accounts and bond them.
 
 ### 3.1 Create stash account
 
-Select "Accounts" in the left navigation bar, then click "Add account".
+Click "Accounts" from the "Accounts" column in navigation bar at the top of the page, and click "Add account", as demonstrated below.
 
-![add_account](https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png!thumbnail)
+![add_account](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addaccount.png)
 
-Enter account name and password, click "Save", the account will be created and backed up on your device.
+Enter account name and password twice, and click "Save", and the account will be backed up on your device by default.
 
-![create_stash](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png!thumbnail)
+![create_stash](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addaccount2.png)
 
-We use account (`TESTACCOUNT`) as stash account. The stash account act as user's main account, used to manage the user's token. Some CRUs are required in the account for staking.
+We will use the first created account as a Stash account. Stash account is a user's asset account, which is often used to manage the user's assets. Besides, *a certain number of CRUs are required of the Stash account for subsequent actions such as transactions and asset staking.*
 
 ### 3.2 Create controller account
 
-Repeat steps above to create another account (Controller account)
+Repeat the above steps to create another account. (Controller account)
 
-![create_controller](https://uploader.shimo.im/f/5zl4bEjo44KnHzUl.png!thumbnail)
+![create_controller](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addcol.png)
 
-The "TEST_CONTROLLER" account act as a "Controller" to manipulate assets. Some CRUs are required in the account to pay transaction fees.
+We name this new account CONTROLLER as a mark that this account will be used as a controller to control assets. *Also, a certain number of CRUs are required of the account to pay transaction fees.*
 
-### 3.3 Bond
+### 3.3 Bond Controller with Stash 
 
-Click "Staking" in the left navigation bar, click "Account actions".
+Click "Staking" column in the navigation bar, and select "Account actions".
 
- ![new_bond](https://uploader.shimo.im/f/IxWw4kEVl5QPxLBG.png!thumbnail)
+ ![new_bond](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/accountaction.png)
 
-Click "Bond" in the upper right corner, and select Stash and Controller accounts accordingly in the pop-up page, fill in the amount of Bond value (the amount here represents the amount the Controller account governable), click "Bond".
+Click "Stash" in the upper right corner, select the right Stash and Controller account in the pop-up page, enter the amount of CRUs to be Bonded (the "amount" here represents the number of CRUs allowed to be controlled by the controller account), and then click "Bond".
 
-![add_bond](https://uploader.shimo.im/f/HFGLAZqW9VWPiPcJ.png!thumbnail)
+![add_bond](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonding.png)
 
-Bond involves on-chain operations, so it is necessary to unlock the *Stash account* and consume the tx fee.
-
-![stash_bond](https://uploader.shimo.im/f/w2unjuv471VpLKkI.png!thumbnail)
+Bond involves on-chain operations, so it is necessary to unlock the Stash account and consume the tx fee.
 
 After bond operation, you can see that a Bond relationship has been added to the page.
 
-![bond_done](https://uploader.shimo.im/f/TI91I7DTz6kaoAQl.png!thumbnail)
+![bond_done](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonded.png)
+So far, your account configurations have been well completed.
 
-## 4. Software Environment
+## 4. Software Requests
+### 4.1 BIOS Settings
 
-### 4.1 BIOS setting
+In most cases, the SGX module of a device is turned off by default, and we need to do some settings on it in BIOS. First, **we switch the BIOS SGX to "enable"**, and **turn off Secure Boot** (some motherboards may do not have such an option).
 
-SGX module is turned off by default, you need to turn it on in your BIOS. First, set the "BIOS SGX" to enable, and turn off "Secure Boot" (some motherboards do not have this setting, then leave it).
+### 4.2 Download Crust-node Installation Package
 
-### 4.2 Download Crust node
-
-- Download
+- Download:
 
 ```shell
-wget https://github.com/crustio/crust-node/archive/v0.5.0.tar.gz
+wget https://github.com/crustio/crust-node/archive/v0.6.0.tar.gz
 ```
 
 - Unzip
 
 ```shell
-tar -xvf v0.5.0.tar.gz
+tar -xvf v0.6.0.tar.gz
 ```
 
-- Enter `crust-node`
+- Enter installation directory:
 
 ```shell
-cd crust-node-0.5.0
+cd crust-node-0.6.0
 ```
 
-### 4.3 Install dependencies
+### 4.3 Install Crust Service
 
-- Install docker
+Execute the following command to install crust services. This process involves downloading related dependencies and docker images, which may be a little time-consuming and may even fail due to some unexpected network problems. If this does occur, please repeat installation actions until they are 100% complete.
 
 ```shell
-curl -fsSL https://get.docker.com | bash -s docker
+sudo ./install.sh
 ```
 
-- Install docker-compose
+## 5. Configurations
 
-```shell
-sudo apt install docker-compose
-```
-
-- Install SGX drive
-
-```shell
-sudo ./scripts/install_sgx_driver.sh
-```
-
-- Download official docker images
-
-```shell
-sudo docker pull crustio/config-generator:0.1.0
-sudo docker pull crustio/crust:0.7.0
-sudo docker pull crustio/crust-api:0.5.0
-sudo docker pull crustio/crust-sworker:0.5.0
-sudo docker pull crustio/karst:0.2.0
-```
-
-## 5. Configuration
-
-### 5.1 Config node setting
+*Note: If the port used in the configuration file is not occupied, you can adopt the default configuration.*
 
 1. Edit config
 
-```shell
-vi config.yaml
-```
+    ```shell
+    sudo vim /opt/crust/crust-node/config.yaml
+    ```
 
 2. Change the value of "backup" and "password" in `config.yaml`
 
-> **backup** is the backup file for account，while **password** is account password.
+    > **backup** is the backup file for the controller account，while **password** is the password.
 
-![identity_config](https://uploader.shimo.im/f/ET5pTusm8PLJxkiY.png!thumbnail)
+    ![identity_config](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/backupfile.png)
 
-3. Modify the path and capacity of SRD (Sealed Random Data)
+3. Modify the name of the node in Crust chain in config.yaml
 
-> Here is a brief introduction to SRD. The program temporarily fills the hard disk space under srd_paths through a random algorithm inside SGX, then this space can be detected by TEE, and it's storage status can be reported to Crust Network as reserved space.
+    ![srd_config](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyname.png)
 
-The SRD path format is as following (it must be an absolute path)
+4. Modify the path and capacity of SRD (Sealed random data)
+   
+   Here is a brief introduction to SRD. The program generates files through SGX's internal random algorithm and temporarily fill the hard disk space under srd_paths, and this space will be reported to Crust network as Over-Provisioning (OP). This will determine the upper limit of your effective staking, and also the amount of orders you can pick. The format is as follows (**An absolute path is needed here**):
+    ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/srdpath.png)
 
-![srd_config](https://uploader.shimo.im/f/ufbjQ8UexUvybDBw.png!thumbnail)
+    These two lines of configurations represent:
+   - The program will perform SRD actions in two directories: /harddisk1 and /harddisk2 (you may learn by yourself how to configure directories under different hard disks and how to mount hard disks). For example, when two hard disks (A and B) were respectively mounted to /harddisk1 and /harddisk 2, you should configure directories as did in the above illustration.
+   - srd_init_capacity refers to a total of 2000G SRD files.
 
-The config reprensents:
+## 6. Start Crust Service
 
-- `srd_paths`: sWorker will do SRD in the two directories - `/harddisk1` and `/harddisk2` (make sure you already mount the disks and fill in the right paths).
-- `srd_init_capacity`: capacity which sWorker will do SRD, unit is `GB`.
-
-### 5.2 Generate compose file
-
-Run the generated configuration script
-
-```shell
-sudo ./scripts/gen_config.sh
-```
-
-You will see following logs once the script run to completed.
-
-![compose_config](https://uploader.shimo.im/f/E06xL1x6H7iCNF7B.png!thumbnail)
-
-## 6. Node Initial Start-up
-
-### 6.1 Start Chain
-
-- Go to build directory
+a. Start command:
 
 ```shell
-cd build
+sudo systemctl start crust
 ```
 
-- Start
+b. Detect the startup status of the Crust service:
 
 ```shell
-sudo docker-compose up -d crust
+sudo systemctl status crust
+```
+Crust service successfully started when you see the following page:
+
+![start chain](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/crustservicestarted.png)
+
+c. Monitoring 
+
+Monitoring command:
+```shell
+sudo docker logs build_crust-sworker_1 -f
+```
+Monitoring logs are as follows:
+1. Indicating that the block is being synchronized;
+2. Successfully registering sWorker identity on the chain;
+   *Note: If "[ERROR] {"action":"identity","status":"error","message":"1010":Invalid Transaction:Transaction has a bad signature"}" appears in the monitoring log, it signals that the registration has failed. In that case, you will need to execute the command "sudo systemctl reload crust" by hand to restart the service.*
+3. sWoker is performing srd actions;
+4. Indicating that the workreport has been successfully reported.
+
+![monitor_log1](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/startmonitorlog1.png)
+![monitor_log2](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/startmonotorlog2.png)
+
+d. Obtain session key:
+```shell
+curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933
 ```
 
-- Check logs
+Below is the result, and inside the red box is the obtained session key:
+
+![get_sessionkey](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/getsessionkey.png)
+
+Enter [Crust Apps](http://apps.crust.network), select "Staking" from "Network" in the navigation bar, click "Account actions", select "Change session keys", click "setKeys" on the right, fill in the sessionkey obtained from above, and send the transaction.
+
+![set_sessionkey1](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/6.1.png)
+
+![set_sessionkey2](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/6.2.png)
+
+e. Open chain port:
 
 ```shell
-sudo docker logs crust-0.7.0 -f
+sudo ufw allow 30333
 ```
-
-You will see following logs once the block syncing process completed
-
-![start chain](https://uploader.shimo.im/f/WPS4Y5gYP4Ttmb0g.png!thumbnail)
-
-- Open port:
-
-```shell
-sudo ufw allow 30333
-```
-
-***Make sure the block syncing process completed, then get session key***
-
-- Get session key
-
-```shell
-curl -H "Content-Type: application/json" -d '{"id":1, "jsonrpc":"2.0", "method": "author_rotateKeys", "params":[]}' http://localhost:9933 
-```
-
-Copy the session key which marked as following:
-
-![session_key](https://uploader.shimo.im/f/bJTpPCS9jH0w3N4Z.png!thumbnail)
-
-- Set session key
-
-Go to [Crust Apps](http://apps.crust.network), fill the session key into the "Keys" blank of `extrinsics/session/setKeys` page (by your controller account):
-
-![set_session_key](https://uploader.shimo.im/f/blsK6LkrlIt0pr5G.png!thumbnail)
-
-### 6.2 Start API
-
-> ***Note***: Make sure the block syncing process completed, run the command:
-
-- Start API
-
-```shell
-sudo docker-compose up -d crust-api
-```
-
-- Query: query the block height to test API installation
-
-```shell
-curl 'http://127.0.0.1:56666/api/v1/block/header'
-```
-
-Following result means startup successful:
-
-![crust-api-success](https://uploader.shimo.im/f/xItUHRFp1hvZyvJZ.png!thumbnail)
-
-### 6.3 Start sWorker
-
-- Start sWorker
-
-```shell
-sudo docker-compose up -d crust-sworker
-```
-
-- Query sWorker status
-
-```shell
-sudo docker logs crust-sworker-0.5.0 -f
-```
-
-Work Report upload success shows below:
-
-![sworker_success](https://uploader.shimo.im/f/gNOSw4teo2tmXJv4.png!thumbnail)
 
 ## 7. Join GPoS
 
-Wait for 2 ERA cycles after the first Work Report uploaded. Go to "Chain state" -> "Storage" page in [Crust Apps](http://apps.crust.network), set "selected state query" to "staking", set the blank in the right as "Stake Limit", input your Stash account into the "AccountId" blank, then click "+" button, you can check your stake limit for your stash account.
+After 1-2 eras (when Work Report is successfully reported), you can query stake limit by entering [Crust Apps](http://apps.crust.network), selecting "Developer" in the upper menu bar, rolling down to select "Chain status", selecting your Stash account in the second line, and clicking "+" on the right.
 
-![stake_limit](https://uploader.shimo.im/f/yt9qutgKVruL1kX4.png!thumbnail)
+![query_staking_limit](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/stakelimit.png)
 
-If the result is not 0, **congratulations** 🎉! Now you are able to execute following validate process.
+When the result of the above query is not 0 (as shown in the page below), perform the "Be validator" action.
 
-![validate](https://uploader.shimo.im/f/GifgJLG72H1w2sOk.png!thumbnail)
+![be_validator](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/7.2.png)
 
-In the next era, you will becoming a validator or candidate(in the waiting list):
+By the next era, when you can find it (them) in the "Staking overview" or in the "Waiting" list, the action is successfully performed.
 
-![validate_success](https://uploader.shimo.im/f/q2lzskLLTCic5B0u.png!thumbnail)
+![validator_overview](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/7.3.png)
 
-## 8. Join Storage Market (Optional)
+## 8 Join storage market (optional)
 
-### 8.1 Fixed public IP (Optional)
+### 8.1 Fixed public network requirements (optional)
 
-If you want to provide public storage service to get storage orders from Crust network, a public IP address is recommended. If you do not have a public IP address, you can use [frp](https://github.com/fatedier/frp) to throught your network.
+A fixed public IP address will be recommended if you want to provide storage services for users across the network and receive more storage orders. But if you don't have a fixed public IP, you can come to the [essay](https://blog.csdn.net/weixin_40944846/article/details/107763866) on FRP for some guidelines and inspirations.
 
-### 8.2 FastDFS setting
+### 8.2  FastDFS settings
 
-Make sure that FastDFS has been started locally. Note that the storage path of FastDFS must same as the SRD path configured in sWorker. Please clone the [repo](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx) and refer the [README](https://github.com/LowEntropyBody/docker-fastdfs-with-nginx/blob/master/README.md) to install FastDFS. Assume that the configured FastDFS tracker port is 22122, storage port is 23000 and nginx port is 8888. Execute port opening command
-
+Please make sure FastDFS has been started locally, and note that **the storage path of FastDFS storage needs to correspond to the SRD path configured by sWorker**. You may refer to this [link](https://blog.csdn.net/weixin_40944846/article/details/107686309) to install FastDFS. Suppose that the configured FastDFS tracker port is 22122 and the storage port is 23000. Execute the opening-port command:
 ```shell
-sudo ufw allow 22122
-sudo ufw allow 23000
-sudo ufw allow 8888
+sudo ufw allow 22122
+```
+```shell
+sudo ufw allow 23000
 ```
 
-### 8.3 Karst configuration
+### 8.3 Modify Software Configurations
 
-- Back to `crust-node-0.5.0` dirctory
-- Open config file:
-
-```shell
-vi config.yaml
-```
-
-- Edit `tracker_addrs`
-
-![tracker_config](https://uploader.shimo.im/f/poWnFzTXOIGkkqH5.png!thumbnail)
-
-- Run the config file again:
+Open the configuration:
 
 ```shell
-sudo ./scripts/gen_config.sh
+sudo vim /opt/crust/crust-node/config.yaml
 ```
 
-- Follow logs shows config success:
+Configuration file is successfully generated if you see the following log page.
 
-![karst_success](https://uploader.shimo.im/f/ioarz9UdLpEpEdBF.png!thumbnail)
 
-### 8.4 Start Karst
+Modify the status of node.karst into "enable", and modify "tracker_addrs" into the address of "fdfs tracker".
 
-- Go to build again:
+![modify_addr1](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyaddr.png)
+![modifyaddr2](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyaddr2.png)
+
+Run again to generate configuration file script:
+```shell
+sudo /opt/crust/crust-node/scripts/gen_config.sh
+```
+Configuration file is successfully generated if you see the following log.
+![configfile_generation](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/configfilegen.png)
+
+### 8.4 Karst Starting
+
+Enter the build directory again:
 
 ```shell
-cd build
+cd /opt/crust/crust-node/build
 ```
 
-- Start karst
+Start karst:
 
 ```shell
 sudo docker-compose up -d karst
 ```
 
-### 8.5 Pledge, Register, Order
 
-#### Pledge
+### 8.5 Pledge, Register, Order Picking
 
-In [Crust Apps](http://apps.crust.network), go to "Extrinsics" page, select your Controller account in "using the selected account", set "submit the following extrinsic" as "market", set right blank as "pledge", set "value" as the CRU amount you would like to stake to yourself, then click "Submit Transaction".
+a. Pledge setting
 
-![pledge](https://uploader.shimo.im/f/IkGpGuUor7G2QPGv.png!thumbnail)
+Enter [Crust Apps](http://apps.crust.network), select "Extrinsic" in the "Developer" column in the menu bar, select Controller account from the first box, select market on the left side of the second box, select pledge on the right side of the same box, enter the number of CRUs that you want to pledge in the third box, and then click "Submit Transactions" in the lower right corner to send the transaction:
 
-#### Register
+![set_pledge](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/8.5.1.png)
 
-> **Note**: Before you register, **make sure**:  
-> 1.Your account have work report reported  
-> 2.Controller account has deposit already  
+b. Address registering 
 
-- Register with karst
+> ***Note***: The "Address registring" here is only a short-term solution. A decentralized method will be used to achieve address discovery in the future.
+
+Condition 1: Corresponding accounts have work reports (Controller account)
+
+Condition 2: Controller accounts have pledges (the pledge size determines the capability of order picking)
 
 ```shell
-sudo docker exec -it karst-0.2.0 /bin/bash -c 'karst register ws://162.168.50.7:17000 100'
+sudo docker exec -it build_karst_1 /bin/bash -c 'karst register ws://162.168.50.7:17000 100'
 ```
 
-- Params
-  - `ws://162.168.50.7:17000`: Exposed websocket address of Karst;
-  - `100`: Storage price which unit is pico (1 CRU = 10^12 pico), which means the storage price of store 1MB file for 1 minute, you can decide the price for your owner storage, the minimum value is 40 pico;
+The above command parameters indicate:
 
-- Open port and get ready to take your orders
+1. "ws://162.168.50.7:17000" is a karst’s public address, so **please modify and replace it with your own local external IP address**;
+2. The unit of the "100" value is pico (1 CRU = 10^12 pico), which stands for the number of CRUs charged for storing a 1MB file for 1 minute. The amount of CRUs should be set by yourself, and the minimum is 40 pico.
 
-    ```shell
-    sudo ufw allow 17000
-    ```
+c. Open the port and get ready for picking up orders:
+
+```shell
+sudo ufw allow 17000
+```
 
 ## 9. Node Restart
 If you need to restart your host machine or Crust node programs for any reason, please refer to the following steps. 
-Please note: This section only includes the startup steps of Crust node programs. Hardware/Software system settings and checks such as disk mounting, frp NAT penetration and FastDFS installation are not included. Please make sure your system operates normally and execute following steps. We will provide a one-click start program in future version.
-
-### 9.1 Update SGX Driver
-
-Once the machine gets restarted, the system may automatically check and update some of related OS modules. To ensure the normal operation of the node program, please re-execute the following script to keep the SGX driver verison up to date:
+Please note: This section only includes the startup steps of Crust node programs. Hardware/Software system settings and checks such as disk mounting, frp NAT penetration and FastDFS installation are not discussed here. Please perform the following action with a software and hardware system normally operating.
 
 ```shell
-cd crust-node-0.5.0
-sudo ./scripts/install_sgx_driver.sh
-```
-
-### 9.2 Stop Crust Related Processes
-
-```shell
-cd build
-sudo docker-compose down
-```
-
-### 9.3 Restart Chain Process
-After the local chain is disconnected from Crust main network for a period of time, the local chain needs to sync to the latest block. Execute the following command to restart the chain:
-
-```shell
-sudo docker-compose up -d crust
-```
-
-Query the chain logs based on a container ID:
-```shell
-sudo docker logs crust-0.7.0 -f
-```
-The following logs indicate that the chain gets started and synchronized successfully:
-![UTOOLS1597232136803.png](https://img01.sogoucdn.com/app/a/100520146/f2db36fa4fcb7644bd4ac0f879814812)
-
-### 9.4 Restart API
-
-Make sure that the chain has synchronized to the latest block height and then perform the following operations (once you got logs output contents like "Imported #xxxx" and value of "best" reaches the latest block, it indicates that it is synchronized to the latest block), run the command as follows:
-
-```shell
-sudo docker-compose up -d crust-api
-```
-
-Test the height query API
-```shell
-curl 'http://127.0.0.1:56666/api/v1/block/header'
-```
-
-Following result indicates startup successful:
-![UTOOLS1597232160727.png](https://img02.sogoucdn.com/app/a/100520146/3c3e1ce8b9d30a54dfe14248a3879118)
-
-### 9.5 Restart sWorker
-
-The startup command is as follows:
-
-```shell
-sudo docker-compose up -d crust-sworker
-```
-
-Check sWorker logs:
-
-```shell
-sudo docker logs crust-sworker-0.5.0 -f
-```
-
-Following result indicates workreport is reported successfullly:
-![UTOOLS1597232192341.png](https://img04.sogoucdn.com/app/a/100520146/314effa6bdc630a5d9839a3f5ef93379)
-
-### 9.6 Restart Karst
-
-```shell
-sudo docker-compose up -d karst
+sudo systemctl reload crust
 ```
