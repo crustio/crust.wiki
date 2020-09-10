@@ -39,7 +39,7 @@ In this tutorial, we will introduce how you can become a Validator/Candidate or 
 
 Script detection: https://github.com/crustio/crust/wiki/Check-TEE-supportive
 
-Official website detection: https://shimo.im/docs/yRcDKGYv8Rxwp6GV/
+Official website detection: https://www.intel.com/content/www/us/en/search.html
 
 ## 3. Crust Account
 
