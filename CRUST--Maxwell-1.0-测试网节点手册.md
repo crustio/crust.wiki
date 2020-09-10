@@ -207,12 +207,7 @@ sudo ufw allow 30333
 
 ## 7. 参与 GPoS
 
-等待 1 到 2 个 era 后 (Work Report 上报成功)，进入[Crust Apps](http://apps.crust.network)，上方菜单栏选择 “开发者” 标签，下拉选择 “链状态”，第二行选择你的 Stash 账户，然后点击右侧“+”号查询 stake limit。
-
-
-![query_staking_limit](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/stakelimit.png)
-
-当上面步骤查询返回结果非 0 时，如下图所示，执行 “成为验证人” 操作。
+执行 “成为验证人” 操作。
 
 ![be_validator](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/7.2.png)
 
