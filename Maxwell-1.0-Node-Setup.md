@@ -169,10 +169,9 @@ sudo docker logs build_crust-sworker_1 -f
 ```
 Monitoring logs are as follows:
 1. Indicating that the block is being synchronized;
-2. Successfully registering sWorker identity on the chain;
+2. Successfully registering sWorker identity on the chain;  
 
-   *Note: If "[ERROR] {"action":"identity","status":"error","message":"1010":Invalid Transaction:Transaction has a bad signature"}" appears in the monitoring log, it signals that the registration has failed. In that case, you will need to execute the command "sudo systemctl reload crust" by hand to restart the service.*
-
+   *Note: If `[ERROR] {"action":"identity","status":"error","message":"1010":Invalid Transaction:Transaction has a bad signature"}` appears in the monitoring log, it signals that the registration has failed. In that case, you will need to execute the command `sudo systemctl reload crust` by hand to restart the service.*
 3. sWoker is performing srd actions;
 4. Indicating that the workreport has been successfully reported.
 
@@ -233,6 +232,8 @@ Open the configuration:
 ```shell
 sudo vim /opt/crust/crust-node/config.yaml
 ```
+
+Configuration file is successfully generated if you see the following log page.
 
 
 Modify the status of node.karst into "enable", and modify "tracker_addrs" into the address of "fdfs tracker".
