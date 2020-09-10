@@ -170,7 +170,9 @@ sudo docker logs build_crust-sworker_1 -f
 Monitoring logs are as follows:
 1. Indicating that the block is being synchronized;
 2. Successfully registering sWorker identity on the chain;
+
    *Note: If "[ERROR] {"action":"identity","status":"error","message":"1010":Invalid Transaction:Transaction has a bad signature"}" appears in the monitoring log, it signals that the registration has failed. In that case, you will need to execute the command "sudo systemctl reload crust" by hand to restart the service.*
+
 3. sWoker is performing srd actions;
 4. Indicating that the workreport has been successfully reported.
 
@@ -200,11 +202,7 @@ sudo ufw allow 30333
 
 ## 7. Join GPoS
 
-After 1-2 eras (when Work Report is successfully reported), you can query stake limit by entering [Crust Apps](http://apps.crust.network), selecting "Developer" in the upper menu bar, rolling down to select "Chain status", selecting your Stash account in the second line, and clicking "+" on the right.
-
-![query_staking_limit](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/stakelimit.png)
-
-When the result of the above query is not 0 (as shown in the page below), perform the "Be validator" action.
+Perform the "Be validator" action.
 
 ![be_validator](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/7.2.png)
 
