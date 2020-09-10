@@ -7,7 +7,7 @@
 - [How to get CRU (TestNet Token)](https://github.com/crustio/crust/wiki/How-to-get-CRU-(TestNet-Token))
 - [How to submit bugs & feedbacks](https://github.com/crustio/crust/wiki/How-to-submit-bugs-&-feedbacks)
 
-### [🎉 加入Maxwell 1.0](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
+### [🎉 加入Maxwell CC2](https://github.com/crustio/crust/wiki/Maxwell-CC2-用户指南)
 
 ### ZH
 
