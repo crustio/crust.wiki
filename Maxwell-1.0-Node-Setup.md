@@ -16,9 +16,9 @@
 8. [Join Storage Market (Optional)](#8-Join-Storage-Market-Optional)  
     8.1 [Fixed public Network Requirements (Optional)](#81-Fixed-public-network-requirements-optional)  
     8.2 [FastDFS Settings](#82-fastdfs-settings)  
-    8.3 [Modify Software Configurations](#83-modify-software-configurations)  
+    8.3 [Modify Software Configurations](#83modify-software-configurations)  
     8.4 [Karst Starting](#84-karst-starting)  
-    8.5 [Pledge, Register, Order Picking](#85-pledge-register-order-picking)  
+    8.5 [Pledge, Register, Order Picking](#85pledge-registerorder-picking)  
 9. [Node Restart](#9-node-restart)  
 
 
