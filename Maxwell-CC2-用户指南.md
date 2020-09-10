@@ -78,13 +78,13 @@ Crust网络由提供存储资源的节点组成。本节将详细介绍如何成
 
 ### 如何成为节点
 
-请参考[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)进行配置。
+请参考[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)进行配置。
 
 ### 角色和操作
 
 #### 1. 验证人/候选人（Validator/Candidate）
 
-节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就能够看到自己的质押上限了。接下来可以进行绑定、质押、设定担保费、接收担保等操作。
+节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就能够看到自己的质押上限了。接下来可以进行绑定、质押、设定担保费、接收担保等操作。
 
 - **绑定**  
 用户可以通过[Crust Apps](http://apps.crust.network)进行controller和stash账户的绑定，这里需要注意，初始绑定的金额会全部质押给自己。
@@ -108,7 +108,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 #### 2. 存储供应商（Storage Provider）
 
-节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就具备了成为存储供应商的条件，要成为存储供应商需要完成2个步骤。
+节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就具备了成为存储供应商的条件，要成为存储供应商需要完成2个步骤。
 
 - **保证金（Pledge）**  
 保证金决定了节点能够接单的上限，每接一笔订单，保证金就会被消耗，消耗的比例在Maxwell中是1:1。举例来讲，当节点缴纳100CRU的保证金，那么节点就只能接受总价100 CRU的存储订单。
@@ -116,7 +116,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/pledge.jpg)
 
 - **注册（Register）**  
-参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C/#register)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
+参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C/#register)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
 存储供应商能够获取存储订单的全部收益。

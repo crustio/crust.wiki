@@ -77,13 +77,13 @@ The Crust Network is composed of nodes that provide storage resources. This sect
 
 ### How to run a node
 
-Please refer to the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0-Node-Setup).
+Please refer to the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup).
 
 ### Roles and Instructions
 
 #### 1. Validator/Candidate
 
-Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0-Node-Setup) to setup and launch a node. Once the storage work report is uploaded to chain successfully, the node's staking limit can be seen through [Crust Apps](https://apps.crust.network). Next, you can perform functions like Bond, Stake, Set Guarantee Fee.
+Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup) to setup and launch a node. Once the storage work report is uploaded to chain successfully, the node's staking limit can be seen through [Crust Apps](https://apps.crust.network). Next, you can perform functions like Bond, Stake, Set Guarantee Fee.
 
 - **Bond**  
 You can bond the controller and stash accounts through [Crust Apps](https://apps.crust.network). Note that all the initial bonding amount will be staked automatically.
@@ -109,14 +109,14 @@ You can bond the controller and stash accounts through [Crust Apps](https://apps
 
 #### 2.Storage Provider
 
-Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0-Node-Setup) to setup and launch a node. Once the storage work report is uploaded to chain successfully, you need to complete 2 steps to become a Storage Provider:
+Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup) to setup and launch a node. Once the storage work report is uploaded to chain successfully, you need to complete 2 steps to become a Storage Provider:
 
 - **Pledge**  
   The pledge determines the upper limit of storage orders that the node can accept. Every time an order is received, the pledge will be consumed. The consumption ratio is 1:1 in Maxwell 1.0. For example, when a node pays a pledge of 100 CRU, it can only accept storage orders with a total price of 100 CRU.
   ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/pledge.jpg)
 
 - **Register**  
-  Please refer to the corresponding steps of the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-1.0-Node-Setup#register) to complete the storage provider registration steps. After completing the registration, storage users can view the registration information of the node on the chain, and then place storage orders and store files to the node.
+  Please refer to the corresponding steps of the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup#register) to complete the storage provider registration steps. After completing the registration, storage users can view the registration information of the node on the chain, and then place storage orders and store files to the node.
 
 - **Reward**  
   Storage Providers can obtain income from the storage orders paid by users.

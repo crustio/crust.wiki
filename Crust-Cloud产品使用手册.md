@@ -155,7 +155,7 @@ Crust Cloud是基于Crust 去中心化存储协议构建的功能平台。目前
 
 #### **成为验证人**
 
-在按照[节点手册]([https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C](https://github.com/crustio/crust/wiki/CRUST--Maxwell-1.0-测试网节点手册))的要求完成相应设置后，你还可以通过Crust Cloud客户端完成设置担保费的操作，如下图：
+在按照[节点手册]([https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-测试网节点手册))的要求完成相应设置后，你还可以通过Crust Cloud客户端完成设置担保费的操作，如下图：
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/1598927329332.png)
 
