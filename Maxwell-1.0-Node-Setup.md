@@ -5,7 +5,7 @@
 3. [Crust Account](#3crust-account)  
     3.1 [Create Stash Account](#31create-stash-account)  
     3.2 [Create Controller Account](#32create-controller-account)  
-    3.3 [Bond Controller with Stash](#33bond-controller-with-stash) 
+    3.3 [Bond Controller with Stash](#33bondcontroller-withstash) 
 4. [Software Requests](#4-software-requests)  
     4.1 [BIOS Settings](#41-bios-settings)  
     4.2 [Download Crust-node Installation Package](#42-Download-Crust-node-installation-package)  
