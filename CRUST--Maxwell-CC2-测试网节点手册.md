@@ -127,14 +127,17 @@ a. 开始编辑
     ```
 
 b. 修改 config.yaml 中 “backup” 和 “password” 的值 ( “backup”为 controller 账户创建时备份的文件内容，“password” 为 controller 账户密码) 格式如下：
+
 ![identity_config](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/backupfile.png)
 
 c.修改 config.yaml 中 该节点在 crust chain 中的 name
+
 ![srd_config](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/modifyname.png)
 
 d. 修改 SRD（Sealed random data）的路径和容量
    
 这里简单的介绍下 SRD，程序通过 SGX 内部的随机算法生成文件暂时填充 srd_paths 下面的硬盘空间，然后此空间将作为预留空间上报到 Crust 网络，这个将决定你链上可以被别人担保的上限，也决定你可以接单的量。格式如下(**需为绝对路径**)：
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/NodeSetup/srdpath.png)
 
 这几行配置代表：
