@@ -196,5 +196,5 @@ The guaranteed income will go to the Stash account by default. But if the node y
 
 ### Storage User
 
-The storage function is one of the key functions of Crust network. Storage users can pay a certain amount of CRUs to store files through storage service provided by Storage Providers. For detailed instructions, please refer to the user manual of the cloud storage application Crust Cloud (*Coming in the early September*).
+The storage function is one of the key functions of Crust network. Storage users can pay a certain amount of CRUs to store files through storage service provided by Storage Providers. For detailed instructions, please refer to the user manual of the cloud storage application Crust Cloud (*Coming in this September*).
 
