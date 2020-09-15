@@ -1,4 +1,4 @@
-[中文](https://github.com/crustio/crust/wiki/Maxwell-CC2-用户指南)
+[中文](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
 
 Maxwell 1.0 is now live. Maxwell is the public TestNet of Crust Network. Users can apply for Maxwell TestNet tokens and conduct operations like transfer, staking and storage. Users can also run TestNet nodes, and become different roles like candidate, validator, and storage provider. Welcome to Maxwell.
 
