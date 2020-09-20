@@ -17,7 +17,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 <center>入口1: Crust Apps →「Transfer」</center>
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/send1.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/transfer.png)
 
 <center>入口2: Crust Cloud →「Wallet」</center>
 
@@ -27,7 +27,7 @@ Maxwell测试网是Crust Network的先行测试版本，面向公众进行测试
 
 <center>入口1：Crust Apps →「Staking」</center>
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/staking1.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/stake3000.png)
 
 <center>入口2：Crust Cloud →「质押」模块</center>
 
@@ -89,7 +89,7 @@ Crust网络由提供存储资源的节点组成。本节将详细介绍如何成
 - **绑定**  
 用户可以通过[Crust Apps](http://apps.crust.network)进行controller和stash账户的绑定，这里需要注意，初始绑定的金额会全部质押给自己。
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/bond.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonding.png)
 
 - **担保费（Guarantee Fee）**  
 （参考经济白皮书）担保费是在每个era初收到Stake奖励时，节点对担保人返还的比率，100%意味着担保人全部获得stake收益，80%代表担保人担保此节点只能获得80%的（对应担保额）收益。
@@ -113,7 +113,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 - **保证金（Pledge）**  
 保证金决定了节点能够接单的上限，每接一笔订单，保证金就会被消耗，消耗的比例在Maxwell中是1:1。举例来讲，当节点缴纳100CRU的保证金，那么节点就只能接受总价100 CRU的存储订单。
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/pledge.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/pledge.png)
 
 - **注册（Register）**  
 参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C/#register)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
@@ -140,7 +140,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 前往[Crust Apps](http://apps.crust.network)新建Stash账号，在左侧导航栏中选中“Accounts”，然后点击“Add account”。
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/creataccounts.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addaccount.png)
 
 输入账号名称以及保护账号用的密码，点击“Save”，账号将被默认备份在你的设备上。
 
@@ -149,9 +149,9 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 我们将第一个新建的账号TESTACCOUNT用做Stash账号。Stash账号是用户的资产账号，用来保存和管理用户的资产。
 
 接着新建controller账号, 重复新建账号步骤，再次创建另一个账号。
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/creatOtherAccount.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/addcol.png)
 
-我们将新账号命名为TEST_CONTROLLER用来提醒自己，这个账号将用做Controller，用于操作资产。
+这个账号将用做Controller，用于操作资产。
 
 #### 2. 转入代币
 
@@ -161,36 +161,36 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 点击左侧导航栏的“Staking”，点击“Account actions”。
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/creatBond.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/accountaction.png)
 
 点击右上角的“Bond”，并在弹出页面中选择Stash和Controller账户，填入需要Bond的金额（这里的金额代表许可Controller账户操作的金额），最后点击“Bond”。
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/bondamounts.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonding.png)
 
 由于Bond操作涉及链上操作，因此需要解锁Stash账户并消耗一定手续费。
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/bondfee.jpg)
 
 最后，Bond成功后，可以看到在页面里新增了一个Bond关系。
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/checkbond.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonded.png)
 
 #### 4. 查看和挑选Validator或者Candidate
 
-在 “Staking”->“Staking overview”中可以查看当前所有的validator状态。其中stake limit是有该节点提供的存储量计算得到的，代表了该节点可以接受stake的上限；total stake代表了该节点stake自己的金额加上所有担保该节点的金额总和，如果total stake达到了stake limit，则该节点无法接收更多stake和担保；own stake代表了该节点stake给自己的金额；guarantee fee代表了节点担保费比率，担保费比率越高，担保该节点获得的收益越高；points代表当前era该节点获得的分数，会影响era末的奖励。
+在 “Staking”->“Staking overview”中可以查看当前所有的validator状态。其中"stake limit"是有该节点提供的存储量计算得到的，代表了该节点可以接受有效stake的上限；other effective stake代表了该节点获得的担保金额中有效担保金的总和；own effective stake代表了该节点stake给自己的有效金额；guarantee fee代表了节点担保费比率，担保费比率越高，担保该节点获得的收益越高；points代表当前era该节点获得的分数，会影响era末的奖励。
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/checkValidator.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/viewvalidators.png)
 
 #### 5.进行担保
 
 在“Account actions”中，点击Bond关系右边的功能键，点击“Set guarantee”。
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/setGuarantee.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/bonded.png)
 
 在“candidate accounts”中选择一个进“guaranteed accounts”,输入担保金额，点击“Guarantee”。
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/guarantee.jpg)
 
 在当前era结束后，可以在“Staking”-> “Staking overview”页对应的Validator的“other stake”看到自己的担保。
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/showdoc%E5%9B%BE%E7%89%87%E8%BD%AC%E7%A7%BB/checkGuarantee.jpg)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/staked.png)
 
 收益会默认进入Stash 账号下。当你担保的节点发生离线等意外时，会有一定的处罚。
 
