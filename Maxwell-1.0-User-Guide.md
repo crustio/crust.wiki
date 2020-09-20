@@ -8,8 +8,11 @@ Maxwell is a test version of Crust Network. It is open to the public for testing
 
 **Notice**
 
-1. Crust Network protocol implementation has not yet been fully stabilized and completed, so it may stop running unexpectedly.
-2. Crust Maxwell 1.0 test tokens (CRU) has no value except to test. Users can be rewarded by submitting bugs and suggestions.
+1. **Currently, Crust Cloud is run on the testnet of Crust Network, which is not very stable, and some functions are still in iteration. Please do not store on it files that are very important.**
+
+2. **No actual economic effects or benefits will be generated during this current testnet stage.**
+
+3. **For other common concerns such as backup, node selection, charging standards, we have corresponding designs and plans for them, which will be seen in upcoming versions.**
 
 ## Feature Overview
 
