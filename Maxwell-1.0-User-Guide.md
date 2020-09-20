@@ -17,7 +17,7 @@ Maxwell is a test version of Crust Network. It is open to the public for testing
 
 <center>1. Crust Apps →「Transfer」</center>
 
-![](ttps://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/transfer.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/transfer.png)
 
 <center>2. Crust Cloud →「Wallet」</center>
 
