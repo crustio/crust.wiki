@@ -177,7 +177,7 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 
 #### 4. 查看和挑选Validator或者Candidate
 
-在 “Staking”->“Staking overview”中可以查看当前所有的validator状态。其中"stake limit"是有该节点提供的存储量计算得到的，代表了该节点可以接受有效stake的上限；other effective stake代表了该节点获得的担保金额中有效担保金的总和；own effective stake代表了该节点stake给自己的有效金额；guarantee fee代表了节点担保费比率，担保费比率越高，担保该节点获得的收益越高；points代表当前era该节点获得的分数，会影响era末的奖励。
+在 “Staking”->“Staking overview”中可以查看当前所有的validator状态。其中"stake limit"是有该节点提供的存储量计算得到的，代表了该节点可以接受有效质押的上限，如果实际接收的CRU超过这个上线，则所有人的有效质押都会按比例缩减；other effective stake代表了该节点获得的担保金额中有效担保金的总和；own effective stake代表了该节点stake给自己的有效金额；guarantee fee代表了节点担保费比率，担保费比率越高，担保该节点获得的收益越高；points代表当前era该节点获得的分数，会影响era末的奖励。
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/viewvalidators.png)
 
