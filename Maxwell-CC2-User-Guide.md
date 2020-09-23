@@ -1,6 +1,6 @@
-[中文](https://github.com/crustio/crust/wiki/Maxwell-1.0-用户指南)
+[中文](https://github.com/crustio/crust/wiki/Maxwell-CC2-用户指南)
 
-Maxwell 1.0 is now live. Maxwell is the public TestNet of Crust Network. Users can apply for Maxwell TestNet tokens and conduct operations like transfer, staking and storage. Users can also run TestNet nodes, and become different roles like candidate, validator, and storage provider. Welcome to Maxwell.
+Maxwell CC2 is now live. Maxwell is the public TestNet of Crust Network. Users can apply for Maxwell TestNet tokens and conduct operations like transfer, staking and storage. Users can also run TestNet nodes, and become different roles like candidate, validator, and storage merchant. Welcome to Maxwell.
 
 ## What is Maxwell?
 
@@ -55,16 +55,16 @@ Users who have storage resources can run two kinds of nodes: validators and cand
 
 Both validator and candidate nodes can obtain income by selling storage services in the storage market.
 
-***This document mainly explains how different roles participate in Crust Maxwell 1.0, and provides detailed introductions.***
+***This document mainly explains how different roles participate in Crust Maxwell CC2, and provides detailed introductions.***
 
-## Join Maxwell 1.0
+## Join Maxwell CC2
 
 ### 4 major ways to join
 
 > **_NOTES_**: Before you start, you need to get some TestNet tokens.
 
 1. To be a Validator/Candidate, please refer to the [Node Instructions](#Node-Instructions) section.
-2. To be a Storage Provider, please refer to the [Node Instructions](#Node-Instructions) section.
+2. To be a Storage Merchant, please refer to the [Node Instructions](#Node-Instructions) section.
 3. To be a Guarantor, please refer to the [User Instructions](#User-Instructions) section, to understand the concept of "guarantee" and operate accordingly.
 4. To be a Storage User, please refer to the [User Instructions](#User-Instructions) section, to try out the file upload and download functions.
 
@@ -98,34 +98,34 @@ You can bond the controller and stash accounts through [Crust Apps](https://apps
   Please refer to Crust's economic white paper for more details. Briefly, at each era once staking reward is received, a node will give certain amount of staking reward to its guarantors according to the ratio that Guarantee Fee defines. For example, 100% Guarantee Fee means that the guarantors receive all the staking reward, and 80% means that the guarantors can get 80% (corresponding to the guarantee amount).
 
 - **Staking Limit**  
-  During Crust Maxwell 1.0, the staking limit is calculated as: 1TB storage space is mapped to 88,000 CRU.
+  During Crust Maxwell CC2, the staking limit is calculated as: 1TB storage space is mapped to 88,000 CRU.
 
 - **Reward**：  
   - **Block reward(Validator Only)**  
-  At the beginning of each era, new Validators will be selected. In Crust Maxwell 1.0, the block reward is 5.073 CRU per era.
+  At the beginning of each era, new Validators will be selected. In Crust Maxwell CC2, the block reward is 5.073 CRU per era.
   
   - **Staking Reward**  
-  All Candidates can get Stake rewards, which will be distributed according to the ratio of their own staking to the total staking. In Crust Maxwell 1.0, the staking reward is 285.192 CRU per era.
+  All Candidates can get Stake rewards, which will be distributed according to the ratio of their own staking to the total staking. In Crust Maxwell CC2, the staking reward is 285.192 CRU per era.
 
 - **Slash**  
   Maxwell's slash mechanism is similar to Kusama. Generally speaking, each session monitors whether the Validator (block-producing node only, Candidate is not affected) is online to decide the slash. The upper limit of the slash is 7% of the staking amount. If in one session, the validator offline rate is less than 10%, slash will not be triggered.
 
-#### 2.Storage Provider
+#### 2.Storage Merchant
 
-Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup) to setup and launch a node. Once the storage work report is uploaded to chain successfully, you need to complete 2 steps to become a Storage Provider:
+Follow the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup) to setup and launch a node. Once the storage work report is uploaded to chain successfully, you need to complete 2 steps to become a Storage Merchant:
 
 - **Pledge**  
-  The pledge determines the upper limit of storage orders that the node can accept. Every time an order is received, the pledge will be consumed. The consumption ratio is 1:1 in Maxwell 1.0. For example, when a node pays a pledge of 100 CRU, it can only accept storage orders with a total price of 100 CRU.
+  The pledge determines the upper limit of storage orders that the node can accept. Every time an order is received, the pledge will be consumed. The consumption ratio is 1:1 in Maxwell CC2. For example, when a node pays a pledge of 100 CRU, it can only accept storage orders with a total price of 100 CRU.
   ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/pledge.png)
 
 - **Register**  
-  Please refer to the corresponding steps of the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup#register) to complete the storage provider registration steps. After completing the registration, storage users can view the registration information of the node on the chain, and then place storage orders and store files to the node.
+  Please refer to the corresponding steps of the [Node Setup Manual](https://github.com/crustio/crust/wiki/Maxwell-CC2-Node-Setup#register) to complete the storage merchant registration steps. After completing the registration, storage users can view the registration information of the node on the chain, and then place storage orders and store files to the node.
 
 - **Reward**  
-  Storage Providers can obtain income from the storage orders paid by users.
+  Storage Merchant can obtain income from the storage orders paid by users.
 
 - **Punishment**  
-  In Crust Maxwell 1.0, a node can be punished if it lost files of storage orders, according to following punishment conditions. In 300 eras:
+  In Crust Maxwell CC2, a node can be punished if it lost files of storage orders, according to following punishment conditions. In 300 eras:
 
   - 15 work reports lost (SLA more than 95%): no punishment;
   - 15 to 30 work reports lost (SLA from 90% to 95%): The pledge of the order is deducted by half;
@@ -202,5 +202,5 @@ The guaranteed income will go to the Stash account by default. But if the node y
 
 ### Storage User
 
-The storage function is one of the key functions of Crust network. Storage users can pay a certain amount of CRUs to store files through storage service provided by Storage Providers. For detailed instructions, please refer to the user manual of the cloud storage application Crust Cloud (*Coming in this September*).
+The storage function is one of the key functions of Crust network. Storage users can pay a certain amount of CRUs to store files through storage service provided by Storage Merchant. For detailed instructions, please refer to the user manual of the cloud storage application Crust Cloud (*Coming in this September*).
 
