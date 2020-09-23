@@ -16,17 +16,17 @@ We use the first created account as the Stash account. The Stash account is the 
 
 1. Go to "Crust Apps" (link: apps.crust.network) 
 
-![图片](https://uploader.shimo.im/f/mj3Uho93yqwX0Ey8.png!thumbnail)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849079376.png)
 
 2. Select "Accounts" in the left navigation bar, and then click "Add account". 
 
-![图片](https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png!thumbnail)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849193840.png)
 
 3. Enter the account name and password to protect the account, click "Save", the account will be backed up on your device by default. 
 
-![图片](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png!thumbnail)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849250281.png)
 
 4. Click   "Accounts" in the left navigation bar, place the cursor on the account which you just created, and click the icon at the lest of the column. "address copied" will apear in the upper right corner, that means the account address has been copied, then you can send the Stash account address to official assistant. 
 
-![图片](https://uploader.shimo.im/f/4E0X72YsZMVMBu27.png!thumbnail)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849323726.png)
 
