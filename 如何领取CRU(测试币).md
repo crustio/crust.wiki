@@ -17,7 +17,7 @@
 
 1. 进入[Crust apps](apps.crust.network)
 
-![](https://uploader.shimo.im/f/mj3Uho93yqwX0Ey8.png)
+![UTOOLS1600848807298.png](https://crust-data.oss-cn-shanghai.aliyuncs.com/UTOOLS1600848807298.png)
 
 2. 在左侧导航栏中选中 “Accounts”，然后点击 “Add account”。
 
