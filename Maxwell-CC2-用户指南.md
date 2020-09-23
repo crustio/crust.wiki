@@ -1,6 +1,6 @@
 [English](https://github.com/crustio/crust/wiki/Maxwell-CC2-User-Guide)
 
-Crust Network首个公开测试网——Maxwell 1.0版本已经正式上线。测试网用户可以申领测试网代币并在Crust网络上进行交易、质押和存储，也可以提供存储空间成为节点进行挖矿，欢迎各位加入。
+Crust Network首个公开测试网——Maxwell CC2版本已经正式上线。测试网用户可以申领测试网代币并在Crust网络上进行交易、质押和存储，也可以提供存储空间成为节点进行挖矿，欢迎各位加入。
 
 ## 什么是Maxwell测试网
 
@@ -57,12 +57,12 @@ Crust Network中的质押通过「担保」操作完成，担保人是Crust 网�
 
 ***本篇文档主要阐述不同的角色如何参与到我们的Maxwell 测试网当中，并基于以上功能提供详细的功能介绍和操作示意。***
 
-## Maxwell 1.0测试网的参与方式
+## Maxwell CC2测试网的参与方式
 
 ### 主要有4种参与方式：
 
 1. 成为验证人/候选人节点，请参考[节点操作指南](#节点操作指南)小节进行配置和体验。
-2. 成为存储供应商，请参考[节点操作指南](#节点操作指南)小节进行配置和体验。
+2. 成为存储商户，请参考[节点操作指南](#节点操作指南)小节进行配置和体验。
 3. 成为担保人，请参考[用户操作指南](#用户操作指南)小节，了解“担保”的概念并进行相应操作。
 4. 成为存储用户，请参考[用户操作指南](#用户操作指南)小节，体验文件上传下载功能。
 
@@ -97,20 +97,20 @@ Crust网络由提供存储资源的节点组成。本节将详细介绍如何成
 （参考经济白皮书）担保费是在每个era初收到Stake奖励时，节点对担保人返还的比率，100%意味着担保人全部获得stake收益，80%代表担保人担保此节点只能获得80%的（对应担保额）收益。
 
 - **质押上限（Stake Limit）**  
-在Maxwell 1.0中，Stake limit会被直接映射为1TB容量88,000 CRU的质押上限（没有最低限制）。
+在Maxwell CC2中，Stake limit会被直接映射为1TB容量88,000 CRU的质押上限（没有最低限制）。
 
 - **相应奖励**：  
   - 出块奖励（Validator Only）
-    每个era初都会选择新的Validators（出块节点），在Maxwell 1.0中，出块奖励为每个era 5.073个CRU。
+    每个era初都会选择新的Validators（出块节点），在Maxwell CC2中，出块奖励为每个era 5.073个CRU。
   - Stake奖励
     所有的Candidate都能获得Stake奖励，会根据自身质押占总质押的比率进行分配，在Maxwell中，每个era的质押奖励为285.192个CRU。
 
 - **罚没机制**  
 Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Validator（出块节点，Candidate不受影响）是否在线来进行罚没，罚没的上限为质押额度的7%，而本session低于10%的validator掉线并不会触发罚没。
 
-#### 2. 存储供应商（Storage Provider）
+#### 2. 存储商户（Storage Merchant）
 
-节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就具备了成为存储供应商的条件，要成为存储供应商需要完成2个步骤。
+节点按照[节点手册](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)配置运行，并进行了正常的工作量上报后，就具备了成为存储商户的条件，要成为存储商户需要完成2个步骤。
 
 - **保证金（Pledge）**  
 保证金决定了节点能够接单的上限，每接一笔订单，保证金就会被消耗，消耗的比例在Maxwell中是1:1。举例来讲，当节点缴纳100CRU的保证金，那么节点就只能接受总价100 CRU的存储订单。
@@ -118,10 +118,10 @@ Maxwell的罚没机制与Kusama相同，总的来讲通过每个session监测Val
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/UserGuide/pledge.png)
 
 - **注册（Register）**  
-参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C/#register)完成存储供应商的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
+参考[节点手册的相应步骤](https://github.com/crustio/crust/wiki/CRUST--Maxwell-CC2-%E6%B5%8B%E8%AF%95%E7%BD%91%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C/#register)完成存储商户的注册步骤。完成注册后，存储用户就能够从链上拿到节点的注册信息，从而下单将文件传给节点。
 
 - **相应收益**  
-存储供应商能够获取存储订单的全部收益。
+存储商户能够获取存储订单的全部收益。
 
 - **相应惩罚**  
 在Maxwell中，节点如果丢失订单对应的文件，300个era为一个惩罚周期，如果丢失：
