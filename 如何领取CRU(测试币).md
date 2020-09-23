@@ -17,16 +17,16 @@
 
 1. 进入[Crust apps](apps.crust.network)
 
-![UTOOLS1600848807298.png](https://crust-data.oss-cn-shanghai.aliyuncs.com/UTOOLS1600848807298.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849079376.png)
 
 2. 在左侧导航栏中选中 “Accounts”，然后点击 “Add account”。
 
-![](https://uploader.shimo.im/f/fLxaOTV2SqGIWbeS.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849193840.png)
 
 3. 输入账号名称以及保护账号用的密码，点击 “Save”，账号将被默认备份在您的设备上。
 
-![](https://uploader.shimo.im/f/IpyzCgw2NhwIRo1w.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849250281.png)
 
 4. 返回左侧导航栏 “Accounts”，将鼠标光标放在您的 Stash 账号一栏光标上，点击后右上角会出现 “address  copied” 字样，便可将 Stash 账号地址发给小脆皮。
 
-![](https://uploader.shimo.im/f/4E0X72YsZMVMBu27.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/oss%3A//crust-data/cloud_docImage//1600849323726.png)
