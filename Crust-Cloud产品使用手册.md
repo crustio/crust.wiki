@@ -2,9 +2,9 @@
 
 Crust Cloud是基于Crust 去中心化存储协议构建的功能平台。目前集成了加密钱包、质押和云存储等功能，后期也将开放对数据市场和更多应用的支持。
 
-[**Window 10下载**]()
+[**Window 10下载**](https://crust-data.oss-cn-shanghai.aliyuncs.com/crust-cloud/beta/release/Crust%20Cloud%20beta_V0.0.5_setup.exe)
 
-[**Mac OS下载**]()
+[**Mac OS下载**](https://crust-data.oss-cn-shanghai.aliyuncs.com/crust-cloud/beta/release/Crust%20Cloud%20beta_V0.0.5_setup.dmg)
 
 
 
