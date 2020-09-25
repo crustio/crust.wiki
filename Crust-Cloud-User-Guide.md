@@ -4,9 +4,9 @@
 
 Crust Cloud is a functional platform based on the Crust decentralized storage protocol. As of now, it has integrated a selected set of functions such as encrypted wallet, staking and cloud storage, and is expected to support the data market and more applications in the future. 
 
-[**Download Window 10**]()
+[**Download Window 10**](https://crust-data.oss-cn-shanghai.aliyuncs.com/crust-cloud/beta/release/Crust%20Cloud%20beta_V0.0.5_setup.exe)
 
-[**Download Mac OS**]()
+[**Download Mac OS**](https://crust-data.oss-cn-shanghai.aliyuncs.com/crust-cloud/beta/release/Crust%20Cloud%20beta_V0.0.5_setup.dmg)
 
 ***This document details the functions and usage of the Crust Cloud (beta version). If you happen to find any bugs or come up with suggestions for improvement during your use of our product, please submit them to [Github] (https://github.com/crustio/crust/issues/new) or contact our official WeChat assistant: crust_kele, and you can also join our [Telegram Group](https://t.me/CrustNetwork). We are very pleased to welcome you to Crust Cloud.***
 
