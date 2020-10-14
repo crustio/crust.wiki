@@ -21,26 +21,26 @@ As the Crust Cloud application is still in the testing stage, the following limi
 
 ## Q&A
 
-**1. File sharing is a common cloud storage scenario. Will file sharing links be available on Crust? **
+**1. File sharing is a common cloud storage scenario. Will file sharing links be available on Crust?**
 
 Answer:
 Yes. The next version of Crust Cloud will include file-sharing links and code-extraction capabilities.
 
-**2. Will Crust Cloud support the storage of private files in the future? **
+**2. Will Crust Cloud support the storage of private files in the future?**
 
 Answer:
 Yes, the next version of Crust Cloud will offer a privacy storage function, where files will be uploaded encrypted and inaccessible.
 Further, we plan to upgrade the Crust Network before and after the main network launch, so that nodes can support TEE based data authentication and encryption and thus provide full flow protection for user privacy.
 
 
-**3. During the process of Crust Cloud storage, are files redundant and backed up? Are files stored in shards? * *
+**3. During the process of Crust Cloud storage, are files redundant and backed up? Are files stored in shards?**
 
 Answer:
 Backup orders are already supported in the Crust storage market. Automatic node selection and initiation of multiple replicas will be implemented in future Crust Cloud versions.
 
 Sharding: Generally distributed file systems such as FastDFS and IPFS Cluser can both support sharding within a cluster. Crust is currently compatible with both the FastDFS and IPFS file protocols and can efficiently support both single point and cluster morphology of nodes. Further, Crust Network currently supports shard storage orders, and in the future Crust Cloud will accordingly support shard storage for large files across nodes by initiating shard storage orders.
 
-**4. Is IPFS used on Crust? Is multi-point service supported? * *
+**4. Is IPFS used on Crust? Is multi-point service supported?**
 
 Answer:
 IPFS is currently available for miners' internal storage, but IPFS routing has not yet been enabled in Crust Network. The main reason is that IPFS is not yet stable enough relative to the large Internet ecosystem. Crust will be closely monitoring the develop progress of IPFS.
