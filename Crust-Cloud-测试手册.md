@@ -15,7 +15,7 @@ Crust Cloud是基于Crust 去中心化存储协议构建的功能平台。目前
 
 4，考虑到测试网节点数量较少，每个用户每天最多能进行10次存储和下载操作；
 
-5，本次测试采用白名单机制，参与测试者需要上Crust APPS创建账户，并添加 Crust 小助手@小脆皮的微信号（ID：crust_kele）或者扫面文末的小脆皮的二维码，回复“测试”，即可添加白名单。在用户被添加白名单并获得了测试币之后，可以在Crust Cloud上导入账号并使用Crust Cloud 功能；
+5，本次测试采用白名单机制，参与测试者需要上[Crust APPS](http://apps.crust.network/)创建账户，并添加 Crust 小助手@小脆皮的微信号（ID：crust_kele）或者扫面文末的小脆皮的二维码，回复“测试”，即可添加白名单。在用户被添加白名单并获得了测试币之后，可以在Crust Cloud上导入账号并使用Crust Cloud 功能；
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/CrustCloud/wechat.png)
 
