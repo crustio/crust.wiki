@@ -11,7 +11,7 @@ As the Crust Cloud application is still in the testing stage, the following limi
 2. The user's storage period is valid for 3 days;
 3. If the user logs on to Crust Cloud from another device, the previously stored file will not be displayed;
 4. Considering the small number of test network nodes, each user can carry out storage upload and download operations at most 10 times per day;
-5. Due to test net concerns, Crust Cloud testing adopts the whitelist mechanism. Participants need to create an account on Crust Apps and send this account address to [Google Forms](https://forms.gle/Qkt2JRQcYWqn161S9) for whitelisting and test token requesting. After the user has been whitelisted and receives test tokens, the account can be imported on Crust Cloud and use the Crust Cloud features.
+5. Due to test net concerns, Crust Cloud testing adopts the whitelist mechanism. Participants need to create an account on [Crust Apps](http://apps.crust.network/) and send this account address to [Google Forms](https://forms.gle/Qkt2JRQcYWqn161S9) for whitelisting and test token requesting. After the user has been whitelisted and receives test tokens, the account can be imported on Crust Cloud and use the Crust Cloud features.
 
 ## Notes
 
