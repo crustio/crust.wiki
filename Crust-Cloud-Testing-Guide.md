@@ -58,4 +58,4 @@ Currently, the Crust team is focused on basic storage proof .
 ## Handbook
 
 [Crust Cloud- handbook]
-(https://github.com/crustio/crust/wiki/Crust-Cloud%E4%BA%A7%E5%93%81%E4%BD%BF%E7%94%A8%E6%89%8B%E5%86%8C)
+(https://github.com/crustio/crust/wiki/Crust-Cloud-User-Guide)
