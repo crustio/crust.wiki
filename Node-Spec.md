@@ -15,7 +15,7 @@ Note: For storage nodes in single-node and multi-node form, the CPU needs to sup
 
 
 
-![SingleNodeSpec](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/nodespec/singlenode_1.png)
+![SingleNodeSpec](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/nodespec/single.png)
 
 
 
