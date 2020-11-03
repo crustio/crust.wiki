@@ -12,7 +12,6 @@ Note: For storage nodes in single-node and multi-node form, the CPU needs to sup
 ## Single-Node Hardware Spec
 
 
-![SingleNodeSpec](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/nodespec/singlenode.png)
 
 
 
