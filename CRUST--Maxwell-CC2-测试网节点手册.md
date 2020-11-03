@@ -122,9 +122,9 @@ sudo ./install.sh
 
 a. 开始编辑
 
-    ```shell
-    sudo vim /opt/crust/crust-node/config.yaml
-    ```
+```shell
+sudo vim /opt/crust/crust-node/config.yaml
+```
 
 b. 修改 config.yaml 中 “backup” 和 “password” 的值 ( “backup”为 controller 账户创建时备份的文件内容，“password” 为 controller 账户密码) 格式如下：
 
