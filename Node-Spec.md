@@ -20,11 +20,8 @@ Note: For storage nodes in single-node and multi-node form, the CPU needs to sup
 
 
 
-
-
 ## Multi-Node Form Hardware Spec
-In the multi-node form, all nodes are in a LAN with a fixed IP. The LAN has a block node that maintains the Crust chain, and multiple storage nodes.
-
+In the multi-node configuration, the node requires a blockchain service node that maintains the crust chain, as well as multiple storage nodes
 
 ### Service Node
 
