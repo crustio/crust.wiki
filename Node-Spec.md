@@ -17,11 +17,13 @@ Note: For storage nodes in single-node and multi-node form, the CPU needs to sup
 
 ![SingleNodeSpec](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/nodespec/single.png)
 
-
+Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Testnet-Single-node-Setup) manual for single-node.
 
 
 ## Multi-Node Form Hardware Spec
 In the multi-node configuration, the node requires a blockchain service node that maintains the crust chain, as well as multiple storage nodes
+
+Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Testnet-Muti-node-Setup) manual for multi-node.
 
 ### Service Node
 
