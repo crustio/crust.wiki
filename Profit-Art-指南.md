@@ -9,12 +9,12 @@
 
 ### 奖励发放规则
 
-每隔五天我们将对前五天的积分进行一次统计，并按比例发放奖励。
 
 为了获得测试网奖励，您需要到[Crust APPS](http://apps.crust.network/)上，将自己的ETH账号绑定到Crust测试账号上，奖励将会以ERC20的形式发放到您的ETH账户。绑定方式如下：
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
+每隔五天我们将对前五天的积分进行一次统计，并按比例发放奖励。总奖励池约为30万CRU，其中50%为CRU，50%为CRU18，CRU18是锁定状态将会在主网上线后18个月内线性解锁。
 
 
 ### 积分规则
