@@ -4,7 +4,7 @@ Crust implements the incentive layer protocol for decentralized storage. It is a
 
 ## Join to Play
 
-Crust "Profit Ark" is now live. See [🎉 Profit Ark Guideline 🎉](https://github.com/crustio/crust/wiki/Profit-Art-Guideline) to get more details.
+Crust "Profit Ark" is now live. See [🎉 Profit Ark Guideline 🎉](https://github.com/crustio/crust/wiki/Profit-Ark-Guideline) to get more details.
 
 ## Hack on Crust
 
