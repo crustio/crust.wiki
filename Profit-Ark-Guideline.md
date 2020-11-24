@@ -14,7 +14,7 @@ In order to receive rewards from the testnet, you need to go to [Crust APPS](htt
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
-
+Every five days we will count the points of the past five days and distribute rewards in proportion.The total reward pool is approximately 300,000 CRUs, of which 50% are CRUs that are unlocked immediately, and the remaining 50% are CRU18. CRU18 is initially locked and will be unlocked monthly within 18 months after the mainnet launch.
 
 ### Point-earning Rules
 During the test period, points will be counted and summed in each Era based on three indicators of nodes: 1) validator rate, 2) success rate of reporting work report, and 3) overall storage capacity. 
