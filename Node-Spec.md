@@ -12,7 +12,7 @@ Note: For storage nodes in single-node and multi-node form, the CPU needs to sup
 ## Single-Node Hardware Spec
 
 
-Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Testnet-Single-node-Setup) manual for single-node.
+Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Profit-Ark-Single-node-Setup) manual for single-node.
 
 
 ![SingleNodeSpec](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/nodespec/single.png)
