@@ -1,10 +1,10 @@
 ### How To Join
 
-1, [Setup Nodes](https://github.com/crustio/crust/wiki/Node-Spec)
+1. [Setup Nodes](https://github.com/crustio/crust/wiki/Node-Spec)
 
-2, [Get Test Coin](https://github.com/decloudf/faucet-bot/issues/new/choose)
+2. [Get Test Coin](https://github.com/decloudf/faucet-bot/issues/new/choose)
 
-3, [Staking](https://github.com/crustio/crust/wiki/GPoS-Guarantee-Process)
+3. [Staking](https://github.com/crustio/crust/wiki/GPoS-Guarantee-Process)
 
 ### Reward Distribution Rules
 
