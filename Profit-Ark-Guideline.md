@@ -44,3 +44,4 @@ Point-earning rules in each Era are as follows:
 | > 95%  | 0.7 |
 | < 95%  | 0.5 |
 
+The rules are to be finalized by the announcement from Crust development team. Please stay tuned for the latest announcement to keep up-to-date with any change.
