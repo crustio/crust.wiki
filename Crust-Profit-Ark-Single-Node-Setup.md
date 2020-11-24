@@ -131,7 +131,7 @@ By the next era, when you can find it (them) in the "Staking overview" or in the
  
 ## 8. Notes and reminders
 ### 8.1 Restart
-If your device needs restarting, or any Crust node related programs need restarting under certain circumstances, please refer to the following steps. It should be noted that this section only includes startup steps of Crust node related programs. Procedures concerning software/hardware environment settings and inspections, such as hard disk mounting, FRP (Fast Reverse Proxy) and FastDFS are not discussed here. Please perform the following actions with a software and hardware system normally operating:
+If your device needs restarting, or any Crust node related programs need restarting under certain circumstances, please refer to the following steps. It should be noted that this section only includes startup steps of Crust node related programs. Procedures concerning software/hardware environment settings and inspections. Please perform the following actions with a software and hardware system normally operating:
 sudo crust reload
 
 ### 8.2 Data clearing
