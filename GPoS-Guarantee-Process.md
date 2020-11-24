@@ -1,5 +1,5 @@
 
-1.Ensure you’ve already set the accounts and bonded your stash account with controller account.
+1.Ensure you’ve already [set the accounts](https://github.com/crustio/crust/wiki/Crust-Account) and bonded your stash account with controller account. 
 
 2.Look through the validators available to be staked
 
