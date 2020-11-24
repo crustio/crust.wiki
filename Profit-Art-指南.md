@@ -14,7 +14,7 @@
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
-每隔五天我们将对前五天的积分进行一次统计，并按比例以ERC20的方式发放奖励。总奖励池约为30万CRU，其中50%为CRU，50%为CRU18，CRU18是锁定状态,将会在主网上线后18个月内线性解锁。
+每隔五天我们将对前五天的积分进行一次统计，并按比例以ERC20的方式发放奖励。总奖励池约为30万CRU，其中50%为CRU，50%为CRU18，CRU18是锁定状态的CRU,将会在主网上线后18个月内线性解锁。
 
 
 ### 积分规则
