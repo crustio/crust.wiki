@@ -22,7 +22,7 @@ Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Profit-Ark-
 ## Multi-Node Form Hardware Spec
 In the multi-node configuration, the node requires a blockchain service node that maintains the crust chain, as well as multiple storage nodes
 
-Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Testnet-Muti-node-Setup) manual for multi-node.
+Here is the [node setup](https://github.com/crustio/crust/wiki/Crust-Profit-Ark-Muti-node-Setup) manual for multi-node.
 
 ### Service Node
 
