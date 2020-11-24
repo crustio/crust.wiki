@@ -1,6 +1,6 @@
 
 ### 如何参与
-1，[按照Crust要求配置节点](https://github.com/crustio/crust/wiki/Crust%E8%8A%82%E7%82%B9%E7%A1%AC%E4%BB%B6Spec)
+1，[按照Crust要求配置节点](https://github.com/crustio/crust/wiki/%E8%8A%82%E7%82%B9Spec)
 
 2，[领取测试币](https://github.com/decloudf/faucet-bot/issues/new/choose)
 
