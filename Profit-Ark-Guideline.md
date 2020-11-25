@@ -4,7 +4,7 @@
 
 2. [Get test coin](https://github.com/decloudf/faucet-bot/issues/new/choose)
 
-3. [Guarantee](https://github.com/crustio/crust/wiki/GPoS-Guarantee-Process) nodes
+3. [Guarantee nodes](https://github.com/crustio/crust/wiki/GPoS-Guarantee-Process)
 
 ### Reward Distribution Rules
 
