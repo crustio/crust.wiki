@@ -172,6 +172,7 @@ sudo crust status
 ```
 
 如下上面三个服务运行表示启动成功：
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/6/1.png)
 
 5.3.4 监控
