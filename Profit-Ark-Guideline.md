@@ -22,7 +22,7 @@ Every five days we will count the points of the past five days and distribute re
 
 ### Point-earning Rules
 
-> NOTES: The rules are to be finalized by the announcement from Crust development team. Please stay tuned for the latest announcement to keep up-to-date with any change.
+> Note: Please make sure that your bound Stash account has become a Validator or Candidate, otherwise you will not be able to get rewards. Please refer to the node setup manual for specific process.
 
 During the test period, points will be counted and summed in each Era based on three indicators of nodes: 1) validator rate, 2) success rate of reporting work report, and 3) overall storage capacity.
 Point-earning rules in each Era are as follows:
