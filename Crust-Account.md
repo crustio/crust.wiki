@@ -1,6 +1,6 @@
 As the center of all transactions, Crust account represents your on-chain identity. Additionally, a node needs a corresponding account, to which it bonds itself to obtain block rewards. Crust account, featuring a standard dual account (Controller/Stash) model, needs to go through a set of account bonding procedures. This section will illustrate how to create accounts and bond account relationships through actions in Crust APPs.
 
-## 3.1 Create a stash account
+## 1 Create a stash account
 Click "Accounts" in the navigation bar at the top of the window, and click "Add account", as shown below.
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.1.png)
@@ -13,7 +13,7 @@ Enter your account name and password, and click "Save", and the account will be 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.3.png)
 We will use the first created account as a Stash account. Stash account is a user's asset account, which is often used to manage the user's assets. It should be noted that a certain number of CRUs are required of the Stash account for subsequent actions such as transactions and asset staking.
 
-## 3.2  Create a Controller account
+## 2  Create a Controller account
 Repeat the above steps to create another account.
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.2.1.png)
@@ -22,7 +22,7 @@ Repeat the above steps to create another account.
 This time we name the newly created account as CONTROLLER, a reminder that this account will be used as a controller to control assets. Also, a certain number of CRUs are required of the account to pay subsequent transaction fees.
 
 
-## 3.3 Bond Controller to Stash
+## 3 Bond Controller to Stash
 Click "Staking" from the "Network" column in the navigation bar, and select "Account actions".
  
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.3/3.3.1.png)
