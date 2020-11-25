@@ -94,8 +94,8 @@ sudo crust start
 ```shell
 sudo crust status
 ```
+如下上面链服务运行表示启动成功:
 
-如下上面链服务运行表示启动成功：
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/mutinode/4/3.png)
 
 # 5. 存储节点配置与启动
@@ -143,6 +143,7 @@ sudo vim /opt/crust/crust-node/config.yaml
 ### 5.2.2 配置账户
 
 多节点的方式，支持一个服务节点对应最多10个存储节点的拓扑，请为这些存储节点配置相同的账户身份。修改 config.yaml 中“backup”和“password”的值 ，其中 “backup”为 controller 账户创建时备份的文件内容，“password” 为 controller 账户密码，格式如下：
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/5/1.jpg)
 
 5.2.3 修改节点名
@@ -232,6 +233,7 @@ sudo crust tools rotate-keys
 
 
 7. 重启与卸载
+
 7.1 重启
 
 如果机器需要重新启动，或者因为任何情况需要重启 Crust 节点相关程序，请参考下列步骤进行。请注意：本小节仅包括 Crust 节点相关程序的启动步骤。请在保证软硬件系统正常的情况下进行下列步骤
