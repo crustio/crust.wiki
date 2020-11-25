@@ -67,6 +67,7 @@ sudo vim /opt/crust/crust-node/config.yaml
 
 ### 5.2 配置账户
 修改 config.yaml 中“backup”和“password”的值 ，其中 “backup”为 controller 账户创建时备份的文件内容，“password” 为 controller 账户密码，格式如下：
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/5/1.jpg)
 
 ### 5.3 修改节点名
