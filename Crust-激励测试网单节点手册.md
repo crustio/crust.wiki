@@ -14,7 +14,7 @@
  
 详细配置要求和推荐，请参考官方[硬件spec](https://github.com/crustio/crust/wiki/Crust%E8%8A%82%E7%82%B9%E7%A1%AC%E4%BB%B6Spec)。
 
-3 . 账户
+## 3 . 账户
 
 请参考[Crust账户手册](https://github.com/crustio/crust/wiki/Crust%E8%B4%A6%E6%88%B7)
 
