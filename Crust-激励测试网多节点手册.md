@@ -132,40 +132,49 @@ sudo ./install.sh --registry cn
 ```
 
 ## 5.2 节点设置
+
 ### 5.2.1 开始编辑
+
 在执行以下命令编辑节点配置文件
 ```shell
 sudo vim /opt/crust/crust-node/config.yaml
 ```
 
 ### 5.2.2 配置账户
+
 多节点的方式，支持一个服务节点对应最多10个存储节点的拓扑，请为这些存储节点配置相同的账户身份。修改 config.yaml 中“backup”和“password”的值 ，其中 “backup”为 controller 账户创建时备份的文件内容，“password” 为 controller 账户密码，格式如下：
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/5/1.jpg)
 
 5.2.3 修改节点名
+
 修改 config.yaml 中 “name” 值，该值代表节点在 Crust 链中的名字，可随意命名（不能有空格）：
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/5/2.png)
 
 5.2.4 配置存储
+
 通过修改 “srd_paths” 和 “srd_init_capacity” 来配置节点存储的路径和容量。存储容量将作为预留空间上报到 Crust 网络，这个将决定你链上可以被别人担保的上限，也决定你可以接单的量，单节点最多可以配置200TB的预留空间。
 
 举个例子，假设你的两个硬盘A, B的挂载路径分别为 /harddisk1 与 /harddisk2，他们的剩余空间分别为1500G与600G。你可以如下配置参数，将“srd_paths” 设置为 /harddisk1 与 /harddisk2（需为绝对路径） ，将 “srd_init_capacity” 设置为2000G。这样配置启动后，你上报的存储预留容量会为2000G。具体配置如下：
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/5/3.png)
 
 5.3 节点启动
+
 5.3.1 准备
+
 首先需要，确保以下接口是未被占用：30888 19944 19933 (crust chain所需)，56666 (crust API所需)，12222 (crust sWorker所需)。然后开放链的P2P端口，命令如下：
 ```shell
 sudo ufw allow 30888
 ```
 
 5.3.2 启动
+
 启动命令如下：
 ```shell
 sudo crust start 
 ```
 
 5.3.3 检查运行状态
+
 执行下面语句查看crust运行状态：
 ```shell
 sudo crust status
@@ -176,6 +185,7 @@ sudo crust status
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/6/1.png)
 
 5.3.4 监控
+
 通过以下监控命令进行监控，ctrl-c结束监控：
 ```shell
 sudo crust logs sworker
@@ -192,7 +202,9 @@ sudo crust logs sworker
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/6/3.png)
 
 # 6. 参与GPOS
+
 ## 6.1 获取session key
+
 进入服务节点执行以下命令：
 ```shell
 sudo crust tools rotate-keys
@@ -202,12 +214,14 @@ sudo crust tools rotate-keys
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/7/1.png)
 
 6.2 设置session key
+
 进入CRUST APPs，点击导航栏的“网络”下的“质押”。选中“账户操作”，选择“更改session密钥”，填入7.1节得到的sessionkey，右侧点击“设置setKeys”
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/7.2/1.png)
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/7.2/2.png)
 
 ## 6.3 成为验证人
+
 进入 Crust APPs，执行 “成为验证人/更改验证人偏好” 操作。
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/7.3/1.png)
 
@@ -219,16 +233,19 @@ sudo crust tools rotate-keys
 
 7. 重启与卸载
 7.1 重启
+
 如果机器需要重新启动，或者因为任何情况需要重启 Crust 节点相关程序，请参考下列步骤进行。请注意：本小节仅包括 Crust 节点相关程序的启动步骤。请在保证软硬件系统正常的情况下进行下列步骤
 ```shell
 sudo crust reload
 ```
 
 7.2 数据清除与卸载
+
 如果你运行过老版本的测试链或者想重新部署，默认情况下需要清除三处数据，
 Crust的基础数据会被默认放在/opt/crust/data中，请清除其中的文件
 占位数据存储在你之前配置的“srd_paths”中，请清除其中的数据
 Node数据存储在/opt/crust/crust-node中，请执行以下命令进行卸载（注：卸载之前注意备份/opt/crust/crust-node/config.yaml配置文件）
+
 ```shell
 sudo /opt/crust/crust-node/scripts/uninstall.sh
 ```
