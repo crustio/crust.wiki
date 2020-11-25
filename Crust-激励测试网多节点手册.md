@@ -197,7 +197,7 @@ sudo crust logs sworker
 * 成功在链上注册身份
 * 正在进行存储余量统计操作，改过程会逐步进行
 * 表示工作量上报成功，该过程比较用时
-* 
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/6/2.png)
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/6/3.png)
