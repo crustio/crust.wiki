@@ -9,7 +9,11 @@
 
 ### 奖励发放规则
 
-为了获得测试网奖励，您需要到[Crust APPS](http://apps.crust.network/)上，**将自己的ETH账号绑定到Crust Stash账号**上，奖励将会以ERC20的形式发放到您的ETH账户。绑定方式如下：
+为了获得测试网奖励，您需要到[Crust APPS](http://apps.crust.network/)上，**将自己的ETH账号绑定到Crust Stash账号**上，奖励将会以ERC20的形式发放到您的ETH账户。
+
+> 注意：在奖励发放前请确保您已经完整的按照节点配置手册完成了GPoS的流程，并保证绑定的Stash账号与节点配置流程中GPoS相关步骤的Stash账号一致
+
+绑定方式如下：
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
