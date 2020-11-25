@@ -11,7 +11,7 @@
 
 为了获得测试网奖励，您需要到[Crust APPS](http://apps.crust.network/)上，**将自己的ETH账号绑定到Crust Stash账号**上，奖励将会以ERC20的形式发放到您的ETH账户。
 
-> 注意：请确保您绑定的Stash账号已成为Validator或 Candidate，否则会导致您无法获得奖励。具体操作步骤请参考节点配置手册
+> 注意：请确保您绑定的Stash账号已成为验证人(Validator)或 候选人(Candidate)，否则会导致您无法获得奖励。具体操作步骤请参考节点配置手册
 
 绑定方式如下：
 
