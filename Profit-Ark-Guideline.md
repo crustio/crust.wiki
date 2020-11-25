@@ -10,7 +10,7 @@
 
 Every 5 days, we will count the points earned during that period of time and distribute rewards proportionately.
 
-In order to receive rewards from the testnet, you need to go to [Crust APPS](http://apps.crust.network/) where you can **bond your ETH account to your Crust controller account**. The rewards will go to your ETH account in the form of ERC20. The bonding procedures are shown as follows:
+In order to receive rewards from the testnet, you need to go to [Crust APPS](http://apps.crust.network/) where you can **bond your ETH account to your Crust stash account** . The rewards will go to your ETH account in the form of ERC20. The bonding procedures are shown as follows:
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
