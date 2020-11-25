@@ -1,11 +1,11 @@
 
 ### 如何参与
 
-1. [按照Crust要求配置节点](https://github.com/crustio/crust/wiki/%E8%8A%82%E7%82%B9Spec)
+1. [按照Crust要求配置节点和账号](https://github.com/crustio/crust/wiki/%E8%8A%82%E7%82%B9Spec)
 
-2. [领取测试币](https://github.com/decloudf/faucet-bot/issues/new/choose)
+2. [领取测试币用以质押](https://github.com/decloudf/faucet-bot/issues/new/choose)
 
-3. [参与质押](https://github.com/crustio/crust/wiki/GPoS%E6%8B%85%E4%BF%9D%E6%B5%81%E7%A8%8B)
+3. [参与质押以成为验证人](https://github.com/crustio/crust/wiki/GPoS%E6%8B%85%E4%BF%9D%E6%B5%81%E7%A8%8B)
 
 ### 奖励发放规则
 
