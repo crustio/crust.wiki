@@ -12,7 +12,7 @@ Every 5 days, we will count the points earned during that period of time and dis
 
 In order to receive rewards from the testnet, you need to go to [Crust APPS](http://apps.crust.network/) where you can **bond your ETH account to your Crust stash account** . The rewards will go to your ETH account in the form of ERC20. 
 
-> NOTES: Please make sure that your bound Stash account has become a validator or candidate, otherwise you will not be able to get rewards. Please refer to the node setup manual for specific steps
+> NOTES: Please make sure that your bound Stash account had become a validator or candidate, otherwise you will not be able to get rewards. Please refer to the node setup manual for steps of how to becoming a validator or candidate.
 
 
 The bonding procedures are shown as follows:
