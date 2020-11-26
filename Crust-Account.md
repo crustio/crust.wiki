@@ -5,20 +5,29 @@ Click "Accounts" in the navigation bar at the top of the window, and click "Add 
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.1.png)
 
-Enter your account name and password, and click "Save", and the account will be backed up on your device by default.
+The secret seed value for this account. Ensure that you keep this in a safe place and check "I have saved my mnemonic seed safely"
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.2.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.2.1.1.png)
 
+Enter your account name and password, and click "Next" 
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.3.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.2.1.2.png)
+
+Click "Save" the account will be backed up on your device by default.
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.2.1.3.png)
+
 We will use the first created account as a Stash account. Stash account is a user's asset account, which is often used to manage the user's assets. It should be noted that a certain number of CRUs are required of the Stash account for subsequent actions such as transactions and asset staking.
 
 ## 2  Create a Controller account
 Repeat the above steps to create another account.
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.2.1.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.1.1.png)
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.2.2.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.1.2.1.png)
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.1.3.1.png)
+
 This time we name the newly created account as CONTROLLER, a reminder that this account will be used as a controller to control assets. Also, a certain number of CRUs are required of the account to pay subsequent transaction fees.
 
 
