@@ -24,9 +24,9 @@ Repeat the above steps to create another account.
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.1.1.png)
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.1.2.1.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.2.1.png)
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.2/3.1.3.1.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/en/3.1/3.1.3.1.png)
 
 This time we name the newly created account as CONTROLLER, a reminder that this account will be used as a controller to control assets. Also, a certain number of CRUs are required of the account to pay subsequent transaction fees.
 
