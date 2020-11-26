@@ -24,7 +24,10 @@ Crust 账户是你链上的身份的体现，也是各类交易的主体。作�
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/3.2/1.png) 
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/3.2/3.2.2.png) 
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/3.2/2.png)
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/3.2/3.png) 
+
 我们将新账号命名为 CONTROLLER 用来提醒自己，这个账号将用做 Controller，用于操作资产。账户里面需要有一定数量的 CRU 用于支付各类交易的交易费。
 
 ## 3 建立 controller 和 stash 的绑定关系
