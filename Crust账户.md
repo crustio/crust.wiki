@@ -9,7 +9,8 @@ Crust 账户是你链上的身份的体现，也是各类交易的主体。作�
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/3.1/2.png)
 
-输入账号名称以及密码，点击“下一步”。
+输入账号名称以及密码，点击“下一步”
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/cn/3.1/3.png) 
 
 点击“保存”备份账户信息，请切记保管好备份文件，格式如下“5G1K1QvCcR4xxxxxxVcS8AVxxxxLuSxNBiEt.json”
