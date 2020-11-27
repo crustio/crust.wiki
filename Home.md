@@ -10,4 +10,3 @@ Crust "Profit Ark" is now live. See [🎉 Profit Ark Guideline 🎉](https://git
 
 - [Crust](https://github.com/crustio/crust#building) - Implementation of a Crust protocol node with substrate.
 - [Crust sWorker](https://github.com/crustio/crust-sworker#local-device-model-for-developers) - Offchain storage work inspector of Crust MPoW protocol.
-- [Karst](https://github.com/crustio/karst#install--run) - Storage adapter integrated with FS(file system) and sWorker(storage work inspector) of Crust protocol.
