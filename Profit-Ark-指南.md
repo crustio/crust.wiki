@@ -5,7 +5,7 @@
 
 2. [领取测试币用以质押](https://github.com/decloudf/faucet-bot/issues/new/choose)
 
-3. [参与质押以成为验证人](https://github.com/crustio/crust/wiki/GPoS%E6%8B%85%E4%BF%9D%E6%B5%81%E7%A8%8B)
+3. [担保](https://github.com/crustio/crust/wiki/GPoS%E6%8B%85%E4%BF%9D%E6%B5%81%E7%A8%8B)节点以帮助它成为验证人
 
 ### 奖励发放规则
 
