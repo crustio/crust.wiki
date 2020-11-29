@@ -47,6 +47,7 @@ Please note before installation:
     The installation process involves downloading related dependencies and docker images, which may be a little time-consuming and may even fail due to unexpected network problems. If this does occur, please repeat installation actions until it is 100% complete.
 
 The installation command is:
+
 ```shell
 sudo ./install.sh --registry cn
 ```
@@ -54,7 +55,10 @@ sudo ./install.sh --registry cn
 ## 5. Node settings
 ### 5.1 Start editing
 Execute the following command to edit the node configuration file (for those who are not familiar with vim actions, please refer to this tutorial, or use other linux file editors)
+
+```shell
 sudo vim /opt/crust/crust-node/config.yaml
+```
 
 ### 5.2 Account configurations
 Modify the value of "backup" and "password" in config.yaml. "backup" is the file backed up when creating a Controller account, and "password" is the password of the Controller account. The format is as follows:
@@ -74,22 +78,36 @@ Take this as an example. Suppose that the mounting paths of your two hard disks 
 ## 6. Node startup
 ### 6.1 Preparation 
 First, please make sure that the following interfaces are not occupied: 30888, 19944, and 19933 (the three required by crust chain), as well as 56666 (required by crust API) and 12222 (required by crust sWorker). Then open the P2P port of the chain. The command is:
+
+```shell
 sudo ufw allow 30888
+```
 
 ### 6.2 Startup
 The start-up command is:
+
+```shell
 sudo crust start 
+```
 
 ### 6.3 Check running status 
 Execute the following command to check out the running status of crust:
+
+```shell
 sudo crust status
+```
+
 The status of the top three services in the following window indicate a successful startup:
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/6/1.png)
 
 ### 6.4 Monitoring 
 Execute the following command to monitor the process and press ctrl-c to end:
+
+```shell
 sudo crust logs sworker
+```
+
 Monitoring logs are as follows:
 
 * The block is being synchronized, which takes time. 
@@ -109,7 +127,11 @@ Monitoring logs are as follows:
 ## 7. Joining GPOS
 ### 7.1 Obtain session key
 Execute the command:
+
+```shell
 sudo crust tools rotate-keys
+```
+
 The result returned is the session key of the node, please copy it, which will be used in next steps:
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/cloud_docImage/maxwell/7/1.png)
@@ -132,7 +154,10 @@ By the next era, when you can find it (them) in the "Staking overview" or in the
 ## 8. Notes and reminders
 ### 8.1 Restart
 If your device needs restarting, or any Crust node related programs need restarting under certain circumstances, please refer to the following steps. It should be noted that this section only includes startup steps of Crust node related programs. Procedures concerning software/hardware environment settings and inspections. Please perform the following actions with a software and hardware system normally operating:
+
+```shell
 sudo crust reload
+```
 
 ### 8.2 Data clearing
 If you have run an old version of the test chain before or want to redeploy it, you need to clear data in the following three paths.
