@@ -35,7 +35,7 @@ Point-earning rules in each Era are as follows:
 
 - `validator_multiplier`:
 
-  | Wickedness rate | Validator multiplier |
+  | Drop rate | Validator multiplier |
   |  ----  | ---- |
   | < 1% | 0.5 |
   | < 1.2% | 0.3 |
