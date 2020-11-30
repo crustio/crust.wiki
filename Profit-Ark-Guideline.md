@@ -37,11 +37,10 @@ Point-earning rules in each Era are as follows:
 
   | Drop rate | Validator multiplier |
   |  ----  | ---- |
-  | < 1% | 0.5 |
-  | < 1.2% | 0.3 |
-  | < 1.4% | 0.1 |
-  | < 1.6% | -0.1 |
-  | > 2% | -0.3 |
+  | 0% | 0.1 |
+  | < 1% | 0.0 |
+  | > 1% | -0.2 |
+
 
 - `work_report_multiplier`:
 
