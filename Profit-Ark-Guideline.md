@@ -44,10 +44,23 @@ Point-earning rules in each Era are as follows:
 
 - `work_report_multiplier`:
 
-  | Success rate of reporting work report | Work report multiplier |
+  | Success rate of work report | Work report multiplier |
   | ---- | ---- |
   | > 99%  | 1 |
   | > 98%  | 0.9 |
   | > 97%  | 0.8 |
   | > 95%  | 0.7 |
   | < 95%  | 0.5 |
+
+
+The shutdown of storage nodes and the sWorker process will affect the success rate of work report. If you need to maintain storage nodes, you can use the Chill function before your shutdown:
+
+1. Run following command at the storage node to get the node's public key
+
+```shell
+curl http://127.0.0.1:12222/api/v0/enclave/id_info
+```
+
+2，Chill the public key at [Crust APPS](http://apps.crust.network/)
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/chill_en.png)
