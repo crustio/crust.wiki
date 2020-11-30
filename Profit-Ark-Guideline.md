@@ -35,7 +35,7 @@ Point-earning rules in each Era are as follows:
 
 - `validator_multiplier`:
 
-  | Drop rate | Validator multiplier |
+  | Offline rate | Validator multiplier |
   |  ----  | ---- |
   | 0% | 0.1 |
   | < 1% | 0.0 |
