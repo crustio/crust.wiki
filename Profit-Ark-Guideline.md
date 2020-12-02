@@ -53,9 +53,16 @@ Point-earning rules in each Era are as follows:
   | < 95%  | 0.5 |
 
 
-The shutdown of storage nodes and the sWorker process will affect the success rate of work report. If you need to maintain storage nodes, you can use the Chill function before your shutdown:
+### Remove Failure Storage Node
 
-1. Run following command at the storage node to get the node's public key
+The shutdown of storage nodes and the sWorker process will affect the success rate of work report, thus, you need to remove the failure storage node, you can use the Chill function:
+
+1. Find out which public key your controller account have bonded
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/idbonds_cn.png)
+
+
+2. Run following command at the failure storage node to get the public key
 
 ```shell
 curl http://127.0.0.1:12222/api/v0/enclave/id_info
