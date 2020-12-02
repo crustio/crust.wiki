@@ -49,16 +49,17 @@
   | 大于 95%  | 0.7 |
   | 小于 95%  | 0.5 |
 
+### 移除不上报存储节点
 
-> 注意：存储节点以及sWorker进程不能随意离线或关闭，否则会影响工作量上报成功率。如果需要对存储节点进行维护，可以使用Chill功能：
+> 注意：存储节点以及sWorker进程不能随意离线或关闭，**否则会影响工作量上报成功率**。如果需要删除废弃不上报存储节点，可以使用Chill功能：
 
-1，在存储节点上执行一下命令，获得存储节点/sWorker的公钥
+1. 在存储节点上执行一下命令，获得存储节点/sWorker的公钥
 
 ```shell
 curl http://127.0.0.1:12222/api/v0/enclave/id_info
 ```
 
-2，在[Crust APPS](http://apps.crust.network/) 上进行Chill操作
+2. 在[Crust APPS](http://apps.crust.network/) 上进行Chill操作
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/chill_ch.png)
 
