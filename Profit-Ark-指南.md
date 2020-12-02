@@ -56,7 +56,7 @@
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/idbonds_cn.png)
 
-2. 在存储节点上执行一下命令，获得存储节点/sWorker的公钥
+2. 在废弃存储节点上执行一下命令，获得存储节点/sWorker的公钥
 
 ```shell
 curl http://127.0.0.1:12222/api/v0/enclave/id_info
