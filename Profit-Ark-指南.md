@@ -52,14 +52,17 @@
 ### 移除不上报存储节点
 
 > 注意：存储节点以及sWorker进程不能随意离线或关闭，**否则会影响工作量上报成功率**。如果需要删除废弃不上报存储节点，可以使用Chill功能：
+1. 查询CONTROLLER账户已经绑定的公钥
 
-1. 在存储节点上执行一下命令，获得存储节点/sWorker的公钥
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/idbonds_cn.png)
+
+2. 在存储节点上执行一下命令，获得存储节点/sWorker的公钥
 
 ```shell
 curl http://127.0.0.1:12222/api/v0/enclave/id_info
 ```
 
-2. 在[Crust APPS](http://apps.crust.network/) 上进行Chill操作
+3. 在[Crust APPS](http://apps.crust.network/) 上进行Chill操作
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/chill_ch.png)
 
