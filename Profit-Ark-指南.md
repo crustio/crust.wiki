@@ -62,7 +62,7 @@
 curl http://127.0.0.1:12222/api/v0/enclave/id_info
 ```
 
-3. 在[Crust APPS](http://apps.crust.network/) 上进行Chill操作
+3. 在[Crust APPS](http://apps.crust.network/) 上进行Chill公钥操作
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/chill_ch.png)
 
