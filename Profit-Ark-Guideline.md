@@ -19,7 +19,7 @@ The bonding procedures are shown as follows:
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
-Every five days we will count the points of the past five days and distribute rewards in proportion.The total reward pool is approximately 300,000 CRUs, of which **50% are CRUs that are transferrable, and the remaining 50% are CRU18**. CRU18 is initially locked and will be unlocked monthly within 18 months after the mainnet launch.
+Every five days we will count the points of the past five days and distribute rewards in proportion.The total reward pool is more than 300,000 CRUs, of which **50% are CRUs that are transferrable, and the remaining 50% are CRU18**. CRU18 is initially locked and will be unlocked monthly within 18 months after the mainnet launch.
 
 ### Point-earning Rules
 
@@ -35,11 +35,13 @@ Point-earning rules in each Era are as follows:
 
 - `validator_multiplier`:
 
-  | Offline rate | Validator multiplier |
+ | Offline rate | Validator multiplier |
   |  ----  | ---- |
-  | 0% | 0.1 |
-  | < 1% | 0.0 |
-  | > 1% | -0.2 |
+    | 0%  | 0.1 |
+  | 0% - 1%  | 0.05 |
+  | 1% - 2% | 0.0 |
+  | 2% - 3% | -0.05 |
+  | 3% < | -0.1 |
 
 
 - `work_report_multiplier`:
