@@ -37,7 +37,7 @@ Point-earning rules in each Era are as follows:
 
  | Offline rate | Validator multiplier |
   |  ----  | ---- |
-    | 0%  | 0.1 |
+  | 0%  | 0.1 |
   | 0% - 1%  | 0.05 |
   | 1% - 2% | 0.0 |
   | 2% - 3% | -0.05 |
