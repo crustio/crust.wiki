@@ -1,0 +1,5 @@
+You can get a name displayed in specific places by set your on-chain identity.
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/profitark/setting.png)
+
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/profitark/naming.png)
