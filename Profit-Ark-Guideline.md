@@ -6,7 +6,7 @@
 
 3. [Guarantee](https://github.com/crustio/crust/wiki/GPoS-Guarantee-Process) a node to help it be a validator
 
-4. Set [on-chain identity](https://github.com/crustio/crust/wiki/Set-on-chain-Identity) to get your name shown
+4. Set [on-chain identity](https://github.com/crustio/crust/wiki/Set-on-chain-Identity) to get your name showed
 
 ### Reward Distribution Rules
 
