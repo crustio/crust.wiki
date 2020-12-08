@@ -2,4 +2,4 @@ You will get a name displayed in some specific places by set your on-chain ident
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/profitark/setting.png)
 
-![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/profitark/naming.png)
+![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/profitark/naming.jpeg)
