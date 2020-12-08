@@ -7,6 +7,8 @@
 
 3. [担保](https://github.com/crustio/crust/wiki/GPoS%E6%8B%85%E4%BF%9D%E6%B5%81%E7%A8%8B)节点以帮助它成为验证人
 
+4. 为您的账户[设置链上身份](https://github.com/crustio/crust/wiki/%E8%AE%BE%E7%BD%AE%E6%82%A8%E7%9A%84%E9%93%BE%E4%B8%8A%E8%BA%AB%E4%BB%BD)
+
 ### 奖励发放规则
 
 为了获得测试网奖励，您需要到[Crust APPS](http://apps.crust.network/)上，**将自己的ETH账号绑定到Crust Stash账号**上，奖励将会以ERC20的形式发放到您的ETH账户。
