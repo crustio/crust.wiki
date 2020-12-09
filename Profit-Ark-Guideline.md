@@ -72,6 +72,6 @@ The shutdown of storage nodes and the sWorker process will affect the success ra
 curl http://127.0.0.1:12222/api/v0/enclave/id_info
 ```
 
-2，Chill the public key at [Crust APPS](http://apps.crust.network/)
+3. Chill the public key at [Crust APPS](http://apps.crust.network/)
 
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/apps/chill_en.png)
