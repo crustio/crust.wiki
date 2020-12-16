@@ -17,6 +17,8 @@
 
 绑定方式如下：
 
+在[Crust APPS](http://apps.crust.network/)进入"开发者->"交易"，"提交下面的外部信息"选择"Candy"，右边选择"bondETH",在最下方的文本框拷贝您的ETH账户
+
 ![](https://crust-data.oss-cn-shanghai.aliyuncs.com/wiki/maxwell/testrace/bondETH.png)
 
 每隔五天我们将对前五天的积分进行一次统计，并按比例以ERC20的方式发放奖励。总奖励池不低于30万CRU等值奖励，其中**50%为CRU，50%为CRU18**，CRU18是锁定状态的CRU,将会在主网上线后18个月内线性解锁。
