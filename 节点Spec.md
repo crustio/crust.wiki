@@ -1,5 +1,5 @@
 
-注意：对于单节点形态和多节点形态下的存储节点，CPU需要支持SGX：
+注意：对于Isolation节点形态和多节点形态下的Member节点，CPU需要支持SGX：
 - 在开始之前请检测您的 CPU 是否支持 SGX。 使用以下方法检测
     - 脚本检测：https://github.com/crustio/crust/wiki/Check-TEE-supportive
     - 官网查询：https://shimo.im/docs/yRcDKGYv8Rxwp6GV/
@@ -9,7 +9,7 @@
 
 <br>
 
-## 单节点形态硬件Spec
+## Isolation节点形态硬件Spec
 
 单节点安装流程请查看[单节点手册](https://github.com/crustio/crust/wiki/Crust-%E6%BF%80%E5%8A%B1%E6%B5%8B%E8%AF%95%E7%BD%91%E5%8D%95%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)
 
@@ -35,7 +35,7 @@
 
 多节点安装流程请查看[多节点手册](https://github.com/crustio/crust/wiki/Crust-%E6%BF%80%E5%8A%B1%E6%B5%8B%E8%AF%95%E7%BD%91%E5%A4%9A%E8%8A%82%E7%82%B9%E6%89%8B%E5%86%8C)
 
-### 服务节点
+### Owner节点
 |     | CPU  | 主板| 内存 | 固态硬盘 | 网络环境 | 操作系统 |
 |  ----  | ----  | ---- |---- | ---- | ---- | ---- | 
 | 要求  | 1. 核心数六核及以上 <br> 2. 主频高于3Ghz |  \ | 总容量 >= 32G | 1.用于存放链（Authority节点）以及其辅助程序的核心数据; <br> 2.由于链数据的持续增长，半年约160-200G，使用较高容量的固态 | 1.带宽 >= 100M <br> 2.链（Authority节点）出块对网络要求很高，极力推荐使用有公网IP和固定端口的网络，否则可能因为网络波动带来不必要的损失 | Ubuntu |
@@ -44,7 +44,7 @@
 
 <br>
 
-### 存储节点
+### Member节点
 
 |     | CPU  | 主板| 内存 | 固态硬盘 | 机械硬盘 | 网络环境 | 操作系统 |
 |  ----  | ----  | ---- |---- | ---- | ---- | ---- | ---- |
