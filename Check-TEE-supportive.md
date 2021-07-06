@@ -1,5 +1,5 @@
 ### Check if your machine is support SGX
-[Download](https://github.com/crustio/crust-node/blob/master/m1/tools/test-sgx.c) and run this script with following command lines
+[Download](https://github.com/crustio/crust-node/blob/master/tools/test-sgx.c) and run this script with following command lines
 ```shell
 sudo apt install build-essential
 gcc test-sgx.c -o test-sgx.o
